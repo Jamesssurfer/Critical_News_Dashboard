@@ -1545,7 +1545,9 @@
           "detail": "India and Canada enter final legal text scrubbing for the CEPA pact. The framework will deploy a duty-free tariff rate quota on Canadian agricultural pulses to insulate long-term trade from single-market shocks."
         }
       ]
-    },
+    }
+  ],
+  "past_3_months": [
     {
       "timestamp": "2026-10-30T09:39:00+00:00",
       "category": "Geopolitical",
@@ -1573,9 +1575,7 @@
           "detail": "India and Canada enter final legal text scrubbing for the CEPA pact. The framework will deploy a duty-free tariff rate quota on Canadian agricultural pulses to insulate long-term trade from single-market shocks."
         }
       ]
-    }
-  ],
-  "past_3_months": [
+    },
     {
       "timestamp": "2026-10-30T03:47:00+00:00",
       "category": "Geopolitical",
@@ -7009,7 +7009,9 @@
           "detail": "Talks remain entirely collapsed. The 50% U.S. tariff layer remains scheduled for automotive and steel lines, with Canada's matching countermeasure wall launching September 8."
         }
       ]
-    },
+    }
+  ],
+  "past_6_months": [
     {
       "timestamp": "2026-08-31T06:05:41.121762+00:00",
       "category": "Trade War",
@@ -7037,9 +7039,7 @@
           "detail": "No major policy modifications have materialized along the U.S.-Canada corridor over the last 24 hours; the active 50% tariff and matching countermeasure boundaries hold."
         }
       ]
-    }
-  ],
-  "past_6_months": [
+    },
     {
       "timestamp": "2026-08-31T00:18:00+00:00",
       "category": "Trade War",
