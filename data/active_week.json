@@ -648,45 +648,5 @@
         "detail": "CNA and Mothership confirm Singapore and China signed an MOU to launch CSFTA 4.0 talks covering digital trade, cross-border data flows, AI, and procurement, while DW reports ASEAN–China South China Sea Code of Conduct talks stalled at 80% text completion."
       }
     ]
-  },
-  {
-    "timestamp": "2026-11-22T18:16:00+00:00",
-    "category": "Geopolitical",
-    "title": "Iran is assembling a 14-tanker convoy to challenge the active U.S. naval blockade following two additional commercial tanker strikes in the Strait of Hormuz, while Saudi and Bahraini air defenses…",
-    "impact_level": "HIGH",
-    "summary": "Market read: Oil bullish / XAU long.",
-    "details": "Iran is assembling a 14-tanker convoy to challenge the active U.S. naval blockade following two additional commercial tanker strikes in the Strait of Hormuz, while Saudi and Bahraini air defenses intercepted renewed cross-Gulf ballistic missile and aerial barrages early Sunday. Simultaneously, Manama appealed to the UN Security Council after an Iranian strike ignited a fire at a civilian industrial facility, and a Saudi-led coalition Patriot PAC-2 battery intercepted a Houthi ballistic missile over western Saudi Arabia at 01:42 local time—triggering civil defense alerts across the Mecca region, including Jeddah, Yanbu, and East-West Pipeline infrastructure. While Clarksons Research logs the cross-sector ClarkSea Index holding its 2% weekly rebound at $56,182/day (+77% YoY) amid 138 cumulative IMO-verified maritime incidents, India and Canada formally wrapped up Round Six CEPA negotiations in New Delhi ahead of a year-end treaty push.\n\n🔎 Intelligence Deep Dive & Core Developments\n\n🛢️ Middle East Oil & Chokepoint Risk\n\n• Iran's 14-Tanker Blockade-Breaking Convoy & Khasab Strikes: According to regional reporting by Gulf News, Tehran is actively marshaling a convoy of 14 oil tankers in a coordinated bid to breach the U.S. naval blockade. The mobilization follows two consecutive projectile strikes against outbound tankers off Khasab, Oman, on Saturday—hitting one hull's stern 11 nautical miles north and striking another's engine room 17 nautical miles east—pushing cumulative IMO-verified maritime incidents to 138 and compressing weekly Hormuz crossings to 263 vessels (65% below prewar norms).\n\n• Bahrain Industrial Strike & UN Security Council Appeal: Bahraini air defenses intercepted renewed Iranian aerial barrages overnight following Saturday's strike that ignited a major fire at a civilian industrial facility. Manama formally appealed to the UN Security Council in response to the cross-Gulf strikes, as Iranian Foreign Minister Abbas Araghchi ruled out Hormuz reopening talks unless Washington lifts all oil sanctions, unfreezes assets, and halts its port counter-blockade.\n\n• Western Saudi Missile Intercept & Red Sea Infrastructure Alerts: At 01:42 local time on Sunday, November 22, a Saudi-led coalition Patriot PAC-2 battery intercepted a Houthi ballistic missile targeting western Saudi Arabia, triggering civil defense alerts across the Mecca region—encompassing Jeddah Islamic Port, Yanbu crude terminals, and East-West Pipeline infrastructure (House of Saud). The intercept underscores acute exposure along Saudi Arabia's Red Sea bypass corridor as Houthi forces reinforce firing positions overlooking Bab el-Mandeb.\n\n📊 Global Capacity & Freight Index Realignment\n\n• ClarkSea Index Resilience & Atlantic-Basin Crude Substitution: Clarksons Research maintains the cross-sector ClarkSea Index at $56,182/day (+2% week-on-week; +77% YoY; +95% above its 10-year trend), supported by $131.6 billion in year-to-date global offshore oil and gas FIDs. Simultaneously, Kpler tracking indicates Middle East Gulf VLCC loadings declined to 7.4 million bpd in early November (down from 9.3 million bpd in October) as Chinese refiners expand Brazilian crude liftings to offset Persian Gulf bottlenecks.\n\n🇨🇦 Trade Friction & Sovereign Re-shaping\n\n• India–Canada CEPA Round Six Wrap-Up: Official readouts from India's Ministry of Commerce & Industry confirm that Indian Commerce Secretary Rajesh Agrawal and Canadian Vice Minister of International Trade Glenn Purves concluded Round Six CEPA negotiations in New Delhi across goods, services, rules of origin, trade remedies, intellectual property, and investment promotion, locking in momentum toward year-end treaty finalization.\n\n💡 Strategic Advice & Market Actions\n\n• ⚠️ Prepare for Kinetic Interdiction Volatility Around Iran's 14-Tanker Convoy: Energy desks and marine underwriters must price in acute weekend-to-Monday escalation risk in the Persian Gulf and Gulf of Oman. Any U.S. naval interdiction of Tehran's 14-tanker blockade-breaking convoy will trigger immediate war-risk surcharge spikes and crude volatility.\n\n• 📊 Audit Western Saudi Terminal & Pipeline Contingencies: Supply chain and crude lifting teams utilizing Jeddah, Yanbu, or the East-West Pipeline must verify force-majeure and alternative loading protocols following Sunday's 01:42 local time Patriot PAC-2 ballistic missile intercept over the Mecca region.\n\n• ➡️ Position Tonnage for Brazil-to-Asia Arbitrage & Finalize CEPA Tariff Mapping: Chartering desks should allocate midsize and VLCC capacity toward West-to-East Atlantic crude flows as Chinese buyers substitute Brazilian barrels for Gulf grades, while India–Canada corporate compliance teams finalize product-origin audits ahead of December's concluding CEPA round.\n\nWould you like me to focus future alerts on specific chokepoint corridors (e.g., Strait of Hormuz vs. Red Sea/Yanbu), or adjust the tracking thresholds for Clarksons freight indices and bilateral trade treaties?",
-    "table": [
-      {
-        "indicator": "Chokepoint Security",
-        "signal_level": "HIGH",
-        "signal_label": "High Risk / Strike",
-        "detail": "Gulf News reports Tehran organizing 14 oil tankers to breach the U.S. naval blockade after 2 additional tankers were struck in Hormuz, bringing IMO-verified regional incidents to 138."
-      },
-      {
-        "indicator": "Military Threats",
-        "signal_level": "HIGH",
-        "signal_label": "High Risk / Strike",
-        "detail": "House of Saud logs a Saudi coalition Patriot PAC-2 intercepting a Houthi ballistic missile over western Saudi Arabia at 01:42 local time Nov 22 (triggering Mecca/Jeddah/Yanbu alerts), while Bahrain intercepts renewed Iranian aerial attacks and appeals to the UN Security Council."
-      },
-      {
-        "indicator": "Maritime Chokepoints",
-        "signal_level": "HIGH",
-        "signal_label": "High Risk / Veto",
-        "detail": "Middle East Eye confirms weekly Hormuz transits compressed ~65% to 115 outbound / 148 inbound, while Bab el-Mandeb transits hold ~22% below pre-blockade baselines amid Houthi coastal reinforcement."
-      },
-      {
-        "indicator": "Macro-Logistics",
-        "signal_level": "MEDIUM",
-        "signal_label": "Moderate Risk / Adaptive Routing",
-        "detail": "Clarksons Research holds the ClarkSea Index at $56,182/day (+2% WoW; +77% YoY) alongside $131.6B in YTD global offshore FIDs, while Kpler records MEG VLCC loadings easing to 7.4M bpd (from 9.3M bpd in Oct)."
-      },
-      {
-        "indicator": "Sovereign De-Risking",
-        "signal_level": "MEDIUM",
-        "signal_label": "Moderate Risk / Escort",
-        "detail": "India Press Information Bureau (PIB) confirms Round Six India–Canada CEPA talks concluded in New Delhi across goods, services, rules of origin, IP, and investment ahead of December's final ministerial round."
-      }
-    ]
   }
 ]
