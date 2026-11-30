@@ -614,39 +614,5 @@
         "detail": "WSJ and Tempo.co confirm the EU–Indonesia CEPA and IPA signed in Brussels (saving €600M/yr in duties from Jan 1, 2027), while CNA reports 29 deals signed in Singapore across services, RMB fast-payment links, and CSFTA 4.0."
       }
     ]
-  },
-  {
-    "timestamp": "2026-11-22T23:53:00+00:00",
-    "category": "Geopolitical",
-    "title": "The U.S. naval counter-blockade against Iranian ports has crossed its 130th consecutive day, while independent satellite analysts exposed an Iranian AIS spoofing operation involving the phantom…",
-    "impact_level": "HIGH",
-    "summary": "Market read: Oil bullish / XAU long.",
-    "details": "The U.S. naval counter-blockade against Iranian ports has crossed its 130th consecutive day, while independent satellite analysts exposed an Iranian AIS spoofing operation involving the phantom tanker Khat-Shekan amid active clustering of over 14 tankers near Kharg Island. Simultaneously, Yemeni government officials at the 12th Mediterranean Dialogues Forum in Naples issued an urgent warning over expanding Houthi coastal consolidation along the Bab el-Mandeb corridor following coalition troop withdrawals toward Aden. While Clarksons Research logs steady Strait of Hormuz crude throughput near 9 million bpd alongside restarted Iraq–Türkiye bypass flows, Singapore and China have formally launched negotiations for CSFTA Version 4.0 to anchor digital economy and cross-border data corridors against widening geopolitical trade friction.\n\n🔎 Intelligence Deep Dive & Core Developments\n\n🛢️ Middle East Oil & Chokepoint Risk\n\n• Blockade Day 130 & Phantom AIS Spoofing: Marking 130 consecutive days of the U.S. naval counter-blockade on November 22, maritime tracking analysts at TankerTrackers debunked live AIS broadcasts purporting to show an Iranian tanker named Khat-Shekan breaching the Strait of Hormuz, confirming the signal was a digital spoof unsupported by satellite imagery. However, satellite monitoring verifies that more than 14 oil tankers have clustered around Kharg Island as Foreign Minister Abbas Araghchi insists the blockade \"must be broken,\" while Al Jazeera notes Iranian-reported chokepoint incidents have accelerated to roughly three per day (~25 over the past week) alongside ongoing fires and chemical plumes from the stricken LPG carrier Tara Gas (The Telegraph).\n\n• Bab el-Mandeb Leverage & Yemen Coastal Collapse: Speaking at the 12th Mediterranean Dialogues Forum in Naples on November 22, Yemeni Foreign Minister Afrah Al-Zouba called for coordinated EU, Gulf, and Horn of Africa naval and institutional intervention to secure the Bab el-Mandeb Strait (Asharq Al-Awsat). Following the failure of October's government counteroffensive and the withdrawal of Southern Armed Forces to defend Aden—with Houthi units positioned at Al Kharaz camp just 60 kilometers from the port city—insurgent control over Yemen's Red Sea littoral grants Tehran critical secondary leverage over Asia–Europe shipping lanes.\n\n📊 Global Capacity & Freight Index Realignment",
-    "table": [
-      {
-        "indicator": "Chokepoint Security",
-        "signal_level": "HIGH",
-        "signal_label": "High Risk / Strike",
-        "detail": "Yahoo News / TankerTrackers exposes an AIS spoof for the non-existent tanker Khat-Shekan as >14 tankers gather off Kharg Island on Day 130 of the U.S. blockade; Al Jazeera logs ~25 Iranian-reported incidents over the past week (~3/day) alongside The Telegraph's confirmation of ongoing fires aboard the LPG carrier Tara Gas."
-      },
-      {
-        "indicator": "Maritime Chokepoints",
-        "signal_level": "HIGH",
-        "signal_label": "High Risk / Veto",
-        "detail": "Asharq Al-Awsat reports Yemeni Foreign Minister Afrah Al-Zouba warning in Naples of heightened Bab el-Mandeb and Red Sea interdiction risks as Houthi forces advance within 60 km of Aden after seizing coastal positions."
-      },
-      {
-        "indicator": "Macro-Logistics",
-        "signal_level": "MEDIUM",
-        "signal_label": "Moderate Risk / Adaptive Routing",
-        "detail": "Clarksons Research confirms Hormuz crude flows holding near 9m bpd as Iraq restarts a section of the Kirkuk–Ceyhan bypass pipeline, while the ClarkSea Index maintains a +77% YTD gain alongside global VLCC spot earnings near $519,000/day and a record 226m CGT ($700B) orderbook."
-      },
-      {
-        "indicator": "Sovereign De-Risking",
-        "signal_level": "MEDIUM",
-        "signal_label": "Moderate Risk / Escort",
-        "detail": "CNA and Mothership confirm Singapore and China signed an MOU to launch CSFTA 4.0 talks covering digital trade, cross-border data flows, AI, and procurement, while DW reports ASEAN–China South China Sea Code of Conduct talks stalled at 80% text completion."
-      }
-    ]
   }
 ]
