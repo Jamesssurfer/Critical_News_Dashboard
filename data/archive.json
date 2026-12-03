@@ -6947,7 +6947,9 @@
           "detail": "China continues bypassing the dollar system via yuan-based clearing for crude. PBoC is expected to fix the USD/CNY mid-point at 6.7093."
         }
       ]
-    },
+    }
+  ],
+  "past_6_months": [
     {
       "timestamp": "2026-09-04T04:00:00+00:00",
       "category": "Trade War",
@@ -7003,9 +7005,7 @@
           "detail": "Commodity desks tightly buffer energy profiles against structural chokepoint escalations as the regional conflict enters its seventh month."
         }
       ]
-    }
-  ],
-  "past_6_months": [
+    },
     {
       "timestamp": "2026-09-03T21:09:00+00:00",
       "category": "Trade War",
