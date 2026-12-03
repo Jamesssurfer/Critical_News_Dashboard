@@ -1,6 +1,46 @@
 {
   "past_2_weeks": [
     {
+      "timestamp": "2026-11-26T10:18:00+00:00",
+      "category": "Geopolitical",
+      "title": "Yemen's Houthi forces executed retaliatory strikes against Saudi Arabia's Red Sea ports of Jazan and Jeddah on Wednesday—landing a projectile inside Jazan port while Saudi air defenses intercepted a…",
+      "impact_level": "HIGH",
+      "summary": "Market read: Oil bullish / XAU long.",
+      "details": "Yemen's Houthi forces executed retaliatory strikes against Saudi Arabia's Red Sea ports of Jazan and Jeddah on Wednesday—landing a projectile inside Jazan port while Saudi air defenses intercepted a drone over Jeddah Islamic Port alongside four drones targeting the Ras Tanura oil refinery and ballistic missiles aimed at Riyadh. Simultaneously, UKMTO logged a close-proximity projectile explosion 50 nautical miles west of Dubai at 21:30 UTC on November 25 as Tehran vowed to tighten traffic control over the Strait of Hormuz and reported two more tankers ablaze from naval mines. While dual-chokepoint friction spreads directly into Red Sea and Persian Gulf port infrastructure, Ontario Economic Development Minister Victor Fedeli confirmed on November 26 that the India–Canada Comprehensive Economic Partnership Agreement (CEPA) is on fast-track for conclusion during Prime Minister Narendra Modi's December 11–12 visit to Canada.\n\n🔎 Intelligence Deep Dive & Core Developments\n\n🛢️ Middle East Oil & Chokepoint Risk\n\n• Retaliatory Strikes on Saudi Red Sea Ports & Ras Tanura: Hours after issuing evacuation warnings for Saudi Red Sea terminals, Yemen's Houthi forces launched coordinated cross-border strikes on Wednesday, November 25, hitting Jazan port with a projectile (causing minor infrastructure damage) and targeting Jeddah Islamic Port —Saudi Arabia's largest commercial gateway—where coalition air defenses intercepted an incoming drone (Bloomberg; Al Jazeera). Simultaneously, Saudi forces intercepted four Houthi drones aimed at the 550,000 bpd Ras Tanura refinery and crude export terminal on the Persian Gulf coast—scattering debris inside the complex—alongside ballistic missiles targeting Riyadh in retaliation for 105 coalition airstrikes across Hodeidah, Sanaa, and 10 Yemeni governorates.\n\n• Dubai Outer-Anchorage Detonation & Tightened Hormuz Control: Late Wednesday at 21:30 UTC, UKMTO logged a suspicious projectile explosion in close proximity to a commercial tanker 50 nautical miles west of Dubai, leaving the vessel undamaged and crew safe. The incident coincided with Iranian Foreign Ministry declarations that Tehran is actively tightening traffic enforcement over the Strait of Hormuz, alongside unverified Iranian military claims that two additional tankers caught fire after detonating naval mines inside and east of the waterway (Al Jazeera Live Desk).\n\n📊 Global Capacity & Freight Index Realignment\n\n• Clarksons Capacity Metrics & Inner-Gulf Exposure: According to Clarksons Research, the cross-segment ClarkSea Index holds at $56,182/day (+77% YoY) against an all-time high global bunker bill exceeding $220 billion and Jan–Oct shipbuilding orders of 2,859 vessels (79.7 million CGT). While Clarksons World Fleet Register notes Hormuz crude throughput has held near 10 million bpd (only 2 million bpd below 2025 averages), Wednesday's close-range explosion 50 nautical miles west of Dubai and drone intercepts over Ras Tanura signal that inner-Gulf loading terminals and Dubai approaches face widening kinetic spillover.\n\n🇨🇦 Trade Friction & Sovereign Re-shaping\n\n• Ontario Industrial Alignment & December 11–12 CEPA Sprint: In an exclusive briefing published Thursday, November 26, Ontario Minister of Economic Development, Job Creation and Trade Victor Fedeli confirmed that Prime Minister Narendra Modi's December 11–12 visit to Canada will put the bilateral trade reset on a fast track toward concluding the India–Canada CEPA by year-end (NDTV). Following the November 20 conclusion of Round Six talks in New Delhi, Ottawa and New Delhi are aligning advanced manufacturing, aerospace, automotive, and critical-mineral supply chains—positioning Ontario as a primary North American beachhead for Indian firms while scaling bilateral trade toward a $50 billion to $70 billion target by 2030 (Deccan Herald).\n\n💡 Strategic Advice & Market Actions\n\n• ⚠️ Audit Inner-Gulf & Red Sea Terminal Contingencies Immediately: Energy lifters and container carriers calling at Ras Tanura, Jebel Ali/Dubai approaches, Jeddah, and Jazan must enforce heightened terminal security protocols and verify force majeure coverage following Wednesday's simultaneous hits on Jazan port and drone intercepts over Jeddah and Ras Tanura.\n\n• 📊 Maintain Strict VHF Channel 16 & Route-Compliance Monitoring Off Dubai: Vessel masters operating within 50 nautical miles of Dubai and the southern Strait of Hormuz must adhere strictly to JMIC SEVERE-threat protocols, maintaining continuous bridge watch as projectile explosions push deeper into the southern Arabian Gulf.\n\n• ➡️ Finalize Bilateral Origin & Supply-Chain Mapping Ahead of Dec 11–12: Corporate compliance and procurement teams across Canada and India—particularly in aerospace, automotive, clean energy, and critical minerals—should complete product-origin audits ahead of Prime Minister Modi's December 11–12 visit to capture immediate Day-1 tariff and investment-facilitation advantages.",
+      "table": [
+        {
+          "indicator": "Maritime Chokepoints",
+          "signal_level": "HIGH",
+          "signal_label": "High Risk / Strike",
+          "detail": "Bloomberg and Al Jazeera confirm a Houthi projectile struck Jazan port (minor damage, no casualties) and a drone was intercepted over Jeddah Islamic Port on Nov 25 in retaliation for coalition strikes on Hodeidah."
+        },
+        {
+          "indicator": "Chokepoint Security",
+          "signal_level": "HIGH",
+          "signal_label": "High Risk / Strike",
+          "detail": "UKMTO logs a close-proximity projectile explosion 50nm west of Dubai at 21:30 UTC Nov 25 (crew safe, no damage), while Iranian state media reports 2 tankers hitting naval mines east/inside Hormuz alongside Tehran's pledge to tighten strait control."
+        },
+        {
+          "indicator": "Military Threats",
+          "signal_level": "HIGH",
+          "signal_label": "High Risk / Strike",
+          "detail": "Bloomberg confirms Saudi air defenses intercepted 4 Houthi drones targeting the 550,000 bpd Ras Tanura refinery and export hub (falling debris reported) plus ballistic missiles over Riyadh following 105 coalition strikes across Yemen in 24 hours."
+        },
+        {
+          "indicator": "Macro-Logistics",
+          "signal_level": "MEDIUM",
+          "signal_label": "Moderate Risk / Adaptive Routing",
+          "detail": "Clarksons Research holds the ClarkSea Index at $56,182/day (+77% YoY) with global bunker spend exceeding $220B and Jan–Oct newbuild orders at 2,859 ships (79.7m CGT); World Fleet Register maintains Hormuz crude flows near ~10m bpd (-2m bpd vs 2025)."
+        },
+        {
+          "indicator": "Sovereign De-Risking",
+          "signal_level": "MEDIUM",
+          "signal_label": "Moderate Risk / Escort",
+          "detail": "NDTV and Deccan Herald confirm India–Canada CEPA is positioned for announcement during PM Modi's Dec 11–12 visit to Canada toward a $50B–$70B 2030 trade target, anchoring Ontario aerospace, auto, and critical-mineral links."
+        }
+      ]
+    },
+    {
       "timestamp": "2026-11-25T20:50:00+00:00",
       "category": "Geopolitical",
       "title": "The UK Maritime Trade Operations (UKMTO) confirmed that three vessels transiting east through the Strait of Hormuz were struck by unidentified projectiles on November 24—with all three ships…",
@@ -583,7 +623,9 @@
           "detail": "Clarksons Research reports Jan–Oct 2026 global newbuild contracting at a record 2,859 ships (79.7m CGT)—more than double the 10-year average—while Hormuz crude flows hold steady near 9m bpd and Brent eases to $89.95/bbl."
         }
       ]
-    },
+    }
+  ],
+  "past_1_month": [
     {
       "timestamp": "2026-11-19T10:01:00+00:00",
       "category": "Geopolitical",
@@ -617,9 +659,7 @@
           "detail": "CNBC and The Standard confirm Trump, Xi, and Putin gathering in Shenzhen on Nov 19 for trilateral talks on Iran, Ukraine, and trade, while Trump and Canadian PM Carney hold bilateral trade talks on the summit sidelines."
         }
       ]
-    }
-  ],
-  "past_1_month": [
+    },
     {
       "timestamp": "2026-11-18T17:17:00+00:00",
       "category": "Geopolitical",
@@ -6919,7 +6959,9 @@
           "detail": "Intense blockade architecture chokes off oil inflows, shrinking Iran's total core trade parameters by up to one-third."
         }
       ]
-    },
+    }
+  ],
+  "past_6_months": [
     {
       "timestamp": "2026-09-04T09:08:00+00:00",
       "category": "Trade War",
@@ -6947,9 +6989,7 @@
           "detail": "China continues bypassing the dollar system via yuan-based clearing for crude. PBoC is expected to fix the USD/CNY mid-point at 6.7093."
         }
       ]
-    }
-  ],
-  "past_6_months": [
+    },
     {
       "timestamp": "2026-09-04T04:00:00+00:00",
       "category": "Trade War",
