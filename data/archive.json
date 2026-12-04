@@ -1,6 +1,34 @@
 {
   "past_2_weeks": [
     {
+      "timestamp": "2026-11-27T08:07:00+00:00",
+      "category": "Geopolitical",
+      "title": "Very Large Crude Carriers (VLCCs) loading inside the Arabian Gulf and transiting the Strait of Hormuz to China are still earning over $1 million per day—roughly triple the return of a Gulf of Oman…",
+      "impact_level": "HIGH",
+      "summary": "Market read: Oil bullish / XAU long.",
+      "details": "Very Large Crude Carriers (VLCCs) loading inside the Arabian Gulf and transiting the Strait of Hormuz to China are still earning over $1 million per day—roughly triple the return of a Gulf of Oman loading—prompting more than three-quarters of the global LR2 tanker fleet to switch into dirty cargo trades. Simultaneously, Iran's Persian Gulf Strait Authority added 26 tugboats and offshore support vessels to its sanctioned target list alongside an International Maritime Organization (IMO) advisory warning ships to avoid the strait outright, while year-to-date 2026 global crude and dirty-product volumes have contracted 5% year-on-year amid persistent Hormuz and Red Sea disruptions.\n\n🔎 Intelligence Deep Dive & Core Developments\n\n🛢️ Middle East Oil & Chokepoint Risk\n\n• Inner-Gulf VLCC Risk Premiums & LR2 Fleet Conversion: Market assessments published via Hellenic Shipping News confirm that Middle East Gulf–China VLCC (TD3C) earnings rose 3.1% between November 13 and 20 to reach $1.09 million/day—nearly triple the earnings of Gulf of Oman-to-China (TD34) loadings, where Worldscale rates fell 61% from 841 on October 8 to 328 on November 20. Because transit risk premiums remain heavily concentrated inside the Strait of Hormuz, TD3C Worldscale points climbed from 1.6 to 3.1 times TD34, keeping crude above $90/bbl and incentivizing over three-quarters of global LR2 product tankers to switch into dirty cargo trades (Signal Ocean).\n\n• Tugboat Targeting & Salvage Escalation: Alongside an IMO advisory urging vessels to avoid the Strait of Hormuz outright and reiterated warnings from the Swedish Club against non-essential passages, Iran's Persian Gulf Strait Authority expanded its sanctioned target registry to include 26 tugboats and offshore support vessels (Hellenic Shipping News). Orbital Risk Intelligence confirmed three tugboats have already been struck in 2026, raising severe operational hazards for emergency towing and salvage operations following weekly shipping attacks averaging 1 to 1.5 strikes per day (Rystad Energy).\n\n• Fujairah Waits & Saudi OSP Adjustments: Ship-to-ship (STS) transfers in the Gulf of Oman and loadings at Fujairah continue to sustain regional export flows, with Signal Ocean data showing Fujairah loading wait times improving from a median of 190 hours in September to 138 hours in November. To offset elevated buyer freight costs, Saudi Aramco priced November Arab Light to Asia at $5.00/bbl below the Oman/Dubai average (a $3.00/bbl cut), with market reports indicating a wider discount for December.\n\n📊 Global Capacity & Freight Index Realignment\n\n• BIMCO Seaborne Volume Contraction & Segment Divergence: According to BIMCO Chief Shipping Analyst Niels Rasmussen in Hellenic Shipping News, cumulative 2026 seaborne crude and dirty-product volumes are down 5% year-on-year while clean-product volumes have fallen 11% year-on-year, driven by Strait of Hormuz disruptions, the Houthi blockade of Saudi Red Sea exports, and attacks on Russian refineries and Black Sea vessels (where Russian clean-product exports have averaged 58% below 2025 levels since Q3). Middle East tanker exports over the past four weeks reached 75% of pre-war norms, while November 1–22 Arabian Gulf–China VLCC net supply rose 13.2% from October to average 93.2 vessels (peaking at 106 on November 11) against loadings of 5.8 cargoes/day (11.1 million bpd). Across other routes between November 13 and 20, US Gulf–China VLCC (TD22) earnings rebounded 11.4% to $258,000/day (with 7 cargoes loaded in Nov 1–22), whereas Suezmax TD23 fell 5.4% to $619,000/day and Aframax TD8 dropped 6.3% to $320,000/day.\n\n🌐 Diplomatic & Sovereign De-Risking Outlook\n\n• Qatari Mediation Deadlock & November 29 OPEC+ Scenarios: Diplomatic efforts mediated by Qatar between U.S. and Iranian officials to reopen the Strait of Hormuz remain unresolved amid Tehran's demand to lift the U.S. naval blockade on Iranian ports and a severe-threat reaffirmation from the Joint Maritime Information Center (JMIC) (Hellenic Shipping News). Looking toward the November 29 OPEC+ meeting and 2027–2028 fleet deliveries, BIMCO modeled both \"SoH open\" and \"SoH closed\" trajectories—projecting freight rates to moderate in both cases as newbuild ship supply grows, while retaining a persistent structural risk premium under a prolonged \"SoH closed\" scenario.\n\n💡 Strategic Advice & Market Actions\n\n• ⚠️ Audit Salvage & Towage Contingencies in the Strait of Hormuz: Maritime risk managers and marine insurers must verify emergency response availability before fixing inner-Gulf voyages; Iran's addition of 26 tugboats and offshore vessels to its target list directly threatens commercial salvage and towage support inside the strait.\n\n• 📊 Hedge Clean-Product Tanker Tightness Driven by LR2 Fleet Switching: Chartering desks and refined-product traders should lock in forward clean-tonnage coverage, as >75% of global LR2 tankers shifting into dirty trades is tightening clean-product supply alongside an 11% YoY contraction in global clean-product volumes.\n\n• ➡️ Exploit Gulf of Oman STS & Fujairah Loading Windows Ahead of Nov 29 OPEC+: Energy procurement teams seeking to avoid $1.09M/day inner-Gulf VLCC war-risk premiums should leverage improved Fujairah loading wait times (138 hours, down from 190 hours in September) and Gulf of Oman STS transfers while positioning hedges for Sunday's November 29 OPEC+ policy decision.",
+      "table": [
+        {
+          "indicator": "Chokepoint Security",
+          "signal_level": "HIGH",
+          "signal_label": "High Risk / Strike",
+          "detail": "Hellenic Shipping News reports Iran's Persian Gulf Strait Authority added 26 tugboats and offshore vessels to its sanctioned target list (3 tugs already struck in 2026); Swedish Club and IMO advise avoiding Hormuz outright as JMIC reaffirms severe threat levels."
+        },
+        {
+          "indicator": "Macro-Logistics & Capacity",
+          "signal_level": "HIGH",
+          "signal_label": "High Risk / Veto",
+          "detail": "Hellenic Shipping News logs MEG–China VLCC (TD3C) earnings rising 3.1% to $1.09M/day (triple Gulf of Oman TD34 loadings), prompting >75% of global LR2 tankers to switch to dirty trades; BIMCO reports YTD 2026 crude/dirty volumes down 5% YoY and clean-product volumes down 11% YoY."
+        },
+        {
+          "indicator": "Supply & Diplomatic Outlook",
+          "signal_level": "MEDIUM",
+          "signal_label": "Moderate Risk / Adaptive Routing",
+          "detail": "Hellenic Shipping News notes Arabian Gulf–China VLCC net supply averaged 93.2 vessels in Nov 1–22 (+13.2% vs Oct) with loadings at 5.8 cargoes/day (11.1M bpd), while Qatari mediation remains unresolved ahead of the Nov 29 OPEC+ meeting."
+        }
+      ]
+    },
+    {
       "timestamp": "2026-11-26T23:51:00+00:00",
       "category": "Geopolitical",
       "title": "Maritime security and chokepoint conditions can shift rapidly, so check real-time maritime security advisories, port authorities, and official government or emergency channels alongside market…",
@@ -651,7 +679,9 @@
           "detail": "Northeast Now and New Indian Express confirm Round Six India-Canada CEPA talks wrap Nov 20 in New Delhi with 3 chapters closed across 16 policy areas, ahead of PM Modi's Dec 11–12 visit to Toronto and Ottawa to sign a defence pact and finalize trade terms toward a $70B 2030 target."
         }
       ]
-    },
+    }
+  ],
+  "past_1_month": [
     {
       "timestamp": "2026-11-20T08:33:00+00:00",
       "category": "Geopolitical",
@@ -685,9 +715,7 @@
           "detail": "Clarksons Research holds the ClarkSea Index at $64,148/day (+77% YTD) with VLCC earnings at $519,000/day and global newbuild orderbooks at a record 226m CGT ($700bn); Caixin Global confirms negative-list and anti-reversal clauses in the upgraded China-ROK FTA."
         }
       ]
-    }
-  ],
-  "past_1_month": [
+    },
     {
       "timestamp": "2026-11-19T19:19:00+00:00",
       "category": "Trade War",
@@ -6971,7 +6999,9 @@
           "detail": "China completely rejects the secondary sanctions, shifting all blacklisted oil trade to alternative yuan-based clearing systems."
         }
       ]
-    },
+    }
+  ],
+  "past_6_months": [
     {
       "timestamp": "2026-09-05T09:08:00+00:00",
       "category": "Trade War",
@@ -6999,9 +7029,7 @@
           "detail": "FinCEN and the U.S. Treasury blacklisted eight Iranian tankers and China's prominent Shandong Shouguang Luqing Petrochemical refinery. The U.S.-Canada September 8 counter-tariff firewall remains locked."
         }
       ]
-    }
-  ],
-  "past_6_months": [
+    },
     {
       "timestamp": "2026-09-05T02:54:00+00:00",
       "category": "Trade War",

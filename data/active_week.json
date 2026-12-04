@@ -1,5 +1,123 @@
 [
   {
+    "timestamp": "2026-12-04T20:30:00+00:00",
+    "category": "Geopolitical",
+    "title": "UKMTO confirmed four commercial vessels—three tankers and a tugboat—were struck by projectiles in the Strait of Hormuz and Gulf of Oman over the past 96 hours without casualties, keeping Hormuz at…",
+    "impact_level": "HIGH",
+    "summary": "Market read: Oil bullish / XAU long.",
+    "details": "UKMTO confirmed four commercial vessels—three tankers and a tugboat—were struck by projectiles in the Strait of Hormuz and Gulf of Oman over the past 96 hours without casualties, keeping Hormuz at SEVERE threat status alongside heavy port congestion at Fujairah and Khor Fakkan. Simultaneously, Trading Economics and Fortune show Brent crude retreating over 2% to $90.88–$93.38/bbl as rising U.S. crude inventories (+3.29M barrels) and record domestic production offset Gulf supply fears, while Xeneta reports Far East–Europe container spot rates surging 13.9%–17.2% on the week. In Ottawa and New Delhi, bilateral momentum builds ahead of Prime Minister Narendra Modi's December 11–12 visit to Toronto and Ottawa to advance the India–Canada CEPA.\n\n🔎 Intelligence Deep Dive & Core Developments\n\n🛢️ Middle East Oil & Chokepoint Risk\n\n• 96-Hour Projectile Toll & Gulf Port Bottlenecks: In its Thursday summary report, UKMTO confirmed four commercial vessels—three tankers and one tugboat—were struck by unknown projectiles over a 96-hour window (three inside the Strait of Hormuz and one in the Gulf of Oman) with all crews reported safe. Commercial transit volume through Hormuz remains severely depressed, driving acute vessel bunching and berth congestion at Fujairah and Khor Fakkan as operators stage outside the chokepoint.\n\n• Crude Pullback Despite Kinetic Attrition: Despite ongoing maritime strikes and Iranian military warnings against regional oil terminals, Trading Economics and Fortune show Brent crude sliding over 2% on Friday to $90.88–$93.38/bbl (WTI at $82.56–$84.36/bbl). Market sentiment weighed a larger-than-expected 3.288-million-barrel U.S. crude inventory build (to 422.2M barrels) and six consecutive weeks of record U.S. output against Persian Gulf disruption risks.\n\n📊 Global Capacity & Freight Index Realignment\n\n• Asia–Europe Spot Surge vs. Transpacific Softness: According to Xeneta's December 4 weekly update and XSI®-C daily index, early-December carrier rate hikes pushed Far East–Mediterranean spot averages up 17.2% WoW to $6,048/FEU and Far East–North Europe up 13.9% to $3,839/FEU ($3,842/FEU on XSI®-C), with mid-high market spreads widening sharply (+19.7% Med / +17.8% North Europe) and signaling the rate peak has not yet been reached. Conversely, Transpacific rates continued sliding, with Far East–U.S. East Coast dropping below $10,000/FEU ($9,834/FEU, down 13% MoM) and Far East–U.S. West Coast easing to $7,484/FEU (-10.2% MoM).\n\n🌐 Sovereign & Diplomatic Friction\n\n• India–Canada CEPA Pre-Summit Sprint: Ahead of Prime Minister Narendra Modi's December 11–12 bilateral visit to Toronto and Ottawa—the first by an Indian premier since 2015—India's Commerce Secretary confirmed negotiations on the India–Canada CEPA are at an advanced stage following six rounds of talks (Economic Times; News18). Both governments aim to conclude the pact by year-end to diversify away from U.S. tariff exposure and scale bilateral trade toward CAD 70 billion ($50 billion) by 2030.\n\n💡 Strategic Advice & Market Actions\n\n• ⚠️ Factor Fujairah & Khor Fakkan Congestion Into Gulf Bunkering & Crew Changes: Maritime operations teams must build 48–72 hour buffer windows for Gulf of Oman port calls and maintain SEVERE anti-projectile and citadel protocols across all Strait of Hormuz transits.\n\n• 📊 Lock In Asia–Europe Q1 Allocations Before Secondary Mid-High Rate Spikes: Supply chain procurement desks moving cargo from the Far East to North Europe or the Mediterranean should secure contracted space immediately, as Xeneta's widening mid-high rate spread (+17.8% to +19.7%) indicates further upward spot momentum into year-end.\n\n• ➡️ Finalize Bilateral HS-Code & Supply Chain Readiness Ahead of Dec 11–12: Trade compliance teams operating across India and Canada should complete origin-rule audits before next week's Toronto–Ottawa summit to capture early tariff-reduction pathways.\n\nYour Critical News Agent configuration and tracking baseline are now active in this thread—let me know if you would like to:\n\n• Set a targeted alert threshold (e.g., Brent crude breaking above $95/bbl or new UKMTO kinetic advisories)\n\n• Narrow the focus to a specific corridor or sector (such as Singapore-flagged fleet advisories, container spot rates, or India–Canada CEPA tariff schedules)",
+    "table": [
+      {
+        "indicator": "Chokepoint Security",
+        "signal_level": "HIGH",
+        "signal_label": "High Risk / Strike",
+        "detail": "UKMTO / Bastille Post confirms 4 vessels (3 tankers, 1 tugboat) struck over 96 hours (3 in Strait of Hormuz, 1 in Gulf of Oman; zero casualties), holding Hormuz at SEVERE threat status with acute congestion in Fujairah and Khor Fakkan."
+      },
+      {
+        "indicator": "Maritime Chokepoints",
+        "signal_level": "HIGH",
+        "signal_label": "High Risk / Veto",
+        "detail": "UKMTO maintains the southern Red Sea, Bab el-Mandeb, and Gulf of Aden at SUBSTANTIAL threat level following Houthi target warnings on Saudi Red Sea ports (Seatrade Maritime)."
+      },
+      {
+        "indicator": "Macro-Logistics & Energy Flows",
+        "signal_level": "MEDIUM",
+        "signal_label": "Moderate Risk / Adaptive Routing",
+        "detail": "Xeneta logs Far East–Mediterranean spot rates up 17.2% ($6,048/FEU) and Far East–North Europe up 13.9% ($3,839/FEU; XSI®-C at $3,842/FEU), while Drewry WCI holds at $4,308/FEU (+7% WoW) and Brent retreats to $90.88–$93.38/bbl."
+      },
+      {
+        "indicator": "Sovereign De-Risking",
+        "signal_level": "MEDIUM",
+        "signal_label": "Moderate Risk / Escort",
+        "detail": "News18 and Economic Times confirm advanced-stage India–Canada CEPA talks ahead of PM Modi's December 11–12 Toronto–Ottawa visit targeting CAD 70B ($50B) trade by 2030."
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-04T14:46:00+00:00",
+    "category": "Geopolitical",
+    "title": "Brent crude futures slipped to $92.10 per barrel and WTI eased to $83.58 on December 4 amid thin year-end trading, rising U.S. commercial crude inventories (up 3.3 million barrels to 422.2 million…",
+    "impact_level": "HIGH",
+    "summary": "Market read: Oil bullish / XAU long.",
+    "details": "Brent crude futures slipped to $92.10 per barrel and WTI eased to $83.58 on December 4 amid thin year-end trading, rising U.S. commercial crude inventories (up 3.3 million barrels to 422.2 million barrels), and 2027 surplus projections—even as Iran and Yemen's Houthis continued active strikes on commercial tankers and Gulf energy infrastructure. Simultaneously, updated daily container freight benchmarks from the Xeneta Shipping Index (XSI®-C) track shifting carrier pricing across major global trade lanes, while OPEC+ internal friction intensified over Iraq's push to expand its production quota from 4.431 million bpd to 5.9 million bpd amid delayed SOMO crude loadings.\n\n🔎 Intelligence Deep Dive & Core Developments\n\n🛢️ Middle East Oil & Chokepoint Risk\n\n• Continued Tanker & Gulf Infrastructure Strikes vs. Crude Pullback: According to See News, crude oil benchmarks extended losses in thin year-end trading on December 4—leaving Brent at $92.10/bbl (by 0421 GMT) and WTI at $83.58/bbl after falling $1.94 and $2.20 respectively on December 3—even as Iranian and Yemeni Houthi forces sustained attacks against commercial tankers and Gulf energy facilities. This physical attrition follows UKMTO logging over 35 maritime incidents in October and at least 22 in November, alongside CENTCOM's November 29 strike against an Iranian unmanned surface vessel attempting to lay sea mines in the Strait of Hormuz.\n\n• Divergent Gulf Flow Estimates & Blockade Depletion: While U.S. naval tanker protection initiated in May helped Middle East exports reach 19.2 million bpd in October (near the 19.5 million bpd pre-war norm), November tracking varied sharply across data providers—with Kpler citing a drop in Persian Gulf crude exports from 23.29 million bpd in mid-October to 9.02 million bpd in late November, whereas Rystad Energy and Vortexa indicated November Gulf flows averaged roughly 13 million bpd or remained above 80% of pre-war levels (See News). Concurrently, China's Hormuz crude imports rebounded from under 900,000 bpd in April to over 5 million bpd in November, while the U.S. naval blockade reduced Iran's floating oil storage off Malaysia and Singapore from 136 million barrels at the war's outset to zero.",
+    "table": [
+      {
+        "indicator": "Chokepoint Security",
+        "signal_level": "HIGH",
+        "signal_label": "High Risk / Strike",
+        "detail": "See News confirms Iran and Yemen's Houthis continued strikes on commercial tankers and Gulf energy infrastructure through Dec 4, alongside UKMTO logging ≥22 incidents in Nov and CENTCOM striking an Iranian mine-laying USV on Nov 29."
+      },
+      {
+        "indicator": "Macro-Logistics & Capacity",
+        "signal_level": "MEDIUM",
+        "signal_label": "Moderate Risk / Adaptive Routing",
+        "detail": "Xeneta Shipping Index (XSI®-C) logs Dec 4 daily container freight updates across major global trade lanes, while See News tracks Brent at $92.10/bbl and WTI at $83.58/bbl as EIA crude inventories rise 3.3M barrels to 422.2M bbl and U.S. SPR hits 270.5M bbl (lowest since Aug 1982)."
+      },
+      {
+        "indicator": "Sovereign & OPEC+ Friction",
+        "signal_level": "HIGH",
+        "signal_label": "High Risk / Veto",
+        "detail": "See News reports Iraq seeking a quota hike from 4.431M bpd to 5.9M bpd amid delayed SOMO loadings of 20M–30M barrels, while U.S. blockade depletes Iran's floating storage off Malaysia/Singapore from 136M bbl to zero and Israel's Gadi Eisenkot moves to form a minority government."
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-04T11:05:00+00:00",
+    "category": "Geopolitical",
+    "title": "United Nations Secretary-General António Guterres addressed the UN Security Council regarding ongoing maritime navigation restrictions and commercial shipping disruptions across the Strait of Hormuz…",
+    "impact_level": "HIGH",
+    "summary": "Market read: Oil bullish / XAU long.",
+    "details": "United Nations Secretary-General António Guterres addressed the UN Security Council regarding ongoing maritime navigation restrictions and commercial shipping disruptions across the Strait of Hormuz and Middle East corridors, warning that prolonged chokepoint instability could fuel broader global instability and spark additional conflicts. Simultaneously, Guterres urged the immediate restoration of freedom of navigation and an end to attacks on commercial vessels, underscoring heightened international diplomatic alarm over sustained maritime attrition across key energy and trade arteries.",
+    "table": [
+      {
+        "indicator": "Chokepoint Security",
+        "signal_level": "HIGH",
+        "signal_label": "High Risk / Veto",
+        "detail": "The National News confirms UN Secretary-General António Guterres addressed the UN Security Council on Dec 3 regarding ongoing navigation restrictions and shipping disruptions across the Strait of Hormuz and Middle East corridors."
+      },
+      {
+        "indicator": "Military & Geopolitical Escalation",
+        "signal_level": "HIGH",
+        "signal_label": "High Risk / Strike",
+        "detail": "The National News logs Guterres warning that prolonged maritime disruptions could trigger wider global instability and new conflicts while calling for an immediate halt to commercial vessel attacks."
+      },
+      {
+        "indicator": "Macro-Logistics & Trade Flows",
+        "signal_level": "MEDIUM",
+        "signal_label": "Moderate Risk / Adaptive Routing",
+        "detail": "Sustained restrictions across Middle East maritime corridors remain under direct UN Security Council scrutiny as global supply chains absorb ongoing freedom-of-navigation challenges."
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-04T10:29:00+00:00",
+    "category": "Geopolitical",
+    "title": "The Drewry World Container Index (WCI) surged 7% to $4,308 per 40-foot container in its latest Thursday assessment—reversing late-November softness as spot rates and capacity pressures tightened…",
+    "impact_level": "HIGH",
+    "summary": "Market read: Oil bullish / XAU long.",
+    "details": "The Drewry World Container Index (WCI) surged 7% to $4,308 per 40-foot container in its latest Thursday assessment—reversing late-November softness as spot rates and capacity pressures tightened across major East–West trade routes. Released following the prior briefing window, this benchmark jump across Asia–Europe and Transpacific corridors signals that December carrier rate hikes and capacity adjustments are actively resetting global container freight floors.\n\n🔎 Intelligence Deep Dive & Core Developments\n\n📊 Global Capacity & Freight Index Realignment\n\n• Drewry WCI Rebound to $4,308/FEU: According to the Thursday, December 3 benchmark assessment published on the Drewry World Container Index, the composite global container rate climbed 7% week-on-week to reach $4,308 per 40-foot container (FEU), up from $4,032/FEU in the prior weekly reading.\n\n• East–West Spot Rate & Capacity Tightening: The 7% composite surge reflects upward spot rate movements and tighter vessel capacity/demand balances across major East–West trade lanes—including Asia–Europe and Transpacific corridors—confirming that early-December carrier rate adjustments and blank sailing schedules are gaining traction across liner networks.\n\n🛢️ Middle East Oil & Chokepoint Risk\n\n• Sustained Dual-Chokepoint Threat Posture: While no newly verified maritime kinetic incidents have been logged since the December 4 morning watch, commercial shipping across the Persian Gulf and Red Sea continues to operate under severe war-risk surcharges and heightened bridge-watch advisories following Speaker Mohammad Bagher Ghalibaf's threats against regional terminals and ongoing Houthi cross-border missile/drone activity.\n\n💡 Strategic Advice & Market Actions\n\n• ⚠️ Re-Benchmark Q1 Container Freight Budgets Against the $4,308/FEU WCI Breakout: Supply chain procurement desks must audit active December and Q1 spot allocations immediately following the 7% weekly surge in the Drewry World Container Index and lock in contract ceilings ahead of pre-Lunar New Year demand peaks.\n\n• 📊 Account for Tightening Asia–Europe & Transpacific Capacity: Logistics planners moving cargo on East–West headhaul corridors should book space further in advance and build buffer lead times to absorb ongoing blank sailings and schedule adjustments.\n\n• ➡️ Maintain Severe-Threat Bridge Watch & Terminal Contingencies in the Gulf and Red Sea: Maritime risk managers must keep heightened anti-projectile, mine-avoidance, and Omani port-diversion protocols (Duqm/Salalah/Fujairah) active across Persian Gulf and Red Sea transits.",
+    "table": [
+      {
+        "indicator": "Macro-Logistics & Capacity",
+        "signal_level": "HIGH",
+        "signal_label": "High Risk / Strike",
+        "detail": "Drewry World Container Index jumped 7% to $4,308/FEU on Dec 3 (reversing last week's 3% dip to $4,032/FEU) with higher spot rates and tighter capacity metrics across Asia–Europe and Transpacific lanes."
+      },
+      {
+        "indicator": "Chokepoint Security",
+        "signal_level": "HIGH",
+        "signal_label": "High Risk / Strike",
+        "detail": "Strait of Hormuz remains under SEVERE threat posture following Iranian Parliament Speaker Ghalibaf's warning against Persian Gulf ships, docks, and pipelines and late-Nov disclosures of ≥15 escorted vessels struck."
+      },
+      {
+        "indicator": "Maritime Chokepoints",
+        "signal_level": "HIGH",
+        "signal_label": "High Risk / Strike",
+        "detail": "Bab el-Mandeb and Red Sea corridors remain on high alert following Saudi-led coalition intercepts of a Houthi cruise missile aimed at Riyadh and strikes targeting Jeddah port and Eastern Province gas facilities."
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-03T16:53:00+00:00",
     "category": "Geopolitical",
     "title": "Iranian Parliament Speaker Mohammad Bagher Ghalibaf warned that Tehran will block Persian Gulf oil exports across ships, docks, and pipelines if the U.S. naval blockade continues—describing the…",
@@ -468,34 +586,6 @@
         "signal_level": "HIGH",
         "signal_label": "High Risk / Veto",
         "detail": "Bab el-Mandeb and Red Sea corridors remain on high alert following Houthi strikes on Jazan port and drone intercepts over Jeddah Islamic Port and Ras Tanura."
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-11-27T08:07:00+00:00",
-    "category": "Geopolitical",
-    "title": "Very Large Crude Carriers (VLCCs) loading inside the Arabian Gulf and transiting the Strait of Hormuz to China are still earning over $1 million per day—roughly triple the return of a Gulf of Oman…",
-    "impact_level": "HIGH",
-    "summary": "Market read: Oil bullish / XAU long.",
-    "details": "Very Large Crude Carriers (VLCCs) loading inside the Arabian Gulf and transiting the Strait of Hormuz to China are still earning over $1 million per day—roughly triple the return of a Gulf of Oman loading—prompting more than three-quarters of the global LR2 tanker fleet to switch into dirty cargo trades. Simultaneously, Iran's Persian Gulf Strait Authority added 26 tugboats and offshore support vessels to its sanctioned target list alongside an International Maritime Organization (IMO) advisory warning ships to avoid the strait outright, while year-to-date 2026 global crude and dirty-product volumes have contracted 5% year-on-year amid persistent Hormuz and Red Sea disruptions.\n\n🔎 Intelligence Deep Dive & Core Developments\n\n🛢️ Middle East Oil & Chokepoint Risk\n\n• Inner-Gulf VLCC Risk Premiums & LR2 Fleet Conversion: Market assessments published via Hellenic Shipping News confirm that Middle East Gulf–China VLCC (TD3C) earnings rose 3.1% between November 13 and 20 to reach $1.09 million/day—nearly triple the earnings of Gulf of Oman-to-China (TD34) loadings, where Worldscale rates fell 61% from 841 on October 8 to 328 on November 20. Because transit risk premiums remain heavily concentrated inside the Strait of Hormuz, TD3C Worldscale points climbed from 1.6 to 3.1 times TD34, keeping crude above $90/bbl and incentivizing over three-quarters of global LR2 product tankers to switch into dirty cargo trades (Signal Ocean).\n\n• Tugboat Targeting & Salvage Escalation: Alongside an IMO advisory urging vessels to avoid the Strait of Hormuz outright and reiterated warnings from the Swedish Club against non-essential passages, Iran's Persian Gulf Strait Authority expanded its sanctioned target registry to include 26 tugboats and offshore support vessels (Hellenic Shipping News). Orbital Risk Intelligence confirmed three tugboats have already been struck in 2026, raising severe operational hazards for emergency towing and salvage operations following weekly shipping attacks averaging 1 to 1.5 strikes per day (Rystad Energy).\n\n• Fujairah Waits & Saudi OSP Adjustments: Ship-to-ship (STS) transfers in the Gulf of Oman and loadings at Fujairah continue to sustain regional export flows, with Signal Ocean data showing Fujairah loading wait times improving from a median of 190 hours in September to 138 hours in November. To offset elevated buyer freight costs, Saudi Aramco priced November Arab Light to Asia at $5.00/bbl below the Oman/Dubai average (a $3.00/bbl cut), with market reports indicating a wider discount for December.\n\n📊 Global Capacity & Freight Index Realignment\n\n• BIMCO Seaborne Volume Contraction & Segment Divergence: According to BIMCO Chief Shipping Analyst Niels Rasmussen in Hellenic Shipping News, cumulative 2026 seaborne crude and dirty-product volumes are down 5% year-on-year while clean-product volumes have fallen 11% year-on-year, driven by Strait of Hormuz disruptions, the Houthi blockade of Saudi Red Sea exports, and attacks on Russian refineries and Black Sea vessels (where Russian clean-product exports have averaged 58% below 2025 levels since Q3). Middle East tanker exports over the past four weeks reached 75% of pre-war norms, while November 1–22 Arabian Gulf–China VLCC net supply rose 13.2% from October to average 93.2 vessels (peaking at 106 on November 11) against loadings of 5.8 cargoes/day (11.1 million bpd). Across other routes between November 13 and 20, US Gulf–China VLCC (TD22) earnings rebounded 11.4% to $258,000/day (with 7 cargoes loaded in Nov 1–22), whereas Suezmax TD23 fell 5.4% to $619,000/day and Aframax TD8 dropped 6.3% to $320,000/day.\n\n🌐 Diplomatic & Sovereign De-Risking Outlook\n\n• Qatari Mediation Deadlock & November 29 OPEC+ Scenarios: Diplomatic efforts mediated by Qatar between U.S. and Iranian officials to reopen the Strait of Hormuz remain unresolved amid Tehran's demand to lift the U.S. naval blockade on Iranian ports and a severe-threat reaffirmation from the Joint Maritime Information Center (JMIC) (Hellenic Shipping News). Looking toward the November 29 OPEC+ meeting and 2027–2028 fleet deliveries, BIMCO modeled both \"SoH open\" and \"SoH closed\" trajectories—projecting freight rates to moderate in both cases as newbuild ship supply grows, while retaining a persistent structural risk premium under a prolonged \"SoH closed\" scenario.\n\n💡 Strategic Advice & Market Actions\n\n• ⚠️ Audit Salvage & Towage Contingencies in the Strait of Hormuz: Maritime risk managers and marine insurers must verify emergency response availability before fixing inner-Gulf voyages; Iran's addition of 26 tugboats and offshore vessels to its target list directly threatens commercial salvage and towage support inside the strait.\n\n• 📊 Hedge Clean-Product Tanker Tightness Driven by LR2 Fleet Switching: Chartering desks and refined-product traders should lock in forward clean-tonnage coverage, as >75% of global LR2 tankers shifting into dirty trades is tightening clean-product supply alongside an 11% YoY contraction in global clean-product volumes.\n\n• ➡️ Exploit Gulf of Oman STS & Fujairah Loading Windows Ahead of Nov 29 OPEC+: Energy procurement teams seeking to avoid $1.09M/day inner-Gulf VLCC war-risk premiums should leverage improved Fujairah loading wait times (138 hours, down from 190 hours in September) and Gulf of Oman STS transfers while positioning hedges for Sunday's November 29 OPEC+ policy decision.",
-    "table": [
-      {
-        "indicator": "Chokepoint Security",
-        "signal_level": "HIGH",
-        "signal_label": "High Risk / Strike",
-        "detail": "Hellenic Shipping News reports Iran's Persian Gulf Strait Authority added 26 tugboats and offshore vessels to its sanctioned target list (3 tugs already struck in 2026); Swedish Club and IMO advise avoiding Hormuz outright as JMIC reaffirms severe threat levels."
-      },
-      {
-        "indicator": "Macro-Logistics & Capacity",
-        "signal_level": "HIGH",
-        "signal_label": "High Risk / Veto",
-        "detail": "Hellenic Shipping News logs MEG–China VLCC (TD3C) earnings rising 3.1% to $1.09M/day (triple Gulf of Oman TD34 loadings), prompting >75% of global LR2 tankers to switch to dirty trades; BIMCO reports YTD 2026 crude/dirty volumes down 5% YoY and clean-product volumes down 11% YoY."
-      },
-      {
-        "indicator": "Supply & Diplomatic Outlook",
-        "signal_level": "MEDIUM",
-        "signal_label": "Moderate Risk / Adaptive Routing",
-        "detail": "Hellenic Shipping News notes Arabian Gulf–China VLCC net supply averaged 93.2 vessels in Nov 1–22 (+13.2% vs Oct) with loadings at 5.8 cargoes/day (11.1M bpd), while Qatari mediation remains unresolved ahead of the Nov 29 OPEC+ meeting."
       }
     ]
   }
