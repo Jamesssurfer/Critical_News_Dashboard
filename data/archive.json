@@ -1871,7 +1871,9 @@
           "detail": "The India-Canada CEPA Sixth Round opens in New Delhi, seeking a $4.4 billion to $6.5 billion trade expansion to bypass single-market Western tariff friction."
         }
       ]
-    },
+    }
+  ],
+  "past_3_months": [
     {
       "timestamp": "2026-11-04T12:55:00+00:00",
       "category": "Geopolitical",
@@ -1899,9 +1901,7 @@
           "detail": "The Canada-India CEPA Sixth Round launches in New Delhi. The free trade architecture legally targets expanding bilateral commerce by an estimated $4.4 billion to $6.5 billion."
         }
       ]
-    }
-  ],
-  "past_3_months": [
+    },
     {
       "timestamp": "2026-11-04T01:47:00+00:00",
       "category": "Geopolitical",
@@ -6971,7 +6971,9 @@
           "detail": "Cross-border trade channels and bilateral tariff schedules hold positions; Canada's matching $27.6B counter-tariff wall remains fixed for September 8 deployment."
         }
       ]
-    },
+    }
+  ],
+  "past_6_months": [
     {
       "timestamp": "2026-09-05T15:49:00+00:00",
       "category": "Trade War",
@@ -6999,9 +7001,7 @@
           "detail": "China completely rejects the secondary sanctions, shifting all blacklisted oil trade to alternative yuan-based clearing systems."
         }
       ]
-    }
-  ],
-  "past_6_months": [
+    },
     {
       "timestamp": "2026-09-05T09:08:00+00:00",
       "category": "Trade War",
