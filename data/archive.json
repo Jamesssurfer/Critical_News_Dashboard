@@ -1843,7 +1843,9 @@
           "detail": "Following Round 5 in Ottawa, technical teams convene the next loop in New Delhi. The free trade framework targets a $4.4 billion to $6.5 billion expansion in two-way trade."
         }
       ]
-    },
+    }
+  ],
+  "past_3_months": [
     {
       "timestamp": "2026-11-05T07:14:00+00:00",
       "category": "Geopolitical",
@@ -1871,9 +1873,7 @@
           "detail": "Canada and India advance their Sixth Negotiation Round in New Delhi, locking in binding rules-of-origin definitions to target a C$70 billion annual trade baseline by 2030."
         }
       ]
-    }
-  ],
-  "past_3_months": [
+    },
     {
       "timestamp": "2026-11-04T23:22:28.984554+00:00",
       "category": "Geopolitical",
