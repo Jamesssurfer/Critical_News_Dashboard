@@ -1,6 +1,40 @@
 {
   "past_2_weeks": [
     {
+      "timestamp": "2026-11-28T12:05:00+00:00",
+      "category": "Geopolitical",
+      "title": "Iranian forces reported multiple tankers and an LNG carrier detonated sea mines while taking unauthorized routes or transiting north of Khasab, Oman, on November 25–26—amid reports of over a dozen…",
+      "impact_level": "HIGH",
+      "summary": "Market read: Oil bullish / XAU long.",
+      "details": "Iranian forces reported multiple tankers and an LNG carrier detonated sea mines while taking unauthorized routes or transiting north of Khasab, Oman, on November 25–26—amid reports of over a dozen anti-ship cruise missiles fired and at least 25 tankers struck over the past week—while U.S. Central Command (CENTCOM) disabled the propulsion of the Palau-flagged M/V Pacific Archer in the Gulf of Oman on November 27 for evading the naval blockade. Simultaneously, UKMTO and Vanguard Tech confirmed projectile hits on commercial vessels including the Kun Peng (severely injuring one crew member) and Captain Leon 50 nautical miles west of Dubai on November 26, as regional spillover widened with a fatal drone strike on a vital Kuwaiti facility killing two Italian workers and Saudi retaliatory airstrikes across Yemen following Houthi attacks on Riyadh and a Jazan oil refinery. With Iran's Persian Gulf Strait Authority (PGSA) expanding its non-compliance blacklist from 240 to 266 vessels and domestic Iranian inflation hitting 88.7% year-on-year alongside rolling power cuts, dual-front maritime attrition and regional diplomatic realignment are intensifying ahead of OPEC+ talks.\n\n🔎 Intelligence Deep Dive & Core Developments\n\n🛢️ Middle East Oil & Chokepoint Risk\n\n• Khasab Mine Strikes, Dubai Projectile Hits & Cruise Missile Barrages: According to intelligence compiled by Times of India, maritime attacks in and around the Strait of Hormuz have reached their highest intensity since the conflict began in February 2026—with UKMTO logging over 30 attacks in October and at least 22 through November 22, while broader assessments indicate over a dozen anti-ship cruise missiles fired and at least 25 tankers struck over the past week. Between November 25 and 26, the IRGC and Iranian Army reported multiple tankers and an LNG carrier detonated sea mines while taking unauthorized routes or transiting north of Khasab, Oman, while UKMTO and Vanguard Tech confirmed projectile hits on vessels including the Kun Peng (leaving one crew member severely injured) and Captain Leon 50 nautical miles west of Dubai on November 26.\n\n• CENTCOM Blockade Interdiction & PGSA Blacklist Expansion: On November 27, U.S. Central Command disabled the propulsion of the Palau-flagged cargo vessel M/V Pacific Archer in the Gulf of Oman for attempting to evade the U.S. naval blockade—bringing total disabled non-compliant vessels to six alongside 158 redirected ships since April (Times of India). Concurrently, Iran's Persian Gulf Strait Authority (PGSA) expanded its non-compliance registry from 240 to 266 vessels on November 24 by adding 26 tugs and offshore support vessels, while Foreign Minister Abbas Araghchi tied any reopening of Hormuz during Qatari-mediated talks in Tehran to lifting the U.S. naval blockade on Iranian ports (reimposed in July 2026) and ending hostilities on all fronts.\n\n• Kuwait Drone Fatalities, Yemen Airstrikes & Islamabad Defense Talks: Regional spillover intensified across November 26–27 as Kuwait blamed Iran for a drone attack on a vital facility that killed two Italian workers—a claim Tehran denied while offering a joint investigation (Times of India). Simultaneously, Houthi strikes targeting Riyadh and a Jazan oil refinery prompted retaliatory Saudi airstrikes across Yemen and an emergency November 27 Mecca pact meeting in Islamabad among Türkiye, Pakistan, and Saudi Arabia, where officials pledged diplomatic and security support without announcing new troop deployments.\n\n🌐 Economic Pressure & Sovereign De-Risking\n\n• Iranian Domestic Inflation & U.S. Treasury Crackdown: Severe economic attrition continues to compound Tehran's blockade standoff, with October 2026 Iranian consumer prices surging 88.7% year-on-year and food and beverage inflation reaching 112.6% (Times of India). Damage to fuel and gas infrastructure forced rolling domestic power cuts starting November 22, followed on November 23 by sweeping U.S. Treasury sanctions blacklisting over two dozen Iranian exchange houses and front companies used to bypass financial restrictions.\n\n💡 Strategic Advice & Market Actions\n\n• ⚠️ Audit Fleet & Towage Registries Against the Expanded 266-Vessel PGSA Blacklist: Maritime risk managers and chartering desks must immediately cross-check tankers, LNG carriers, and offshore support tugs against Iran's expanded 266-vessel PGSA non-compliance registry, while maintaining strict standoff buffers north of Khasab and west of Dubai following the Kun Peng and Captain Leon strikes.\n\n• 📊 Enforce Strict Blockade-Compliance Screening in the Gulf of Oman: Trade finance banks, insurers, and port agents must verify that contracted vessels strictly adhere to coalition maritime inspection protocols; CENTCOM's November 27 kinetic propulsion disablement of the M/V Pacific Archer demonstrates active physical interdiction of blockade-evading hulls.\n\n• ➡️ Review Regional Facility Security & Energy Contingencies Across Kuwait and Saudi Arabia: Corporate security and energy procurement desks with exposure to Kuwaiti industrial assets or Saudi Red Sea terminals (Jazan) must update emergency evacuation and supply-diversion plans amid widening cross-border drone and missile exchanges.",
+      "table": [
+        {
+          "indicator": "Chokepoint Security",
+          "signal_level": "HIGH",
+          "signal_label": "High Risk / Strike",
+          "detail": "Times of India logs IRGC/Iranian Army reports of multiple tankers and an LNG carrier hitting sea mines north of Khasab (Nov 25–26), >12 anti-ship cruise missiles fired, and ≥25 tankers struck over the past week; UKMTO/Vanguard Tech confirm projectile hits on Kun Peng (1 severely injured) and Captain Leon 50nm west of Dubai on Nov 26."
+        },
+        {
+          "indicator": "Regulatory & Naval Blockades",
+          "signal_level": "HIGH",
+          "signal_label": "High Risk / Veto",
+          "detail": "Times of India confirms CENTCOM disabled the propulsion of the Palau-flagged M/V Pacific Archer in the Gulf of Oman on Nov 27 (marking 6 disabled vessels and 158 redirected ships since April), while Iran's PGSA expanded its non-compliance list from 240 to 266 vessels by adding 26 tugs and offshore support vessels."
+        },
+        {
+          "indicator": "Military Threats & Spillover",
+          "signal_level": "HIGH",
+          "signal_label": "High Risk / Strike",
+          "detail": "Times of India reports Kuwait blaming Iran for a Nov 26–27 drone strike on a vital facility killing 2 Italian workers (denied by Tehran), while Houthi strikes on Riyadh and a Jazan oil refinery triggered Saudi airstrikes across Yemen and a Nov 27 Mecca pact meeting in Islamabad among Türkiye, Pakistan, and Saudi Arabia."
+        },
+        {
+          "indicator": "Economic & Sanctions Strain",
+          "signal_level": "MEDIUM",
+          "signal_label": "Moderate Risk / Adaptive Routing",
+          "detail": "Times of India records October 2026 Iranian consumer prices surging 88.7% YoY (food/beverages up 112.6%), rolling power cuts from fuel/gas infrastructure damage, and Nov 23 U.S. Treasury sanctions hitting >24 Iranian exchange houses and front companies."
+        }
+      ]
+    },
+    {
       "timestamp": "2026-11-28T05:55:00+00:00",
       "category": "Geopolitical",
       "title": "The cross-sector ClarkSea Index climbed another 2% this week to $57,181/day—up 76% year-to-date and 96% above its 10-year trend—as Clarksons Research confirmed nearly 90 commercial vessels totaling 7…",
@@ -667,7 +701,9 @@
           "detail": "India Ministry of Commerce & Industry (PIB) and Business Standard confirm Round Six India–Canada CEPA talks formally concluded across goods, services, rules of origin, trade remedies, IP, and investment promotion."
         }
       ]
-    },
+    }
+  ],
+  "past_1_month": [
     {
       "timestamp": "2026-11-21T17:26:00+00:00",
       "category": "Geopolitical",
@@ -701,9 +737,7 @@
           "detail": "Asia Pacific Foundation of Canada and The New Indian Express confirm Round Six India-Canada CEPA talks wrapped Nov 20 across 16 policy areas (3 chapters closed), positioning for conclusion before PM Modi's Dec 11–12 visit to Canada toward a C$70B 2030 trade target."
         }
       ]
-    }
-  ],
-  "past_1_month": [
+    },
     {
       "timestamp": "2026-11-21T00:04:00+00:00",
       "category": "Geopolitical",
@@ -1815,7 +1849,9 @@
           "detail": "The Canada-India CEPA Sixth Round opens in New Delhi. Negotiators are racing to establish duty-free tariff corridors to expand bilateral trade by $4.4 billion to $6.5 billion before the year-end treaty lock."
         }
       ]
-    },
+    }
+  ],
+  "past_3_months": [
     {
       "timestamp": "2026-11-05T15:20:00+00:00",
       "category": "Geopolitical",
@@ -1843,9 +1879,7 @@
           "detail": "Following Round 5 in Ottawa, technical teams convene the next loop in New Delhi. The free trade framework targets a $4.4 billion to $6.5 billion expansion in two-way trade."
         }
       ]
-    }
-  ],
-  "past_3_months": [
+    },
     {
       "timestamp": "2026-11-05T07:14:00+00:00",
       "category": "Geopolitical",
@@ -6859,7 +6893,9 @@
           "detail": "Iran establishes an Economic War Headquarters[](https://www.facebook.com/anadoluagencyenglish/posts/iran-establishes-economic-war-headquarters-to-tackle-disruptions-to-businesses-t/1411428844509461/) as the Rial trades at historic record lows."
         }
       ]
-    },
+    }
+  ],
+  "past_6_months": [
     {
       "timestamp": "2026-09-06T19:05:00+00:00",
       "category": "Trade War",
@@ -6999,9 +7035,7 @@
           "detail": "Cross-border supply parameters remain rigid. Global buyers accelerate a structural migration to Western Hemisphere suppliers to mitigate chokepoint risks."
         }
       ]
-    }
-  ],
-  "past_6_months": [
+    },
     {
       "timestamp": "2026-09-05T21:56:00+00:00",
       "category": "Trade War",
