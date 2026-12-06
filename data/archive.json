@@ -1,6 +1,40 @@
 {
   "past_2_weeks": [
     {
+      "timestamp": "2026-11-29T07:46:00+00:00",
+      "category": "Geopolitical",
+      "title": "Houthi military spokesman Yahya Saree formally designated Saudi Red Sea ports Jeddah , Jizan , and Yanbu as active military targets following coalition strikes on Hodeidah—resulting in projectile…",
+      "impact_level": "HIGH",
+      "summary": "Market read: Oil bullish / XAU long.",
+      "details": "Houthi military spokesman Yahya Saree formally designated Saudi Red Sea ports Jeddah , Jizan , and Yanbu as active military targets following coalition strikes on Hodeidah—resulting in projectile damage at Jizan port and a drone intercept near Jeddah Islamic Port—even as Suez Canal container throughput surged to 984,782 TEUs and Bab el-Mandeb transits reached a seven-week growth streak. Simultaneously, Lloyd's List Intelligence data reveals a massive surge in dark shipping across the Red Sea—with vessels exhibiting AIS gaps over 24 hours jumping more than eightfold to over 230 per month and driving a 74% year-on-year collapse in traceable foreign cargo calls across 10 Saudi Red Sea ports—while major container alliances led by Maersk and Hapag-Lloyd accelerate full-network returns to the Suez route.\n\n🔎 Intelligence Deep Dive & Core Developments\n\n🛢️ Middle East Oil & Chokepoint Risk\n\n• Saudi Red Sea Port Targeting & Bab el-Mandeb Control Dispute: According to a comprehensive conflict and maritime assessment published by Crisis Monitor, Houthi military spokesman Yahya Saree formally named Jeddah , Jizan , and Yanbu as active targets on November 25 in retaliation for Saudi-led coalition strikes on Hodeidah—followed by a projectile strike causing minor damage at Jizan port and a coalition drone interception near Jeddah Islamic Port. While Houthi forces consolidated coastal positions from Mokha and Perim Island through Dhubab following the November 15 withdrawal of Yemeni government troops toward Aden, strategic assessments remain split: the Africa Center for Strategic Studies warns of strengthened Houthi leverage across the 32km-wide strait and potential ties to al-Shabaab (noting 12 Houthi attacks in the southern Red Sea since July and at least 23 piracy attacks in the Gulf of Aden since April, including an eastbound bulker fending off an armed skiff with warning shots on November 20), whereas ISS Africa views a sustained Houthi chokehold as implausible given foreign naval bases in Djibouti.\n\n• Surge in Dark Transits & Saudi Port Call Contraction: Forensic tracking from Lloyd's List Intelligence cited by Crisis Monitor reveals that Red Sea vessels exhibiting Automatic Identification System (AIS) gaps exceeding 24 hours surged from a monthly baseline of 28 to over 230 in September and October 2026, with over 170 vessels operating completely dark each month (up from a 2025 average of 22). This widespread transponder deactivation contributed to a 74% year-on-year plunge in traceable foreign cargo calls across 10 Saudi Red Sea ports in October.\n\n📊 Global Capacity & Freight Index Realignment\n\n• Suez Canal Revenue Doubling & Gemini Network Return: Despite kinetic threats against Saudi Red Sea terminals, major container lines—including Maersk, Hapag-Lloyd, Evergreen, ONE, MSC, CMA CGM, and Cosco (OOCL Portugal)—have steadily restored Suez Canal transits (Crisis Monitor). Suez Canal Authority revenues nearly doubled year-on-year to $593 million across 1,194 vessels between November 1 and 24 (up from $295 million across 886 ships a year earlier, though annual FY 2025/26 revenue of $4.6 billion remains roughly 40% below 2023's $10 billion record). Following Maersk and Hapag-Lloyd's November 16 announcement to shift three joint services from the Cape to Suez between December 2026 and January 2027, Maersk CEO Vincent Clerc confirmed to Egyptian President Abdel Fattah al-Sisi in Cairo on November 25 that Maersk aims to return its full network over the coming months. Lloyd's List Intelligence data shows Suez containership capacity reached 984,782 TEUs during November 16–22 (within 24% of November 2023's 1.3 million TEU weekly average), while Bab el-Mandeb transits climbed to 320 vessels (28.4 million dwt) across November 9–15 on a seven-week growth streak, and Suez total tonnage topped 30 million dwt for a third consecutive week despite a 35% weekly drop in bulk carriers.\n\n🌐 Trade Friction & Sovereign Re-shaping\n\n• Red Sea Littoral Alignment, UK Sanctions & Djibouti Hub Expansion: Amid shifting maritime security dynamics, Egypt, Sudan, and Eritrea issued a joint declaration in Aswan on November 21 asserting that Red Sea security belongs exclusively to littoral states (Crisis Monitor). Concurrently, Britain imposed targeted sanctions on the Houthis and four senior officials on November 24, while Djibouti expanded port terminal capacity and regional feeder operations via Djibouti Shipping to handle a projected 1.3 million to 1.5 million TEUs in 2026 and scale toward nearly 5 million TEUs by 2030.\n\n💡 Strategic Advice & Market Actions\n\n• ⚠️ Audit Saudi Red Sea Port Exposure Against Active Houthi Target Declarations: Supply chain and energy desks utilizing Jeddah, Jizan, or Yanbu must maintain immediate diversion contingencies—such as Djibouti feeder hubs or Omani gateways—following Yahya Saree's November 25 target designation and kinetic impacts at Jizan port.\n\n• 📊 Factor Rapid Suez Container Normalization into Q1 Contract & Capacity Negotiations: Logistics procurement teams should leverage the accelerated return of Maersk, Hapag-Lloyd, and major liner alliances to the Suez Canal (984,782 TEUs/week; $593M Nov SCA revenue) to negotiate down Cape-diversion surcharges while monitoring European terminal bunching.\n\n• ➡️ Upgrade Multi-Sensor Compliance & Anti-Piracy Protocols in the Southern Red Sea & Gulf of Aden: Trade finance banks and maritime security officers must enforce satellite-imagery tracking alongside AIS feeds—given >230 monthly dark-gap vessels—and maintain armed-guard readiness across the Gulf of Aden following ≥23 piracy incidents since April.",
+      "table": [
+        {
+          "indicator": "Maritime Chokepoints",
+          "signal_level": "HIGH",
+          "signal_label": "High Risk / Strike",
+          "detail": "Crisis Monitor confirms Houthi forces named Jeddah , Jizan , and Yanbu as targets on Nov 25, hitting Jizan port (minor damage) and prompting a drone intercept near Jeddah Islamic Port ; Africa Center logs 12 Houthi attacks in the southern Red Sea since July and ≥23 Gulf of Aden piracy attacks since April."
+        },
+        {
+          "indicator": "Macro-Logistics & Capacity",
+          "signal_level": "MEDIUM",
+          "signal_label": "Moderate Risk / Adaptive Routing",
+          "detail": "Crisis Monitor cites Lloyd's List Intelligence showing Suez containership capacity at 984,782 TEUs (Nov 16–22, -24% vs Nov 2023's 1.3M TEU avg), Bab el-Mandeb transits at 320 vessels (28.4M dwt) across Nov 9–15, and Suez Canal Authority revenue doubling YoY to $593M across 1,194 ships (Nov 1–24)."
+        },
+        {
+          "indicator": "Dark-Fleet & Port Metrics",
+          "signal_level": "HIGH",
+          "signal_label": "High Risk / Veto",
+          "detail": "Crisis Monitor logs Red Sea vessels with >24h AIS gaps jumping from 28/month to >230/month in Sept–Oct (>170 dark vessels/month vs 22 in 2025), driving a 74% YoY drop in traceable foreign cargo calls across 10 Saudi Red Sea ports in October."
+        },
+        {
+          "indicator": "Sovereign De-Risking",
+          "signal_level": "MEDIUM",
+          "signal_label": "Moderate Risk / Escort",
+          "detail": "Crisis Monitor reports Egypt, Sudan, and Eritrea declaring in Aswan (Nov 21) that Red Sea security belongs to littoral states, Britain sanctioning the Houthis and 4 officials (Nov 24), and Djibouti scaling feeder capacity toward 1.3M–1.5M TEUs in 2026 (~5M TEUs by 2030)."
+        }
+      ]
+    },
+    {
       "timestamp": "2026-11-29T04:28:00+00:00",
       "category": "Geopolitical",
       "title": "U.S. Central Command (CENTCOM) has officially rejected Iranian claims that the aircraft carrier USS Abraham Lincoln was struck or that U.S. forces charge a $2.",
@@ -6837,7 +6871,9 @@
           "detail": "The Iranian rial remains heavily depressed at 1,043,000 rials per dollar following Washington's blanket secondary sanctions labeling."
         }
       ]
-    },
+    }
+  ],
+  "past_6_months": [
     {
       "timestamp": "2026-09-07T09:10:00+00:00",
       "category": "Trade War",
@@ -6893,9 +6929,7 @@
           "detail": "Sovereign bonds face persistent macro scrutiny ahead of U.S. CPI print; a hot metric will all but seal a September Fed funds rate hike."
         }
       ]
-    }
-  ],
-  "past_6_months": [
+    },
     {
       "timestamp": "2026-09-07T01:09:00+00:00",
       "category": "Trade War",
