@@ -615,7 +615,9 @@
           "detail": "WSJ and Tempo.co confirm the EU–Indonesia CEPA and IPA signed in Brussels (saving €600M/yr in duties from Jan 1, 2027), while CNA reports 29 deals signed in Singapore across services, RMB fast-payment links, and CSFTA 4.0."
         }
       ]
-    },
+    }
+  ],
+  "past_1_month": [
     {
       "timestamp": "2026-11-22T23:53:00+00:00",
       "category": "Geopolitical",
@@ -689,9 +691,7 @@
           "detail": "India Press Information Bureau (PIB) confirms Round Six India–Canada CEPA talks concluded in New Delhi across goods, services, rules of origin, IP, and investment ahead of December's final ministerial round."
         }
       ]
-    }
-  ],
-  "past_1_month": [
+    },
     {
       "timestamp": "2026-11-22T14:35:00+00:00",
       "category": "Geopolitical",
@@ -1855,7 +1855,9 @@
           "detail": "Canada advances its Indo-Pacific trade diversification framework, pushing negotiations past the 90% completion mark for comprehensive free trade agreements with ASEAN and the Philippines."
         }
       ]
-    },
+    }
+  ],
+  "past_3_months": [
     {
       "timestamp": "2026-11-06T18:38:00+00:00",
       "category": "Geopolitical",
@@ -1883,9 +1885,7 @@
           "detail": "Canada aggressively pivots away from traditional markets, signing a major comprehensive trade deal with the UAE and finalizing LNG/mineral architectures with the EU."
         }
       ]
-    }
-  ],
-  "past_3_months": [
+    },
     {
       "timestamp": "2026-11-05T21:55:00+00:00",
       "category": "Geopolitical",
