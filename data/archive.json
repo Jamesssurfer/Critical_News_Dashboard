@@ -689,7 +689,9 @@
           "detail": "India Press Information Bureau (PIB) confirms Round Six India–Canada CEPA talks concluded in New Delhi across goods, services, rules of origin, IP, and investment ahead of December's final ministerial round."
         }
       ]
-    },
+    }
+  ],
+  "past_1_month": [
     {
       "timestamp": "2026-11-22T14:35:00+00:00",
       "category": "Geopolitical",
@@ -729,9 +731,7 @@
           "detail": "India Press Information Bureau (PIB), ANI News, and Moneycontrol confirm Round Six India–Canada CEPA talks concluded in New Delhi with a year-end target for final treaty wrap-up."
         }
       ]
-    }
-  ],
-  "past_1_month": [
+    },
     {
       "timestamp": "2026-11-21T23:37:00+00:00",
       "category": "Geopolitical",
@@ -6843,7 +6843,9 @@
           "detail": "Iran outlines an \"exclusion zone\"[](https://www.cbsnews.com/live-updates/iran-war-us-strait-of-hormuz-oil-gas-price-strikes/) stretching from the U.S. blockade line back into the Persian Gulf."
         }
       ]
-    },
+    }
+  ],
+  "past_6_months": [
     {
       "timestamp": "2026-09-07T14:04:00+00:00",
       "category": "Trade War",
@@ -6871,9 +6873,7 @@
           "detail": "The Iranian rial remains heavily depressed at 1,043,000 rials per dollar following Washington's blanket secondary sanctions labeling."
         }
       ]
-    }
-  ],
-  "past_6_months": [
+    },
     {
       "timestamp": "2026-09-07T09:10:00+00:00",
       "category": "Trade War",
