@@ -1,6 +1,34 @@
 {
   "past_2_weeks": [
     {
+      "timestamp": "2026-11-29T04:28:00+00:00",
+      "category": "Geopolitical",
+      "title": "U.S. Central Command (CENTCOM) has officially rejected Iranian claims that the aircraft carrier USS Abraham Lincoln was struck or that U.S. forces charge a $2.",
+      "impact_level": "HIGH",
+      "summary": "Market read: Oil bullish / XAU long.",
+      "details": "U.S. Central Command (CENTCOM) has officially rejected Iranian claims that the aircraft carrier USS Abraham Lincoln was struck or that U.S. forces charge a $2.5 million toll for Strait of Hormuz transits, confirming the carrier returned safely to the United States in October following the deployment of the USS Theodore Roosevelt. Simultaneously, dual-chokepoint security risks intensified across November 28 as the IRGC announced explosions aboard two tankers near Khasab and east of Hormuz, while the UK Maritime Trade Operations (UKMTO) reported armed unauthorized personnel boarding a cargo ship 64 nautical miles southwest of Balhaf, Yemen, alongside Saudi-led coalition interceptions of two Houthi ballistic missiles aimed at southern Saudi Arabia. These competing chokepoint control claims and active boarding/missile incidents pushed Brent crude oil prices up roughly 3% for the week—snapping a three-week November losing streak—as global energy and shipping networks absorb sustained transit friction.\n\n🔎 Intelligence Deep Dive & Core Developments\n\n🛢️ Middle East Oil & Chokepoint Risk\n\n• CENTCOM Refutation & Strait of Hormuz Control Dispute: Following Friday prayer remarks in Tehran by Iranian Army Navy Commander Rear Admiral Shahram Irani—who claimed Iranian missiles struck the USS Abraham Lincoln on February 28, alleged U.S. forces charge millions of dollars for Strait of Hormuz passage, and asserted the strait remains closed under Supreme Leader Ayatollah Seyyed Mojtaba Khamenei's orders—U.S. Central Command issued an official denial on November 28 (Times of Islamabad). CENTCOM stated the USS Abraham Lincoln (CVN-72) was never hit, completed its Middle East combat deployment, and returned safely to the United States in October 2026, while emphasizing that U.S. and partner forces—reinforced last week by a third aircraft carrier, the USS Theodore Roosevelt—reject any $2.5 million toll allegations and continue enabling thousands of vessels and billions of barrels of crude oil to transit safely.\n\n• Khasab Tanker Explosions & Pacific Charter Blockade Interdiction: Despite CENTCOM's assertions of open transit lanes, physical interdiction continued across November 28 as Iran's Islamic Revolutionary Guard Corps (IRGC) announced explosions aboard two tankers—one at the entrance of Khasab port and another along an unauthorized route east of the Strait of Hormuz—while Rear Admiral Irani vowed to avenge over 80 naval personnel killed aboard the IRIS Dena destroyer (Times of Islamabad). Concurrently, CENTCOM enforced its maritime blockade by targeting the stern of the Palauan-flagged vessel Pacific Charter after it departed Bandar Abbas.\n\n• Gulf of Aden Armed Boarding & Southern Saudi Missile Intercepts: In the southern Red Sea and Gulf of Aden corridor on November 28, UKMTO reported that armed unauthorized individuals boarded a commercial cargo ship roughly 64 nautical miles southwest of Balhaf, Yemen, while the Saudi-led Coalition to Support Legitimacy in Yemen intercepted and destroyed two Houthi ballistic missiles launched toward southern Saudi Arabia (Times of Islamabad).\n\n📊 Global Capacity & Freight Index Realignment\n\n• Brent Crude Weekly Rebound: Compounding chokepoint attrition near Khasab, active blockade interdictions off Bandar Abbas, and renewed Gulf of Aden boarding risks lifted Brent crude prices by approximately 3% for the week ending November 27–28, snapping a three-week November losing streak as energy desks re-priced physical transit vulnerability (Times of Islamabad).\n\n💡 Strategic Advice & Market Actions\n\n• ⚠️ Upgrade Anti-Boarding & Citadel Readiness Across the Gulf of Aden: Maritime security managers routing vessels past Yemen's southern coastline must enforce strict armed-guard and citadel protocols well east of Bab el-Mandeb following Saturday's armed boarding 64 nautical miles southwest of Balhaf.\n\n• 📊 Audit Bandar Abbas & Khasab Corridor Compliance Against Blockade Enforcement: Chartering desks and trade compliance teams must screen out vessels with recent Bandar Abbas port calls—following CENTCOM's stern strike on the Pacific Charter—while maintaining strict stand-off margins near the entrance to Khasab port.\n\n• ➡️ Re-Price Crude Volatility Floors After Brent's 3% Weekly Reversal: Energy portfolio desks should maintain upside protection as Brent crude snaps its three-week November slide amid overlapping Hormuz tanker explosions and southern Saudi ballistic missile intercepts.",
+      "table": [
+        {
+          "indicator": "Chokepoint Security",
+          "signal_level": "HIGH",
+          "signal_label": "High Risk / Strike",
+          "detail": "Times of Islamabad logs CENTCOM rejecting Rear Adm. Shahram Irani's claims of striking the USS Abraham Lincoln (CVN-72) and charging $2.5M Hormuz tolls; IRGC announces explosions on 2 tankers near Khasab and east of Hormuz while CENTCOM targets the stern of the Palauan-flagged Pacific Charter off Bandar Abbas."
+        },
+        {
+          "indicator": "Maritime Chokepoints",
+          "signal_level": "HIGH",
+          "signal_label": "High Risk / Strike",
+          "detail": "Times of Islamabad reports UKMTO logging an armed boarding of a cargo vessel 64nm southwest of Balhaf, Yemen on Nov 28, while the Saudi-led coalition intercepts and destroys 2 Houthi ballistic missiles launched toward southern Saudi Arabia."
+        },
+        {
+          "indicator": "Macro-Logistics & Energy Flows",
+          "signal_level": "MEDIUM",
+          "signal_label": "Moderate Risk / Adaptive Routing",
+          "detail": "Times of Islamabad confirms Brent crude prices gained ~3% for the week ending Nov 27–28—snapping a 3-week November losing streak—as CENTCOM maintains thousands of vessels and billions of barrels transiting Hormuz alongside the third carrier strike group, USS Theodore Roosevelt."
+        }
+      ]
+    },
+    {
       "timestamp": "2026-11-28T12:05:00+00:00",
       "category": "Geopolitical",
       "title": "Iranian forces reported multiple tankers and an LNG carrier detonated sea mines while taking unauthorized routes or transiting north of Khasab, Oman, on November 25–26—amid reports of over a dozen…",
@@ -667,7 +695,9 @@
           "detail": "India Press Information Bureau (PIB), ANI News, and Moneycontrol confirm Round Six India–Canada CEPA talks concluded in New Delhi with a year-end target for final treaty wrap-up."
         }
       ]
-    },
+    }
+  ],
+  "past_1_month": [
     {
       "timestamp": "2026-11-21T23:37:00+00:00",
       "category": "Geopolitical",
@@ -701,9 +731,7 @@
           "detail": "India Ministry of Commerce & Industry (PIB) and Business Standard confirm Round Six India–Canada CEPA talks formally concluded across goods, services, rules of origin, trade remedies, IP, and investment promotion."
         }
       ]
-    }
-  ],
-  "past_1_month": [
+    },
     {
       "timestamp": "2026-11-21T17:26:00+00:00",
       "category": "Geopolitical",
@@ -1821,7 +1849,9 @@
           "detail": "Canada aggressively pivots away from traditional markets, signing a major comprehensive trade deal with the UAE and finalizing LNG/mineral architectures with the EU."
         }
       ]
-    },
+    }
+  ],
+  "past_3_months": [
     {
       "timestamp": "2026-11-05T21:55:00+00:00",
       "category": "Geopolitical",
@@ -1849,9 +1879,7 @@
           "detail": "The Canada-India CEPA Sixth Round opens in New Delhi. Negotiators are racing to establish duty-free tariff corridors to expand bilateral trade by $4.4 billion to $6.5 billion before the year-end treaty lock."
         }
       ]
-    }
-  ],
-  "past_3_months": [
+    },
     {
       "timestamp": "2026-11-05T15:20:00+00:00",
       "category": "Geopolitical",
@@ -6865,7 +6893,9 @@
           "detail": "Sovereign bonds face persistent macro scrutiny ahead of U.S. CPI print; a hot metric will all but seal a September Fed funds rate hike."
         }
       ]
-    },
+    }
+  ],
+  "past_6_months": [
     {
       "timestamp": "2026-09-07T01:09:00+00:00",
       "category": "Trade War",
@@ -6893,9 +6923,7 @@
           "detail": "Iran establishes an Economic War Headquarters[](https://www.facebook.com/anadoluagencyenglish/posts/iran-establishes-economic-war-headquarters-to-tackle-disruptions-to-businesses-t/1411428844509461/) as the Rial trades at historic record lows."
         }
       ]
-    }
-  ],
-  "past_6_months": [
+    },
     {
       "timestamp": "2026-09-06T19:05:00+00:00",
       "category": "Trade War",
