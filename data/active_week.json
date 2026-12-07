@@ -1,5 +1,61 @@
 [
   {
+    "timestamp": "2026-12-07T20:34:00+00:00",
+    "category": "Geopolitical",
+    "title": "South Africa's Transnet Port Terminals initiated a phased reopening of its NAVIS terminal operating system on Monday—starting with Durban Container Terminal Pier 1—to restore operations across five…",
+    "impact_level": "HIGH",
+    "summary": "Market read: Oil bullish / XAU long.",
+    "details": "South Africa's Transnet Port Terminals initiated a phased reopening of its NAVIS terminal operating system on Monday—starting with Durban Container Terminal Pier 1—to restore operations across five container terminals crippled by Friday's cyberattack and Sunday's force majeure declaration (Business Insider Africa, IOL Business Report). Simultaneously, multiple diplomatic sources confirmed on Monday that India and Canada are set to announce the finalization of their Comprehensive Economic Partnership Agreement (CEPA)—alongside major LNG and hydrocarbon supply agreements—during Prime Minister Narendra Modi's December 11–12 bilateral talks with Canadian Prime Minister Mark Carney in Ottawa (The Hindu, Swarajya).\n\n🔎 Intelligence Deep Dive & Core Developments\n\n📊 Global Capacity & Freight Index Realignment\n\n• Transnet Phased System Restoration: Following the detection of malicious software on Friday, December 4 and Sunday's force majeure declaration, Transnet Port Terminals (TPT) completed cybersecurity recovery of its NAVIS terminal operating system and began bringing five affected container terminals back online two at a time on Monday, December 7 (IOL Business Report). TPT CEO Jabu Mdaki projected full restoration across all five terminals by Monday evening, starting with Durban Pier 1 and Durban's multipurpose terminal where five vessels were queued on Monday morning (Business Insider Africa).\n\n• Pre-Existing Port Congestion Spillover: The cyber disruption compounds existing container bottlenecks at Durban Gateway Terminal —where 30 containers of essential pharmaceuticals were recently delayed and automotive supplier Metair warned of potential contract force majeure—with wider port congestion expected to persist into January 2027 (Business Insider Africa).\n\n🌐 Sovereign & Diplomatic Friction\n\n• India–Canada CEPA & Hydrocarbon Security Pact: Sources confirmed on December 7 that Prime Minister Narendra Modi and Canadian Prime Minister Mark Carney are set to announce the conclusion of CEPA negotiations during Modi's December 11–12 visit to Canada—his first bilateral trip there since 2015 (The Hindu, Deccan Chronicle). Beyond tariff liberalization aimed at scaling bilateral trade from US$30 billion to US$70 billion by 2030, both nations are finalizing energy security agreements covering long-term Canadian LNG offtake contracts, potential Indian equity stakes in Canadian LNG export terminals (as Canada scales output to 50M tonnes/year by 2030), commercial Canadian crude/refined product imports, critical minerals, and joint defense hardware development (The Hindu, Swarajya).\n\n• December Sovereign Calendar & Sanctions Watch: Ahead of Modi's four-nation tour (Czech Republic, Canada, the December 14–15 G20 Summit in Miami, and Belgium/EU), Washington's 60-day review of the waived Russian-oil tariff under the Graham Act expires around December 15, creating a pivotal secondary sanctions checkpoint for Indian refiners (Geopolitical Economist).\n\n💡 Strategic Advice & Market Actions\n\n1. ⚠️ Maintain Buffer Schedules for South African Port Calls Through January: While Transnet's phased NAVIS restoration relieves immediate terminal lockouts, shippers moving cargo through Durban and Cape Town should keep contingency dwell buffers active as clearing backlogs are projected to persist into January 2027 (Business Insider Africa, IOL Business Report).\n\n2. 📊 Prepare Energy & Critical-Mineral Supply Chains for Canada–India Offtake Shifts: Energy traders and industrial procurement teams should model increased Pacific-basin Canadian LNG and crude flows to India—and accelerated Canadian pension fund deployment beyond their existing US$50 billion Indian portfolio—following the December 12 Ottawa announcement (The Hindu, Swarajya).\n\n3. ➡️ Monitor Dec 15 U.S. Graham Act Waiver Expiry: Refiners and sovereign risk desks must track Washington's mid-December review of Russian-oil tariff waivers alongside the Miami G20 summit for potential secondary sanctions adjustments (Geopolitical Economist).\n\nI will continue staying on top of these updates for you—just let me know in this conversation anytime if you want to adjust the instructions or stop the updates.",
+    "table": [
+      {
+        "indicator": "Macro-Logistics & Capacity",
+        "signal_level": "HIGH",
+        "signal_label": "High Risk / Strike",
+        "detail": "Transnet begins phased reopening of 5 cyber-disrupted container terminals (IOL Business Report); Durban Container Terminal Pier 1 resumed operations Monday morning with full restoration targeted by end of day; 5 vessels awaiting handling at Durban terminals and refrigerated cargo prioritized (Business Insider Africa)."
+      },
+      {
+        "indicator": "Sovereign De-Risking & Trade Shifts",
+        "signal_level": "MEDIUM",
+        "signal_label": "Moderate Risk / Adaptive Routing",
+        "detail": "India and Canada set to conclude CEPA talks on Dec 12 in Ottawa (Swarajya, Deccan Chronicle), targeting US$70 billion bilateral trade by 2030 (up from ~US$30B in 2025) alongside long-term Canadian LNG offtake and crude supply deals."
+      },
+      {
+        "indicator": "Kinetic & Chokepoint Security",
+        "signal_level": "HIGH",
+        "signal_label": "High Risk / Veto",
+        "detail": "Bab el-Mandeb and Strait of Hormuz remain under heightened kinetic threat; no new confirmed vessel strikes logged since the Dec 7 Qeshm drone downing and Makran coast readiness alert, while regional watch remains acute ahead of the Dec 14–15 Miami G20 and Dec 15 Russian-oil waiver review (Geopolitical Economist)."
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-07T19:17:00+00:00",
+    "category": "Geopolitical",
+    "title": "Iran's Army Air Defense Force shot down a U.S. MQM-170 reconnaissance drone using electronic warfare systems south of Qeshm Island—west of the Strait of Hormuz—causing the aircraft to sink into the…",
+    "impact_level": "HIGH",
+    "summary": "Market read: Oil bullish / XAU long.",
+    "details": "Iran's Army Air Defense Force shot down a U.S. MQM-170 reconnaissance drone using electronic warfare systems south of Qeshm Island—west of the Strait of Hormuz—causing the aircraft to sink into the sea, while Iran's Ground Forces Commander Brigadier General Ali Jahanshahi placed special, armored, airborne, and mobile units at full combat readiness along all borders and the Makran coast. [1] , [2] , [3]\n\nAccording to IRNA and Anadolu Agency, the MQM-170 downing took place within Iran's integrated air defense network alongside a parallel IRGC claim of capturing an 11th American MQM-170 intact over Persian Gulf waters. Concurrently, Bastille Post and ISNA report that Iran's Ground Forces are coordinating round-the-clock Strait of Hormuz surveillance with naval and air defense units while implementing doctrinal reforms and deploying suppression-resilient, long-range precision weapons, as UKMTO maintains heightened maritime advisories following the reclassification of the Fujairah tanker fire as a projectile attack (Oil & Gas Middle East). [1] , [2] , [3] , [4] , [5]\n\n🔎 Intelligence Deep Dive & Core Developments\n\n🛢️ Middle East Oil & Chokepoint Risk\n\n• Electronic Warfare Drone Attrition Over Qeshm Island: IRNA and Anadolu Agency report that Iran's Army Air Defense Force downed a U.S. MQM-170 reconnaissance drone south of Qeshm Island (west of the Strait of Hormuz) using electronic warfare systems, sending the airframe to the seabed. Simultaneously, the IRGC announced it commandeered and landed an 11th MQM-170 drone intact over Persian Gulf waters, underscoring elevated electromagnetic interference across the western Hormuz approaches.\n\n• Full Border Mobilization & Makran Coast Integration: According to Bastille Post and IRNA, Ground Forces Commander Brigadier General Ali Jahanshahi confirmed full combat readiness across all Iranian borders—particularly along the southeastern Makran coast bordering the Gulf of Oman. Jahanshahi stated that Ground Forces, Navy, and Air Defense units are jointly executing round-the-clock surveillance and countermeasures in the Strait of Hormuz while fielding long-range, smart, suppression-resilient weaponry under revised military doctrines.\n\n• Fujairah Attack Reclassification & Blockade Interdictions: Oil & Gas Middle East notes UKMTO updated Warning 230-26—reclassifying the December 4 engine-room blaze 9 nm east of Fujairah as a verified projectile attack that injured crew members—following IRGC claims of naval mine strikes in Hormuz. Meanwhile, CENTCOM confirmed it disabled the Angola-flagged tanker M/T Fogas in the Gulf of Oman on December 6 for attempting to breach the U.S. naval blockade of Iranian ports (bringing cumulative enforcement since July to 166 redirected vessels and 7 disabled), while attributing the December 4 F-16 loss near Hormuz to \"incorrect targeting\" by another U.S. aircraft amid IRGC drone and missile threats. [1] , [2] , [3] , [4] , [5] , [6]\n\n💡 Strategic Advice & Market Actions\n\n1. ⚠️ Account for Intense Electronic Warfare & GPS/AIS Spoofing Near Qeshm & Hormuz: Vessels transiting the Strait of Hormuz and Gulf of Oman must prepare for heightened electromagnetic interference, navigation spoofing, and deconfliction hazards following Iranian electronic-warfare drone downings and U.S. friendly-fire air defense friction. [1] , [2]\n\n2. 📊 Maintain Strict Compliance With Coalition Blockade & UKMTO Reporting: Commercial operators moving through the Gulf of Oman and UAE east-coast anchorages must strictly avoid unauthorized Iranian port calls to prevent kinetic interdiction (following the M/T Fogas disablement) and log all anomalies via UKMTO. [1]\n\n3. ➡️ Monitor Makran Coast & Gulf of Oman Escalation Vectors: Energy and shipping desks should watch for potential coastal anti-ship or aerial harassment extending further into the Gulf of Oman as Iranian ground, naval, and air defense units synchronize operations along the Makran shoreline. [1]\n\nI will continue staying on top of these updates for you—just let me know in this conversation anytime if you want to adjust the instructions or stop the updates.",
+    "table": [
+      {
+        "indicator": "Kinetic & Chokepoint Security",
+        "signal_level": "HIGH",
+        "signal_label": "High Risk / Strike",
+        "detail": "Iranian Army Air Defense downs U.S. MQM-170 drone via electronic warfare south of Qeshm Island (west of Hormuz), sinking the aircraft; IRGC separately claims electronic capture of an 11th MQM-170 drone intact; UKMTO continues heightened Gulf monitoring."
+      },
+      {
+        "indicator": "Regional Force Posture & Airspace",
+        "signal_level": "HIGH",
+        "signal_label": "High Risk / Veto",
+        "detail": "Iranian Army Ground Forces deployed at full combat readiness along all borders—including northwest, west, southwest, east, and the Makran coast—with >50 mobile, special, armored, and airborne units conducting 24/7 Strait of Hormuz monitoring alongside Navy and Air Defense forces."
+      },
+      {
+        "indicator": "Blockade & Command Deconfliction",
+        "signal_level": "MEDIUM",
+        "signal_label": "Moderate Risk / Escort",
+        "detail": "CENTCOM's preliminary assessment confirms \"incorrect targeting\" by a U.S. aircraft caused the Dec 4 F-16 ejection near Hormuz (pilot rescued by a Saronic Corsair unmanned vessel; IRGC capture claim denied by CENTCOM), alongside U.S. precision disablement of the blockade-violating tanker M/T Fogas in the Gulf of Oman (166 ships redirected, 7 disabled since July)."
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-07T12:34:00+00:00",
     "category": "Geopolitical",
     "title": "Houthi forces struck a power plant on Saudi Arabia's Farasan Island in the Red Sea on Sunday as Saudi Aramco slashed its January official selling prices (OSPs) for Asian buyers to multi-decade lows…",
@@ -704,40 +760,6 @@
         "signal_level": "MEDIUM",
         "signal_label": "Moderate Risk / Adaptive Routing",
         "detail": "Xeneta Shipping Index (XSI®-C) records Far East–US West Coast spot rates at $7,626/FEU against North Europe–US East Coast benchmarks at $2,968/FEU across its eight tracked global corridors."
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-11-30T10:05:00+00:00",
-    "category": "Geopolitical",
-    "title": "Iran's Islamic Revolutionary Guard Corps (IRGC) reported that three oil tankers caught fire after detonating naval mines in the Strait of Hormuz while Foreign Minister Abbas Araghchi declared \"no new…",
-    "impact_level": "HIGH",
-    "summary": "Market read: Oil bullish / XAU long.",
-    "details": "Iran's Islamic Revolutionary Guard Corps (IRGC) reported that three oil tankers caught fire after detonating naval mines in the Strait of Hormuz while Foreign Minister Abbas Araghchi declared \"no new development\" in indirect U.S. talks—even as Tehran kept its two-day, seven-point reopening proposal on the table. Simultaneously, the Saudi-led coalition intercepted three Houthi cruise missiles and struck dozens of Houthi military positions across Yemen—including the critical Red Sea fuel terminal at Ras Isa port—while OPEC+ reached a preliminary agreement to hold Q1 2027 oil production targets unchanged amid acute Iranian blockade attrition.\n\n🔎 Intelligence Deep Dive & Core Developments\n\n🛢️ Middle East Oil & Chokepoint Risk\n\n• Hormuz Tanker Mine Fires & Conflicting Tehran Signals: In updates published November 30 via NewsCord Watchdog, the IRGC reported that three oil tankers caught fire after striking naval mines in the Strait of Hormuz, following earlier November 24–29 clashes in which Joint Maritime Information Centre monitors noted unverified mine claims despite U.S. air escorts. Iranian officials issued sharply divergent diplomatic signals over the weekend: while Army Commander Maj. Gen. Amir Hatami and Navy Rear Adm. Shahram Irani warned that the strait remains closed without geographical operational limits until seven Iranian conditions are met, Ambassador Abuzar Ebrahimi Torkaman stated in Sarajevo that Tehran would reopen the waterway the day after Washington fulfills its obligations under a two-day, seven-point plan—a proposal Foreign Minister Abbas Araghchi kept on the table on November 30 despite reporting \"no new development\" in indirect U.S. talks.\n\n• CENTCOM Blockade Attrition & Financial Strain: The U.S. naval blockade of Iranian ports—spanning roughly 195 cumulative days across its April and July enforcement phases—continues to impose heavy asymmetric costs on both sides (NewsCord Watchdog). Following CENTCOM's November 26 propulsion disablement of the Palau-flagged bulk carrier Pacific Archer in the Gulf of Oman after departing Bandar Abbas (the sixth vessel disabled since July), Kpler forecasts Iran's crude and condensate export revenues could drop to zero by mid-December—representing $200 million to $250 million in daily lost revenue—while Central Bank Governor Abdolnaser Hemmati acknowledged the rial has lost 45% of its value since early April to trade above 2.93 million rials/USD alongside 88.7% YoY consumer inflation. Conversely, acting Navy Secretary Hung Cao confirmed to the Senate that maintaining the blockade costs the U.S. roughly $32.5 million per day and ties up over 30% of U.S. Navy warships, with total Pentagon war costs reaching $48.3 billion as of November 13.\n\n• Red Sea Cruise Missile Intercepts & Ras Isa Strikes: In the southern Red Sea theater on November 30, the Saudi-led coalition confirmed downing three Houthi cruise missiles and executing retaliatory strikes across dozens of Houthi military positions in Yemen, directly targeting infrastructure at Ras Isa port (NewsCord Watchdog)—a critical Red Sea fuel import and floating-storage hub.\n\n📊 Global Capacity & Energy Supply Realignment\n\n• OPEC+ Q1 2027 Output Freeze & Iraqi Quota Friction: Ahead of its scheduled Sunday ministerial meeting, Reuters reporting cited by NewsCord Watchdog confirmed that OPEC+ reached a preliminary agreement to hold Q1 2027 oil production targets unchanged. The decision locks in supply discipline despite Iraq lobbying for a higher quota above its preliminary 4.9 million barrels per day capacity estimate, balancing persistent Persian Gulf chokepoint risk against broader global demand projections.\n\n💡 Strategic Advice & Market Actions\n\n• ⚠️ Maintain Severe-Threat Mine & Escort Protocols in the Strait of Hormuz: Maritime risk managers and charterers must treat southern and eastern Hormuz corridors as active mine and projectile hazard zones; November 30 IRGC reports of three burning tankers alongside CENTCOM's disablement of Pacific Archer confirm that neither U.S. air cover nor uncoordinated routing eliminates hull-loss risk.\n\n• 📊 Account for Ras Isa Fuel Bottlenecks & Red Sea Cruise Missile Threats: Supply chain and bunkering desks operating across the Red Sea must monitor spillover from November 30 Saudi-led coalition strikes on Yemen's Ras Isa port and Houthi cruise missile launches, maintaining alternative bunker and routing contingencies outside Bab el-Mandeb.\n\n• ➡️ Re-Align Q1 2027 Crude Hedges Around Unchanged OPEC+ Quotas & Diplomatic Stalemate: Energy portfolio desks should calibrate Q1 2027 forward curves to reflect OPEC+'s preliminary output freeze alongside Foreign Minister Araghchi's confirmation of \"no new development\" in U.S.–Iran indirect talks, keeping upside risk floors intact into year-end.",
-    "table": [
-      {
-        "indicator": "Chokepoint Security",
-        "signal_level": "HIGH",
-        "signal_label": "High Risk / Strike",
-        "detail": "NewsCord Watchdog logs IRGC reports of 3 oil tankers catching fire after hitting naval mines in the Strait of Hormuz on Nov 30, following CENTCOM's Nov 26 propulsion disablement of the Palau-flagged bulker Pacific Archer in the Gulf of Oman (6th vessel disabled since July across ~195 days of blockade)."
-      },
-      {
-        "indicator": "Maritime Chokepoints & Military Threats",
-        "signal_level": "HIGH",
-        "signal_label": "High Risk / Strike",
-        "detail": "NewsCord Watchdog reports the Saudi-led coalition downing 3 Houthi cruise missiles and striking dozens of Houthi sites including Ras Isa port in Yemen on Nov 30, while Iranian Navy Rear Adm. Shahram Irani states Supreme Leader Mojtaba Khamenei lifted geographical limits on military operations."
-      },
-      {
-        "indicator": "Macro-Logistics & Energy Flows",
-        "signal_level": "MEDIUM",
-        "signal_label": "Moderate Risk / Adaptive Routing",
-        "detail": "NewsCord Watchdog cites Reuters confirming OPEC+ reached a preliminary pact to hold Q1 2027 oil output targets unchanged (as Iraq seeks a quota above 4.9M bpd capacity), while Kpler projects Iran's crude export revenues falling to zero by mid-December ($200M–$250M/day lost revenue; $32.5M/day U.S. Navy blockade cost)."
-      },
-      {
-        "indicator": "Diplomatic & Sovereign Friction",
-        "signal_level": "MEDIUM",
-        "signal_label": "Moderate Risk / Escort",
-        "detail": "NewsCord Watchdog confirms FM Abbas Araghchi stated \"no new development\" in indirect U.S. talks while keeping Iran's two-day, seven-point strait reopening plan active, alongside Central Bank Governor Abdolnaser Hemmati acknowledging a 45% rial depreciation since April (above 2.93M rials/USD)."
       }
     ]
   }
