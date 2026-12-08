@@ -581,7 +581,9 @@
           "detail": "FM Abbas Araghchi vows the Hormuz blockade continues despite Qatari envoy Ali Al-Thawadi's visit to Tehran and Omani talks; U.S. House Democratic Leader Hakeem Jeffries threatens impeachment over Defense Secretary Pete Hegseth, while Pakistan and Turkey warn of broader economic fallout."
         }
       ]
-    },
+    }
+  ],
+  "past_1_month": [
     {
       "timestamp": "2026-11-23T21:32:00+00:00",
       "category": "Geopolitical",
@@ -649,9 +651,7 @@
           "detail": "WSJ and Tempo.co confirm the EU–Indonesia CEPA and IPA signed in Brussels (saving €600M/yr in duties from Jan 1, 2027), while CNA reports 29 deals signed in Singapore across services, RMB fast-payment links, and CSFTA 4.0."
         }
       ]
-    }
-  ],
-  "past_1_month": [
+    },
     {
       "timestamp": "2026-11-22T23:53:00+00:00",
       "category": "Geopolitical",
@@ -1827,7 +1827,9 @@
           "detail": "Prime Minister Mark Carney signals structural stalls in U.S.-Canada tariff negotiations, driving Ottawa to aggressively push for alternative EU Associate Membership architectures."
         }
       ]
-    },
+    }
+  ],
+  "past_3_months": [
     {
       "timestamp": "2026-11-07T20:33:00+00:00",
       "category": "Geopolitical",
@@ -1889,9 +1891,7 @@
           "detail": "Canada advances its Indo-Pacific trade diversification framework, pushing negotiations past the 90% completion mark for comprehensive free trade agreements with ASEAN and the Philippines."
         }
       ]
-    }
-  ],
-  "past_3_months": [
+    },
     {
       "timestamp": "2026-11-06T18:38:00+00:00",
       "category": "Geopolitical",
@@ -6849,7 +6849,9 @@
           "detail": "Bombardier[](https://www.aljazeera.com/economy/2026/9/8/bombardier-defends-us-manufacturing-amid-trumps-aviation-sales-threat) shares slide 6% as the firm fights a U.S. sales ban by listing its deep reliance on American parts suppliers."
         }
       ]
-    },
+    }
+  ],
+  "past_6_months": [
     {
       "timestamp": "2026-09-08T18:39:00+00:00",
       "category": "Trade War",
@@ -6877,9 +6879,7 @@
           "detail": "Iran outlines an \"exclusion zone\"[](https://www.cbsnews.com/live-updates/iran-war-us-strait-of-hormuz-oil-gas-price-strikes/) stretching from the U.S. blockade line back into the Persian Gulf."
         }
       ]
-    }
-  ],
-  "past_6_months": [
+    },
     {
       "timestamp": "2026-09-07T14:04:00+00:00",
       "category": "Trade War",
