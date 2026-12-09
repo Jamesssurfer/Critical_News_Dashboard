@@ -1,6 +1,34 @@
 {
   "past_2_weeks": [
     {
+      "timestamp": "2026-12-01T18:58:00+00:00",
+      "category": "Geopolitical",
+      "title": "Clarksons Research has published a new market analysis by Jake Taibel titled \"MR Product Tanker Markets Also Riding High…\" on the Shipping Intelligence Network, highlighting surging Medium Range (MR)…",
+      "impact_level": "HIGH",
+      "summary": "Market read: Oil bullish / XAU long.",
+      "details": "Clarksons Research has published a new market analysis by Jake Taibel titled \"MR Product Tanker Markets Also Riding High…\" on the Shipping Intelligence Network, highlighting surging Medium Range (MR) product tanker earnings and tight market dynamics alongside elevated crude tanker benchmarks. Released on November 30 and logged in today's Clarksons Research update, this development confirms that geopolitical routing disruptions and chokepoint friction are spilling forcefully across clean refined-product shipping segments, reinforcing sustained freight cost floors across global energy distribution networks.\n\n🔎 Intelligence Deep Dive & Core Developments\n\n📊 Global Capacity & Freight Index Realignment\n\n• MR Product Tanker Earnings Surge: According to newly published analysis by Jake Taibel on the Clarksons Research Shipping Intelligence Network (\"MR Product Tanker Markets Also Riding High…\"), Medium Range (MR) product tanker markets are capturing strong earnings momentum driven by persistent seaborne trade realignment and segment capacity constraints.\n\n• Cross-Segment Tanker Rate Spillover: The surge in MR product tanker performance reinforces broader tanker market tightness documented in Clarksons Research's November 30 Tanker Market Outlook—where average weighted tanker earnings stand at $145,000/day—as Middle Eastern crude and refined product flows navigate ongoing Strait of Hormuz and Red Sea routing friction at roughly 80% of 2025 levels.\n\n💡 Strategic Advice & Market Actions\n\n• ⚠️ Lock In Forward MR Product Tanker Coverage for Q1 Refined Fuel Liftings: Downstream energy procurement and refined-product trading desks must secure medium-term time charters or freight ceilings immediately as MR product tanker earnings rally alongside $145,000/day weighted tanker averages.\n\n• 📊 Factor Clean-Product Ton-Mile Inflation into Arbitrage Models: Refining and petrochemical logistics managers moving cargoes between East of Suez and Atlantic basins should adjust landed-cost margins to account for sustained MR vessel tightness highlighted by Clarksons Research.\n\n• ➡️ Monitor Ongoing Chokepoint Advisories & Shipyard Delivery Schedules: Risk managers should maintain active routing contingencies across Middle Eastern export hubs while accounting for multi-year newbuild bottlenecks (>160 million CGT Chinese orderbook) that limit near-term fleet relief.",
+      "table": [
+        {
+          "indicator": "Macro-Logistics & Capacity",
+          "signal_level": "HIGH",
+          "signal_label": "High Risk / Strike",
+          "detail": "Clarksons Research publishes new analysis by Jake Taibel (\"MR Product Tanker Markets Also Riding High…\"), documenting elevated MR product tanker earnings and tight segment capacity."
+        },
+        {
+          "indicator": "Chokepoint & Energy Flows",
+          "signal_level": "HIGH",
+          "signal_label": "High Risk / Veto",
+          "detail": "Clarksons Research maintains average weighted tanker earnings at $145,000/day while Strait of Hormuz crude flows and overall Middle Eastern oil flows remain compressed at ~80% of 2025 levels."
+        },
+        {
+          "indicator": "Global Shipbuilding & Fleet Supply",
+          "signal_level": "MEDIUM",
+          "signal_label": "Moderate Risk / Adaptive Routing",
+          "detail": "Clarksons Research continues to flag a record Chinese shipyard orderbook exceeding 160 million CGT alongside ongoing Middle East Conflict shipping adjustments."
+        }
+      ]
+    },
+    {
       "timestamp": "2026-12-01T12:11:00+00:00",
       "category": "Geopolitical",
       "title": "Clarksons Research has published its November 2026 Tanker Market Outlook, reporting that average weighted tanker earnings have surged to $145,000/day while crude flows via the Strait of Hormuz and…",
@@ -563,7 +591,9 @@
           "detail": "A47 News logs benchmark equity declines of 1.7% in Saudi Arabia and 1.5% in Qatar as Qatari mediation remains deadlocked over naval blockades and frozen assets, alongside ongoing U.S.–Qatar Strategic Dialogue talks in Washington."
         }
       ]
-    },
+    }
+  ],
+  "past_1_month": [
     {
       "timestamp": "2026-11-24T23:23:00+00:00",
       "category": "Geopolitical",
@@ -631,9 +661,7 @@
           "detail": "Indonesian Cabinet Secretariat and European Commission confirm the IEU-CEPA and Investment Protection Agreement signed in Brussels, cutting 90.4% of Indonesian and 98.5% of EU tariff lines to zero on Day 1 (€600M/yr duty savings)."
         }
       ]
-    }
-  ],
-  "past_1_month": [
+    },
     {
       "timestamp": "2026-11-24T10:37:00+00:00",
       "category": "Geopolitical",
@@ -1843,7 +1871,9 @@
           "detail": "CENTCOM records a cumulative 147 vessel redirections and 5 merchant ship disablements since July; commercial traffic counts inside the main chokepoints collapse to single and low-double-digit dailies."
         }
       ]
-    },
+    }
+  ],
+  "past_3_months": [
     {
       "timestamp": "2026-11-08T18:35:00+00:00",
       "category": "Geopolitical",
@@ -1877,9 +1907,7 @@
           "detail": "Canadian Prime Minister Mark Carney unveils the \"Masters of our Destiny\" budget, systematically funding critical mineral infrastructures to permanently decouple supply grids from U.S. tariff dependencies."
         }
       ]
-    }
-  ],
-  "past_3_months": [
+    },
     {
       "timestamp": "2026-11-08T05:56:00+00:00",
       "category": "Geopolitical",
@@ -6849,7 +6877,9 @@
           "detail": "Supertanker earnings for the Middle East to China route spike to an astronomical $760,000 per day[](https://www.lloydslistintelligence.com/resources/blog/strait-of-hormuz-brief-9-september-2026)."
         }
       ]
-    },
+    }
+  ],
+  "past_6_months": [
     {
       "timestamp": "2026-09-10T00:09:00+00:00",
       "category": "Trade War",
@@ -6905,9 +6935,7 @@
           "detail": "The White House directs the GSA and USTR[](https://www.reuters.com/business/trump-directs-gsa-take-steps-remove-canadian-goods-agency-lists-2026-09-08/) to purge Canadian vendors from $50B federal procurement channels."
         }
       ]
-    }
-  ],
-  "past_6_months": [
+    },
     {
       "timestamp": "2026-09-09T08:52:00+00:00",
       "category": "Trade War",

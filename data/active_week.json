@@ -1,5 +1,89 @@
 [
   {
+    "timestamp": "2026-12-08T16:34:00+00:00",
+    "category": "Geopolitical",
+    "title": "NX Logistics Research Institute and Consulting (NXLRIC) more than doubled its FY2026 forecast for Japan’s air exports to 12.",
+    "impact_level": "HIGH",
+    "summary": "Market read: Oil bullish / XAU long.",
+    "details": "NX Logistics Research Institute and Consulting (NXLRIC) more than doubled its FY2026 forecast for Japan’s air exports to 12.0% as extreme weather replaces Middle East geopolitics as the primary constraint on ocean shipping, while DP World set December 2026 European BAF surcharges at €215/TEU and GTRI detailed India’s $287.3 billion trade exposure ahead of Prime Minister Narendra Modi’s December 10–17 tour.\n\nAccording to Nippon Express, heatwaves, drought, and typhoons are squeezing ocean shipping capacity and accelerating modal shifts toward air freight, even as the WTO upgraded global trade volume growth projections to 3.9% in 2026 and 4.1% in 2027. Simultaneously, DP World updated its December 2026 European BAF and GHG surcharges, while Firstpost confirmed that despite triple trade-deal announcements across Canada, the United States, and the European Union between December 11 and 16, tariff reductions will not take effect until mid-2027.\n\n🔎 Intelligence Deep Dive & Core Developments\n\n📊 Global Capacity & Freight Index Realignment\n\n• Weather Constraints Drive Air Cargo Modal Shift: In its final 2026 Economic & Cargo Transport Outlook published December 8, Nippon Express (NXLRIC) more than doubled its fiscal-year air export growth projection to 12.0%, noting that heatwaves, drought, and typhoons have overtaken tariffs and Middle East conflicts as the primary operational bottleneck forcing shippers from ocean to air. NXLRIC also highlighted upgraded WTO global trade volume forecasts (3.9% in 2026, 4.1% in 2027) alongside IMF world GDP projections (3.1% in 2026, 3.4% in 2027).\n\n• December European Bunker & Carbon Surcharge Schedules: DP World published its December 2026 surcharge schedule for Europe/Atlantic operations, setting the monthly Bunker Adjustment Factor (BAF) at €215/TEU (€158/TEU for UK shipments, scaled by 1.5x for 23'–30' units) and Greenhouse Gas (GHG) surcharges at €19.63/TEU (short-distance dry), €45.68/TEU (long-distance dry), €29.45/TEU (short-distance reefer), and €68.51/TEU (long-distance reefer).\n\n🌐 Sovereign & Diplomatic Friction\n\n• Triple Trade Pact Baseline & Mid-2027 Implementation Lag: According to Firstpost, India's Global Trade Research Initiative (GTRI) confirmed that Prime Minister Narendra Modi's December 10–17 overseas itinerary covers partners accounting for US$287.3 billion in FY26 bilateral trade ($164.38 billion in Indian exports and ~$123 billion in imports). While Modi is set to announce the conclusion of India–Canada CEPA talks with PM Mark Carney, unveil Phase 1 of the India–U.S. Bilateral Trade Agreement (BTA) during the Miami G20 Summit, and sign the India–EU FTA in Brussels on December 16, GTRI cautions that domestic ratification procedures will delay actual tariff reductions until mid-2027.\n\n💡 Strategic Advice & Market Actions\n\n1. ⚠️ Budget Airfreight Contingencies for Weather-Exposed Ocean Corridors: Supply chain managers moving high-value Asian exports should reserve Q1 air cargo capacity early, as drought-induced canal restrictions and seasonal typhoons are driving double-digit (12.0%) air export volume growth (Nippon Express).\n\n2. 📊 Incorporate December BAF & EUA Carbon Charges Into European Landed Costs: Logistics teams operating across European short-sea and deep-sea feeders must update December cost models for DP World's €215/TEU BAF and up to €68.51/TEU GHG surcharges (DP World).\n\n3. ➡️ Maintain Current Tariff Assumptions Through H1 2027: Trade compliance and pricing desks should not factor immediate duty cuts from the India–Canada CEPA, India–U.S. BTA, or India–EU FTA into H1 2027 margins, as GTRI projects full operational rollout in mid-2027 (Firstpost).",
+    "table": [
+      {
+        "indicator": "Macro-Logistics & Capacity",
+        "signal_level": "MEDIUM",
+        "signal_label": "Moderate Risk / Adaptive Routing",
+        "detail": "NXLRIC doubles Japan FY2026 air export growth forecast to 12.0% (Nippon Express) as climate disruptions push cargo from sea to air; DP World December 2026 BAF set at €215/TEU (€158/TEU UK) plus €19.63–€68.51/TEU GHG surcharges (DP World"
+      },
+      {
+        "indicator": "Sovereign De-Risking & Trade Shifts",
+        "signal_level": "MEDIUM",
+        "signal_label": "Moderate Risk / Escort",
+        "detail": "GTRI maps $287.3B FY26 merchandise trade ($42.46B Indian surplus, including $140.8B U.S. trade and $33.8B U.S. surplus) ahead of PM Modi's Dec 10–17 Canada, Miami G20, and Brussels tour; implementation of all three pacts delayed until mid-2027 (Firstpost)."
+      },
+      {
+        "indicator": "Kinetic & Chokepoint Security",
+        "signal_level": "HIGH",
+        "signal_label": "High Risk / Strike",
+        "detail": "No new confirmed kinetic strikes since the Dec 7 Tonga Prosperity and Khasab LNG incidents; WTO upgrades 2026–2027 global trade growth (+2.0 and +1.5 pts vs. March baseline) after prior forecasts over-discounted Middle East energy shocks (Nippon Express)."
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-08T16:20:00+00:00",
+    "category": "Geopolitical",
+    "title": "The Sinokor-managed supertanker Tonga Prosperity was struck by a projectile in the Strait of Hormuz on December 7 alongside an outbound LNG carrier hit off Khasab, Oman, while ship-tracking data…",
+    "impact_level": "HIGH",
+    "summary": "Market read: Oil bullish / XAU long.",
+    "details": "The Sinokor-managed supertanker Tonga Prosperity was struck by a projectile in the Strait of Hormuz on December 7 alongside an outbound LNG carrier hit off Khasab, Oman, while ship-tracking data shows empty Japanese-controlled supertankers Takaoka and Gassan reversing course in the Arabian Sea toward India to avoid Fujairah transshipment risks (Splash247, Bloomberg).\n\n🔎 Intelligence Deep Dive & Core Developments\n\n🛢️ Middle East Oil & Chokepoint Risk\n\n• Second Hormuz Strike on December 7 (Tonga Prosperity): Maritime security firm Vanguard Tech and UKMTO confirmed that the Cyprus-flagged, 302,845-dwt VLCC Tonga Prosperity—managed by South Korea's Sinokor Maritime—was struck by a drone/projectile around 09:15 UTC on December 7 while transiting the Strait of Hormuz (Splash247, Oil & Gas Middle East). The vessel sustained no significant structural damage or crew injuries and continued its voyage, marking the 12th reported attack on a Sinokor tanker since July alongside the uncontained onboard fire aboard an outbound LNG carrier 9 nm northeast of Khasab, Oman.\n\n• Crude Price Pullback Despite Escalation: Despite back-to-back strikes on December 7, Brent crude slipped $1.13 (-1.23%) to $90.50/bbl and WTI dropped $1.03 (-1.24%) to $82.12/bbl (and edged further toward $89.81/bbl Brent in early December 8 trade) as supply expectations outweighed immediate transit incidents (Oil & Gas Middle East).\n\n📊 Global Capacity & Freight Index Realignment\n\n• Supertanker Retreat From Fujairah & Extended STS Timelines: Ship-tracking data analyzed by Bloomberg and Futubull revealed that two empty Japanese-controlled VLCCs—NYK Group's Takaoka and Mitsui O.S.K. Lines' Gassan—paused and executed U-turns in the Arabian Sea toward India while still listing Fujairah as their destination. Following five confirmed JMIC attacks across Fujairah , Khor Fakkan, and Dibba anchorages over December 4–7—and JMIC raising the Gulf of Oman threat level from moderate to SUBSTANTIAL—HSBC's Parash Jain noted that ship-to-ship (STS) crude transfer timelines have stretched from up to 10 days pre-war to 23–24 days, lifting Baltic Exchange Gulf of Oman–to–Asia tanker daily earnings by 3% on Monday (Bloomberg).\n\n🌐 Sovereign & Diplomatic Friction\n\n• Freedom-of-Navigation Coalition & Sanctions Attrition: In Manama, Greece and Bahrain signed an agreement to co-chair a UN \"group of friends\" comprising over 20 nations to defend freedom of navigation. Simultaneously, U.S. Treasury Secretary Scott Bessent and CIA Director John Ratcliffe indicated Iran will exhaust remaining non-blockaded oil supplies and revenue by the end of December 2026—building on CENTCOM's estimate that the blockade has prevented over $35 billion in Iranian crude exports this year—while Iranian Foreign Minister Abbas Araghchi warned Tucker Carlson that a \"no war, no peace\" stalemate cannot persist and U.S. Vice President JD Vance stated risks to U.S. troops do not justify major combat operations in Iran.\n\n💡 Strategic Advice & Market Actions\n\n1. ⚠️ Re-Evaluate Fujairah & Gulf of Oman Transshipment Reliance: Charterers and refiners must prepare for shrinking VLCC availability at Fujairah—evidenced by Takaoka and Gassan turning back toward India—and factor 23–24 day ship-to-ship transfer lead times into Q1 crude lifting schedules (Bloomberg).\n\n2. 📊 Hedge Rising Gulf of Oman Tanker Rates & Atlantic-Basin Substitution: Shipping desks should anticipate upward pressure on Gulf of Oman–Asia freight benchmarks (+3% Monday) and potential tonne-mile shifts toward Suezmax/Aframax Atlantic-to-Asia flows if cautious Japanese and European owners suspend UAE anchorage calls (Splash247, Bloomberg).\n\n3. ➡️ Screen Counterparties Against PGSA Blacklist Exposure: Operators transiting Hormuz or Omani waters must audit commercial managers and shuttle counterparties against Iranian PGSA blacklists, as Sinokor-managed vessels (Tonga Prosperity) have now absorbed 12 reported strikes since July (Splash247).",
+    "table": [
+      {
+        "indicator": "Kinetic & Chokepoint Security",
+        "signal_level": "HIGH",
+        "signal_label": "High Risk / Strike",
+        "detail": "302,845-dwt VLCC Tonga Prosperity hit by projectile in Hormuz on Dec 7 with no structural damage or injuries (12th attack on a Sinokor vessel since July) (Splash247, Oil & Gas Middle East); outbound LNG carrier ablaze 9 nm northeast of Khasab, Oman; JMIC raises Gulf of Oman threat level to SUBSTANTIAL (Bloomberg)."
+      },
+      {
+        "indicator": "Macro-Logistics & Capacity",
+        "signal_level": "HIGH",
+        "signal_label": "High Risk / Veto",
+        "detail": "Japanese supertankers Takaoka (NYK) and Gassan (MOL) pause and U-turn in the Arabian Sea toward India away from Fujairah (Bloomberg); ship-to-ship oil transfer delays lengthen from ≤10 days pre-war to 23–24 days; Gulf of Oman–Asia daily tanker earnings rise +3% while Brent crude slips to $90.50/bbl (WTI $82.12/bbl)."
+      },
+      {
+        "indicator": "Sovereign De-Risking & Trade Shifts",
+        "signal_level": "MEDIUM",
+        "signal_label": "Moderate Risk / Escort",
+        "detail": "Greece and Bahrain sign agreement in Manama to co-chair a 20+ nation UN \"group of friends\" for freedom of navigation; U.S. Treasury Secretary Bessent and CIA Director Ratcliffe project Iran will exhaust non-blockaded oil revenues by end of December (following CENTCOM's >$35B blocked crude estimate); Saudi-led coalition intercepts Houthi ballistic missile toward Riyadh ."
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-08T12:34:00+00:00",
+    "category": "Geopolitical",
+    "title": "An outbound liquefied natural gas (LNG) tanker was struck by an unidentified projectile 9 nautical miles northeast of Khasab, Oman, sparking an ongoing onboard fire without crew injuries or…",
+    "impact_level": "HIGH",
+    "summary": "Market read: Oil bullish / XAU long.",
+    "details": "An outbound liquefied natural gas (LNG) tanker was struck by an unidentified projectile 9 nautical miles northeast of Khasab, Oman, sparking an ongoing onboard fire without crew injuries or environmental damage (Liveuamap, Trend News Agency), while India’s Global Trade Research Initiative (GTRI) projected a major trade-pact \"hat-trick\" across Canada, the United States, and the European Union during Prime Minister Narendra Modi’s December 10–17 tour (ANI News).\n\n🔎 Intelligence Deep Dive & Core Developments\n\n🛢️ Middle East Oil & Chokepoint Risk\n\n• Outbound LNG Carrier Strike Off Khasab: UKMTO logged an unidentified projectile strike on an outbound liquefied natural gas tanker 9 nautical miles northeast of Khasab, Oman, sparking an onboard fire that remains under containment efforts with all crew confirmed safe and no environmental impact reported (Liveuamap; Trend News Agency).\n\n• Neutralization of the Fujairah Bypass Hub: Regional security analysis confirms that the IRGC's December 4–6 attacks across Fujairah, Khor Fakkan, and Dibba (10–18 nm offshore) specifically targeted the ship-to-ship transfer anchorage and Abu Dhabi Crude Oil Pipeline (ADCOP) loading terminus that Gulf producers relied upon to bypass the Strait of Hormuz, signaling that commercial vessels face active kinetic exposure from the inner Gulf out to the Gulf of Oman (House of Saud).\n\n🌐 Sovereign & Diplomatic Friction\n\n• India's Triple Trade-Deal \"Hat-Trick\" & Tariff Math: According to a December 8 Global Trade Research Initiative (GTRI) report (ANI News), Prime Minister Narendra Modi's December 10–17 tour is set to yield back-to-back milestones across economies representing US$287.3 billion in FY26 Indian merchandise trade ($42.46B surplus): concluding India–Canada CEPA talks with PM Mark Carney (News18), announcing Phase 1 of the India–U.S. BTA at the Miami G20 Summit, and signing the India–EU FTA in Brussels on December 16.\n\n• Implementation Timeline & U.S. Tariff Leverage: GTRI notes that tariff reductions will not take immediate effect—with full implementation targeted for mid-2027—and highlights that under the USTR's November 25 Section 301 proposal, Indian goods face up to 25% additional tariffs without a deal versus 17% upon signing Phase 1, alongside Washington's demand for $500 billion in U.S. purchases over five years (ANI News). On Canada, GTRI notes 69% of Indian agricultural exports and 79% of industrial exports already enter duty-free, placing primary upside in institutional capital, critical minerals, clean energy, and AI (Upstox).\n\n💡 Strategic Advice & Market Actions\n\n1. ⚠️ Enforce Continuous Firefighting & Hull Watch Across Khasab and Gulf of Oman: LNG and crude carriers transiting the Omani coastal corridor or staging off Fujairah must maintain maximum firefighting readiness and minimize stationary anchorage exposure following the Khasab LNG strike and Fujairah STS attacks (Trend News Agency; House of Saud).\n\n2. 📊 Model Mid-2027 Tariff Implementation & U.S. Section 301 Exposure: Supply chain and trade compliance teams should avoid pricing immediate Q1 tariff relief into India–Canada or India–EU landed costs, while preparing contingency pricing for the 17% vs. 25% U.S. Section 301 tariff spread (ANI News).\n\n3. ➡️ Prioritize Capital & Critical-Mineral Tracks in Indo-Canadian Deals: Corporate development teams targeting India–Canada expansion should focus on institutional investment, critical minerals, and clean energy partnerships rather than goods tariff arbitrage (Upstox).",
+    "table": [
+      {
+        "indicator": "Kinetic & Chokepoint Security",
+        "signal_level": "HIGH",
+        "signal_label": "High Risk / Strike",
+        "detail": "Outbound LNG carrier struck 9 nm northeast of Khasab, Oman (Liveuamap, Trend News Agency), igniting a fire not yet fully contained (all crew safe, zero pollution reported); follows IRGC targeting of the Fujairah ship-to-ship (STS) bypass anchorage across five Dec 4–6 attacks (House of Saud)."
+      },
+      {
+        "indicator": "Macro-Logistics & Capacity",
+        "signal_level": "HIGH",
+        "signal_label": "High Risk / Veto",
+        "detail": "Compound global chokepoint stress (SBS Filipino) intensifies as JMIC confirms attacks across Fujairah, Khor Fakkan, and Dibba anchorages—eroding the Abu Dhabi Crude Oil Pipeline (ADCOP) and eastern UAE STS workaround that sustained Gulf oil exports (House of Saud)."
+      },
+      {
+        "indicator": "Sovereign De-Risking & Trade Shifts",
+        "signal_level": "MEDIUM",
+        "signal_label": "Moderate Risk / Adaptive Routing",
+        "detail": "GTRI forecasts triple India trade breakthroughs (Dec 11–16) (ANI News, Upstox): India–Canada CEPA conclusion, India–U.S. BTA Phase 1 at Miami G20 (tariff rate cut from 25% to 17% vs. $500B 5-year U.S. purchase demand), and India–EU FTA signing on Dec 16 in Brussels."
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-08T04:34:00+00:00",
     "category": "Geopolitical",
     "title": "The United States is investigating suspected Iranian involvement in cyberattacks targeting up to 50 commercial tankers carrying crude oil, liquefied petroleum gas, and hazardous chemicals—prompting…",
@@ -704,34 +788,6 @@
         "signal_level": "HIGH",
         "signal_label": "High Risk / Veto",
         "detail": "Newsquawk confirms U.S. Treasury Secretary Scott Bessent reporting the UK collapse of Iran's state-run Bank Sepah under UN/UK sanctions alongside the rial sliding past 3 million/USD (from ~1.15M a year prior), while Sen. Rand Paul criticizes war spending ahead of a December U.S. government shutdown deadline."
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-12-01T18:58:00+00:00",
-    "category": "Geopolitical",
-    "title": "Clarksons Research has published a new market analysis by Jake Taibel titled \"MR Product Tanker Markets Also Riding High…\" on the Shipping Intelligence Network, highlighting surging Medium Range (MR)…",
-    "impact_level": "HIGH",
-    "summary": "Market read: Oil bullish / XAU long.",
-    "details": "Clarksons Research has published a new market analysis by Jake Taibel titled \"MR Product Tanker Markets Also Riding High…\" on the Shipping Intelligence Network, highlighting surging Medium Range (MR) product tanker earnings and tight market dynamics alongside elevated crude tanker benchmarks. Released on November 30 and logged in today's Clarksons Research update, this development confirms that geopolitical routing disruptions and chokepoint friction are spilling forcefully across clean refined-product shipping segments, reinforcing sustained freight cost floors across global energy distribution networks.\n\n🔎 Intelligence Deep Dive & Core Developments\n\n📊 Global Capacity & Freight Index Realignment\n\n• MR Product Tanker Earnings Surge: According to newly published analysis by Jake Taibel on the Clarksons Research Shipping Intelligence Network (\"MR Product Tanker Markets Also Riding High…\"), Medium Range (MR) product tanker markets are capturing strong earnings momentum driven by persistent seaborne trade realignment and segment capacity constraints.\n\n• Cross-Segment Tanker Rate Spillover: The surge in MR product tanker performance reinforces broader tanker market tightness documented in Clarksons Research's November 30 Tanker Market Outlook—where average weighted tanker earnings stand at $145,000/day—as Middle Eastern crude and refined product flows navigate ongoing Strait of Hormuz and Red Sea routing friction at roughly 80% of 2025 levels.\n\n💡 Strategic Advice & Market Actions\n\n• ⚠️ Lock In Forward MR Product Tanker Coverage for Q1 Refined Fuel Liftings: Downstream energy procurement and refined-product trading desks must secure medium-term time charters or freight ceilings immediately as MR product tanker earnings rally alongside $145,000/day weighted tanker averages.\n\n• 📊 Factor Clean-Product Ton-Mile Inflation into Arbitrage Models: Refining and petrochemical logistics managers moving cargoes between East of Suez and Atlantic basins should adjust landed-cost margins to account for sustained MR vessel tightness highlighted by Clarksons Research.\n\n• ➡️ Monitor Ongoing Chokepoint Advisories & Shipyard Delivery Schedules: Risk managers should maintain active routing contingencies across Middle Eastern export hubs while accounting for multi-year newbuild bottlenecks (>160 million CGT Chinese orderbook) that limit near-term fleet relief.",
-    "table": [
-      {
-        "indicator": "Macro-Logistics & Capacity",
-        "signal_level": "HIGH",
-        "signal_label": "High Risk / Strike",
-        "detail": "Clarksons Research publishes new analysis by Jake Taibel (\"MR Product Tanker Markets Also Riding High…\"), documenting elevated MR product tanker earnings and tight segment capacity."
-      },
-      {
-        "indicator": "Chokepoint & Energy Flows",
-        "signal_level": "HIGH",
-        "signal_label": "High Risk / Veto",
-        "detail": "Clarksons Research maintains average weighted tanker earnings at $145,000/day while Strait of Hormuz crude flows and overall Middle Eastern oil flows remain compressed at ~80% of 2025 levels."
-      },
-      {
-        "indicator": "Global Shipbuilding & Fleet Supply",
-        "signal_level": "MEDIUM",
-        "signal_label": "Moderate Risk / Adaptive Routing",
-        "detail": "Clarksons Research continues to flag a record Chinese shipyard orderbook exceeding 160 million CGT alongside ongoing Middle East Conflict shipping adjustments."
       }
     ]
   }
