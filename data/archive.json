@@ -1,6 +1,40 @@
 {
   "past_2_weeks": [
     {
+      "timestamp": "2026-12-03T06:53:00+00:00",
+      "category": "Geopolitical",
+      "title": "The UK Maritime Trade Operations (UKMTO) issued warning 229-26 on Wednesday, December 2, after the outbound liquefied natural gas (LNG) tanker MT Glasgow was struck by an unidentified projectile in…",
+      "impact_level": "HIGH",
+      "summary": "Market read: Oil bullish / XAU long.",
+      "details": "The UK Maritime Trade Operations (UKMTO) issued warning 229-26 on Wednesday, December 2, after the outbound liquefied natural gas (LNG) tanker MT Glasgow was struck by an unidentified projectile in the Strait of Hormuz—coinciding with Iranian Armed Forces Chief of Staff Ali Abdollahi threatening regional energy terminals if Iranian energy assets are attacked. Simultaneously, crude oil benchmarks extended their rally toward two-week highs—with Brent reaching $96.30/bbl and WTI hitting $88.09/bbl—even as new export tracking reveals Persian Gulf crude shipments held above 80% of pre-war levels in November despite acute UAE export contractions and falling Qatar LNG cargo loadings.\n\n🔎 Intelligence Deep Dive & Core Developments\n\n🛢️ Middle East Oil & Chokepoint Risk\n\n• The MT Glasgow LNG Strike & Regional Terminal Threats: On Wednesday, December 2, UKMTO issued warning 229-26 after an outbound liquefied natural gas tanker—identified by India's shipping ministry as the MT Glasgow (with two Indian seafarers confirmed safe)—was struck by an unidentified projectile while transiting the Strait of Hormuz (MarketScreener). The strike coincided with Iran's Revolutionary Guards navy reporting two additional tankers caught fire after hitting naval mines late Tuesday night—one near Khasab, Oman, and another in the eastern strait—and Armed Forces Chief of Staff Ali Abdollahi explicitly warning that Tehran will target regional energy infrastructure, including oil terminals, if Iranian energy assets are attacked.\n\n• Gulf Export Resilience vs. UAE & Qatar Physical Bottlenecks: Comprehensive November flow assessments compiled by Wisevoter and MarketScreener show that while overall Persian Gulf crude shipments remained above 80% of pre-war baselines in November (with Vortexa logging 18.4 million bpd in total loadings over the first 25 days and crude flows above 15 million bpd, against Associated Press and Rystad estimates near 13 million bpd), acute structural strains emerged across key exporters. UAE crude and condensate exports dropped 18% (710,000 bpd) in November to 3.15 million bpd following Abu Dhabi's May 2026 OPEC exit, while Qatar's Ras Laffan LNG complex loaded 1.44 cargoes per day—roughly half its pre-war pace of 2.85 cargoes per day—as U.S.-assisted Hormuz transits averaged 36 per day between November 26 and 28 (against a pre-war baseline of ~138 daily crossings).\n\n• Iranian Floating Storage Depletion & Sanctions Tightening: Amid the active U.S. naval blockade, Kpler data cited by Wisevoter confirms Iran's 136 million barrels of floating oil storage outside the region has been drawn down to zero, while Tehran walked back weekend claims that tankers such as Khat Shekan breached the cordon after trackers identified spoofed vessel signals. Compounding domestic strain—including power-plant and petrochemical gas warnings—U.S. Treasury sanctions imposed on November 30 against 22 entities and eight individuals pushed the rial to roughly 2.82 million per dollar on the unofficial market on December 1.\n\n📊 Global Capacity & Macro-Supply Realignment\n\n• Crude Price Rally vs. Record U.S. Output & Macro Headwinds: Extending Tuesday's 4.8%+ surge, Brent crude futures touched a two-week intraday high near $96.20–$96.30/bbl on Wednesday before easing to $95.43/bbl, while WTI reached $88.09/bbl ($87.20/bbl) as traders watched key technical breakouts toward $97.00/$100.00 (Brent) and $90.00/$92.00 (WTI) (MarketScreener). However, upside momentum faces countervailing supply and macro pressures: the EIA reported U.S. commercial crude inventories rose 3.288 million barrels (to 422.2 million barrels) for the week ended November 27—far above consensus expectations of a 363,000-barrel build—as weekly U.S. production hit a record 14.088 million bpd and the Strategic Petroleum Reserve sank to its lowest level since August 1982. Simultaneously, Asian seaborne crude imports hit a record 28.4 million bpd in November, Ukrainian drone strikes on 16 Russian refineries cut daily November Russian gasoline output by 24% while boosting seaborne crude exports, and the U.S. Dollar Index climbed to a 21-month high of 104.88 alongside 5.05%–5.08% 10-year Treasury yields and 89% market-implied odds of a 25 bps Federal Reserve hike on December 9 following a 4.3% annualized Q3 U.S. GDP revision.\n\n💡 Strategic Advice & Market Actions\n\n• ⚠️ Upgrade Gas-Carrier Protection & Terminal Contingencies in the Persian Gulf: Maritime risk managers and LNG/LPG charterers must enforce heightened damage-control and citadel readiness across outbound Hormuz transits following Wednesday's projectile hit on the MT Glasgow (UKMTO warning 229-26), while reviewing force majeure exposure at Gulf oil terminals after Chief of Staff Ali Abdollahi's threat against regional energy infrastructure.\n\n• 📊 Account for Qatar LNG Loading Compression & UAE Export Drops in Q1 Supply Models: Energy procurement desks and Asian/European gas buyers should build supply buffers against halved Ras Laffan LNG loading rates (1.44 cargoes/day vs. 2.85 pre-war) and an 18% drop in UAE crude/condensate shipments (3.15 million bpd).\n\n• ➡️ Balance Crude Upside Hedges Against Macro & 2027 Surplus Headwinds: Portfolio desks watching Brent's $97.00–$100.00 resistance zone must pair upside geopolitical hedges with macro downside protection ahead of Friday's U.S. nonfarm payrolls report (forecast at 90,000 jobs) and Tuesday's December 9 Federal Reserve policy meeting, where a 21-month high USD (104.88) and 89% odds of a 25 bps rate hike threaten demand-side caps.",
+      "table": [
+        {
+          "indicator": "Chokepoint Security",
+          "signal_level": "HIGH",
+          "signal_label": "High Risk / Strike",
+          "detail": "MarketScreener logs UKMTO warning 229-26 on Dec 2 after the outbound LNG tanker MT Glasgow was hit by an unidentified projectile in Hormuz (two Indian seafarers safe), alongside Iran's armed forces chief Ali Abdollahi threatening regional oil terminals."
+        },
+        {
+          "indicator": "Macro-Logistics & Capacity",
+          "signal_level": "HIGH",
+          "signal_label": "High Risk / Veto",
+          "detail": "Wisevoter reports Persian Gulf crude exports held >80% of pre-war levels in November (~13M–15M+ bpd; Vortexa total loadings 18.4M bpd), while UAE crude/condensate exports fell 18% (-710,000 bpd) to 3.15M bpd and Qatar Ras Laffan LNG loadings halved to 1.44 cargoes/day (vs 2.85 pre-war)."
+        },
+        {
+          "indicator": "Energy Flows & Inventory Shifts",
+          "signal_level": "MEDIUM",
+          "signal_label": "Moderate Risk / Adaptive Routing",
+          "detail": "MarketScreener records Brent hitting a two-week intraday high of $96.30/bbl (trading at $95.43/bbl) and WTI reaching $88.09/bbl ($87.20/bbl), while U.S. crude inventories rose 3.288M barrels (to 422.2M bbl), U.S. output hit a record 14.088M bpd, and the SPR fell to its lowest level since August 1982."
+        },
+        {
+          "indicator": "Sovereign & Macro Pressure",
+          "signal_level": "MEDIUM",
+          "signal_label": "Moderate Risk / Escort",
+          "detail": "Wisevoter and MarketScreener note Iran's floating storage outside the region hit zero (Kpler) as the rial weakened to 2.82M/USD following Nov 30 U.S. sanctions on 22 entities and 8 individuals, while the U.S. Dollar Index hit a 21-month high of 104.88 with 89% odds priced for a 25 bps Fed hike on Dec 9."
+        }
+      ]
+    },
+    {
       "timestamp": "2026-12-02T17:31:00+00:00",
       "category": "Geopolitical",
       "title": "Iran's Navy and the Islamic Revolutionary Guard Corps (IRGC) reported that additional oil tankers caught fire after detonating sea mines in the eastern Strait of Hormuz early Wednesday and Tuesday…",
@@ -555,7 +589,9 @@
           "detail": "The Hindu and Deccan Herald confirm daily post-Round Six talks bring India–Canada CEPA \"very close\" to finalization ahead of PM Modi's Dec 11–12 visit toward a $50B–$70B 2030 trade target."
         }
       ]
-    },
+    }
+  ],
+  "past_1_month": [
     {
       "timestamp": "2026-11-26T10:18:00+00:00",
       "category": "Geopolitical",
@@ -595,9 +631,7 @@
           "detail": "NDTV and Deccan Herald confirm India–Canada CEPA is positioned for announcement during PM Modi's Dec 11–12 visit to Canada toward a $50B–$70B 2030 trade target, anchoring Ontario aerospace, auto, and critical-mineral links."
         }
       ]
-    }
-  ],
-  "past_1_month": [
+    },
     {
       "timestamp": "2026-11-25T20:50:00+00:00",
       "category": "Geopolitical",
@@ -1791,7 +1825,9 @@
           "detail": "A proposed $60 billion reciprocal U.S.-China tariff reduction package remains strictly frozen as both powers maintain baseline non-tariff barriers ahead of the January 10, 2027 deadline."
         }
       ]
-    },
+    }
+  ],
+  "past_3_months": [
     {
       "timestamp": "2026-11-10T08:42:00+00:00",
       "category": "Geopolitical",
@@ -1825,9 +1861,7 @@
           "detail": "Prime Minister Mark Carney tables the \"Masters of our Destiny\" budget to blunt U.S. tariff exposures, ahead of summits to finalize an alternative EU Associate Membership."
         }
       ]
-    }
-  ],
-  "past_3_months": [
+    },
     {
       "timestamp": "2026-11-10T04:02:00+00:00",
       "category": "Geopolitical",
@@ -6871,7 +6905,9 @@
           "detail": "Domestic gasoline hits a national average of $4.20/gallon[](https://www.youtube.com/watch?v=578eFhWEQro), with critical diesel trading at a record $200 a barrel equivalent."
         }
       ]
-    },
+    }
+  ],
+  "past_6_months": [
     {
       "timestamp": "2026-09-11T05:34:00+00:00",
       "category": "Trade War",
@@ -6899,9 +6935,7 @@
           "detail": "RBC Economics monitors minor modifications to the upcoming Sept 15 ad valorem lists as corporate portfolios adjust to the Sept 29 bans."
         }
       ]
-    }
-  ],
-  "past_6_months": [
+    },
     {
       "timestamp": "2026-09-10T19:28:00+00:00",
       "category": "Trade War",
