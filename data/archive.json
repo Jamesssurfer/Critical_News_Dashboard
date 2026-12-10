@@ -595,7 +595,9 @@
           "detail": "NDTV and Deccan Herald confirm India–Canada CEPA is positioned for announcement during PM Modi's Dec 11–12 visit to Canada toward a $50B–$70B 2030 trade target, anchoring Ontario aerospace, auto, and critical-mineral links."
         }
       ]
-    },
+    }
+  ],
+  "past_1_month": [
     {
       "timestamp": "2026-11-25T20:50:00+00:00",
       "category": "Geopolitical",
@@ -623,9 +625,7 @@
           "detail": "Gulf News and The Economic Times highlight persistent aerial intercepts over Bahrain and western Saudi Arabia alongside Tehran's threatened 14-tanker blockade-breaking convoy."
         }
       ]
-    }
-  ],
-  "past_1_month": [
+    },
     {
       "timestamp": "2026-11-25T15:01:00+00:00",
       "category": "Geopolitical",
@@ -1825,7 +1825,9 @@
           "detail": "Prime Minister Mark Carney tables the \"Masters of our Destiny\" budget to blunt U.S. tariff exposures, ahead of summits to finalize an alternative EU Associate Membership."
         }
       ]
-    },
+    }
+  ],
+  "past_3_months": [
     {
       "timestamp": "2026-11-10T04:02:00+00:00",
       "category": "Geopolitical",
@@ -1915,9 +1917,7 @@
           "detail": "IMO Council issues formal international condemnation against ongoing Houthi shipping interdictions across the Bab al-Mandeb and Red Sea lifelines."
         }
       ]
-    }
-  ],
-  "past_3_months": [
+    },
     {
       "timestamp": "2026-11-09T15:42:00+00:00",
       "category": "Geopolitical",
