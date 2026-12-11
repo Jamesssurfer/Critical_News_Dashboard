@@ -471,7 +471,9 @@
           "detail": "Bab el-Mandeb and Red Sea corridors remain on high alert following Houthi strikes on Jazan port and drone intercepts over Jeddah Islamic Port and Ras Tanura."
         }
       ]
-    },
+    }
+  ],
+  "past_1_month": [
     {
       "timestamp": "2026-11-27T08:07:00+00:00",
       "category": "Geopolitical",
@@ -499,9 +501,7 @@
           "detail": "Hellenic Shipping News notes Arabian Gulf–China VLCC net supply averaged 93.2 vessels in Nov 1–22 (+13.2% vs Oct) with loadings at 5.8 cargoes/day (11.1M bpd), while Qatari mediation remains unresolved ahead of the Nov 29 OPEC+ meeting."
         }
       ]
-    }
-  ],
-  "past_1_month": [
+    },
     {
       "timestamp": "2026-11-26T23:51:00+00:00",
       "category": "Geopolitical",
@@ -1803,7 +1803,9 @@
           "detail": "The Hindu Trade Wire confirms high-level ministerial talks in New Delhi advancing the India-Canada CEPA ahead of Prime Minister Modi's December visit to Ottawa."
         }
       ]
-    },
+    }
+  ],
+  "past_3_months": [
     {
       "timestamp": "2026-11-11T08:30:00+00:00",
       "category": "Geopolitical",
@@ -1859,9 +1861,7 @@
           "detail": "A proposed $60 billion reciprocal U.S.-China tariff reduction package remains strictly frozen as both powers maintain baseline non-tariff barriers ahead of the January 10, 2027 deadline."
         }
       ]
-    }
-  ],
-  "past_3_months": [
+    },
     {
       "timestamp": "2026-11-10T08:42:00+00:00",
       "category": "Geopolitical",
@@ -6855,7 +6855,9 @@
           "detail": "Treasury desks monitor extreme volatility in pre-market indices as multi-asset capital flees to safe-haven cash and bullion."
         }
       ]
-    },
+    }
+  ],
+  "past_6_months": [
     {
       "timestamp": "2026-09-12T07:28:00+00:00",
       "category": "Trade War",
@@ -6883,9 +6885,7 @@
           "detail": "Tier-1 U.S. paperboard and furniture manufacturers report severe component shortfalls due to stranded cross-border freight."
         }
       ]
-    }
-  ],
-  "past_6_months": [
+    },
     {
       "timestamp": "2026-09-12T00:05:00+00:00",
       "category": "Trade War",
