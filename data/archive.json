@@ -1,6 +1,40 @@
 {
   "past_2_weeks": [
     {
+      "timestamp": "2026-12-03T16:53:00+00:00",
+      "category": "Geopolitical",
+      "title": "Iranian Parliament Speaker Mohammad Bagher Ghalibaf warned that Tehran will block Persian Gulf oil exports across ships, docks, and pipelines if the U.S. naval blockade continues—describing the…",
+      "impact_level": "HIGH",
+      "summary": "Market read: Oil bullish / XAU long.",
+      "details": "Iranian Parliament Speaker Mohammad Bagher Ghalibaf warned that Tehran will block Persian Gulf oil exports across ships, docks, and pipelines if the U.S. naval blockade continues—describing the blockade as worse than conventional war for threatening food and healthcare access—as new disclosures revealed Iranian missiles and drones struck at least 15 U.S.-protected commercial vessels in late November and downed eight U.S. drones during the month. Simultaneously, crude oil prices rose for a third consecutive session on December 3—with Brent trading between $95.53 and $95.81/bbl and WTI between $87.16 and $87.38/bbl—as Kpler data highlighted a sharp late-November drop in Persian Gulf exports to 9.02 million bpd alongside official Iranian consumer inflation surging to 85.8%.\n\n🔎 Intelligence Deep Dive & Core Developments\n\n🛢️ Middle East Oil & Chokepoint Risk\n\n• Ghalibaf's Regional Export Ultimatum & Escalating Escort Attrition: According to reporting from NourNews, Iranian Parliament Speaker Mohammad Bagher Ghalibaf warned that if the U.S. naval blockade continues, Tehran will block oil exports across the entire Persian Gulf by targeting ships, docks, and pipelines—stating on December 3 that the blockade is worse than conventional military conflict because it restricts food and healthcare access. Simultaneously, U.S. officials disclosed to media on December 2 that Iranian missiles and drones struck at least 15 commercial vessels operating under U.S. military protection during the second half of November (Moneycontrol), while Washington Institute data tallied at least 33 commercial ship strikes between November 1 and 29—including 18 crude oil tankers—out of 70 vessels hit across October and November.\n\n• Aerial Drone Attrition & Diplomatic Stalemate: Operational tempo along the Strait of Hormuz has strained air defense and unmanned assets on both sides. U.S. officials confirmed Iran downed eight U.S. drones in November—including two Army MQ-1 Gray Eagles and one Air Force MQ-9 Reaper within a 72-hour window—bringing cumulative U.S. losses of these platforms since February 28 to 69 (18 Gray Eagles and 51 Reapers, each exceeding $20 million) and prompting the Pentagon to redeploy drones from the Western Hemisphere, Asia, Europe, and Africa while intercepting roughly a dozen Iranian drones daily (Moneycontrol). Concurrently, diplomatic prospects dimmed after U.S. President Donald Trump stated in Washington on December 1 that he is \"not looking for an agreement in any way, shape, or form\" with Tehran—warning any U.S. strike could target a suspected nuclear facility at Pickaxe Mountain—even as Qatari Foreign Ministry media director Ibrahim bin Sultan Al Hashmi maintained mediation efforts continue (NourNews).\n\n• Red Sea Spillover & Riyadh Cruise Missile Intercept: Cross-border friction also persisted in the Red Sea theater, where a Saudi-led coalition intercepted a Houthi cruise missile aimed at Riyadh—dropping debris onto an office tower—following Houthi strikes on Saudi Arabia's Jeddah port and Eastern Province gas facilities (Bangladesh Post).\n\n📊 Global Capacity & Energy Flow Realignment\n\n• Persian Gulf Export Contraction & Crude Price Rally: While U.S. Central Command noted that over 4,000 commercial vessels carrying two billion barrels of crude have transited Hormuz under U.S. protection (with over 95% avoiding hits), Kpler tracking cited by Bangladesh Post shows Persian Gulf oil exports plunging from 23.29 million bpd in the week to October 16 down to 9.02 million bpd in late November, even as China imported over 5 million bpd through the strait in November. Compounded by U.S. Strategic Petroleum Reserve stockpiles falling to 270.5 million barrels (their lowest level since August 1982) and OPEC+ postponing quota decisions amid disputes over Iraq's push to raise its quota from 4.431 million bpd to 5.9 million bpd, Brent futures rose for a third consecutive session on December 3 to $95.53–$95.81/bbl alongside WTI at $87.16–$87.38/bbl.\n\n🌐 Sovereign Economic Strain & Domestic Contagion\n\n• Iranian Inflation & Currency Devaluation: Economic pressure inside Iran accelerated sharply into December, with official year-on-year consumer inflation reaching 85.8% for the month ending November 21 and Tehran's open-market exchange rate climbing to 305,200 tomans per U.S. dollar after gaining more than 14,000 tomans in four days (NourNews).\n\n💡 Strategic Advice & Market Actions\n\n• ⚠️ Audit Persian Gulf Pipeline, Port & Escorted-Vessel Exposure: Energy lifters and marine underwriters must factor in Speaker Ghalibaf's explicit threat against regional docks and pipelines alongside U.S. disclosures that ≥15 U.S.-escorted commercial vessels were hit in late November; military escort reduces probability of attack (>95% unhit) but does not guarantee immunity.\n\n• 📊 Account for Late-November Gulf Export Compression & SPR Depletion in Q1 Models: Portfolio desks and refining buyers should weigh Kpler's late-November export drop (9.02 million bpd) and multi-decade low U.S. SPR buffers (270.5 million barrels) against longer-term 2027 surplus forecasts (such as Rystad's 5-million-bpd glut projection and Bank of America's $10–$20/bbl replenishment premium).\n\n• ➡️ Maintain Riyadh & Red Sea Infrastructure Contingencies: Supply chain and corporate security teams with operations in Saudi Arabia must keep emergency protocols active following renewed Houthi cruise missile intercepts over Riyadh and strikes targeting Jeddah port and Eastern Province gas infrastructure.",
+      "table": [
+        {
+          "indicator": "Chokepoint Security",
+          "signal_level": "HIGH",
+          "signal_label": "High Risk / Strike",
+          "detail": "Moneycontrol reports Iranian missiles and drones hit ≥15 commercial ships under U.S. escort in the second half of November (Washington Institute logs ≥33 strikes Nov 1–29, including 18 crude tankers), while NourNews logs Speaker Ghalibaf threatening Persian Gulf ships, docks, and pipelines."
+        },
+        {
+          "indicator": "Military Threats & Aviation",
+          "signal_level": "HIGH",
+          "signal_label": "High Risk / Strike",
+          "detail": "Moneycontrol confirms Iran downed 8 U.S. drones in November (including 2 MQ-1 Gray Eagles and 1 MQ-9 Reaper in 72 hours, lifting total war losses to 69 drones), while U.S. forces struck Iranian missile sites every other day over 10 days and intercepted ~12 Iranian drones/day; Bangladesh Post logs a Saudi-led coalition intercept of a Houthi cruise missile aimed at Riyadh."
+        },
+        {
+          "indicator": "Macro-Logistics & Energy Flows",
+          "signal_level": "MEDIUM",
+          "signal_label": "Moderate Risk / Adaptive Routing",
+          "detail": "Bangladesh Post records Brent futures at $95.53–$95.81/bbl and WTI at $87.16–$87.38/bbl on Dec 3 (3rd straight daily gain), Kpler Persian Gulf exports falling from 23.29M bpd (mid-Oct) to 9.02M bpd in late Nov, and U.S. SPR stockpiles dropping to 270.5M barrels (lowest since Aug 1982)."
+        },
+        {
+          "indicator": "Sovereign & Economic Strain",
+          "signal_level": "MEDIUM",
+          "signal_label": "Moderate Risk / Escort",
+          "detail": "NourNews reports Tehran's open-market dollar rate reaching 305,200 tomans (up >14,000 in 4 days), official YoY consumer inflation hitting 85.8% (month ending Nov 21), and Speaker Ghalibaf warning on Dec 3 that the U.S. blockade threatens food and healthcare access."
+        }
+      ]
+    },
+    {
       "timestamp": "2026-12-03T06:53:00+00:00",
       "category": "Geopolitical",
       "title": "The UK Maritime Trade Operations (UKMTO) issued warning 229-26 on Wednesday, December 2, after the outbound liquefied natural gas (LNG) tanker MT Glasgow was struck by an unidentified projectile in…",
@@ -465,7 +499,9 @@
           "detail": "Hellenic Shipping News notes Arabian Gulf–China VLCC net supply averaged 93.2 vessels in Nov 1–22 (+13.2% vs Oct) with loadings at 5.8 cargoes/day (11.1M bpd), while Qatari mediation remains unresolved ahead of the Nov 29 OPEC+ meeting."
         }
       ]
-    },
+    }
+  ],
+  "past_1_month": [
     {
       "timestamp": "2026-11-26T23:51:00+00:00",
       "category": "Geopolitical",
@@ -589,9 +625,7 @@
           "detail": "The Hindu and Deccan Herald confirm daily post-Round Six talks bring India–Canada CEPA \"very close\" to finalization ahead of PM Modi's Dec 11–12 visit toward a $50B–$70B 2030 trade target."
         }
       ]
-    }
-  ],
-  "past_1_month": [
+    },
     {
       "timestamp": "2026-11-26T10:18:00+00:00",
       "category": "Geopolitical",
@@ -6849,7 +6883,9 @@
           "detail": "Tier-1 U.S. paperboard and furniture manufacturers report severe component shortfalls due to stranded cross-border freight."
         }
       ]
-    },
+    }
+  ],
+  "past_6_months": [
     {
       "timestamp": "2026-09-12T00:05:00+00:00",
       "category": "Trade War",
@@ -6905,9 +6941,7 @@
           "detail": "Domestic gasoline hits a national average of $4.20/gallon[](https://www.youtube.com/watch?v=578eFhWEQro), with critical diesel trading at a record $200 a barrel equivalent."
         }
       ]
-    }
-  ],
-  "past_6_months": [
+    },
     {
       "timestamp": "2026-09-11T05:34:00+00:00",
       "category": "Trade War",
