@@ -1,5 +1,98 @@
 [
   {
+    "timestamp": "2026-12-11T08:34:00+00:00",
+    "category": "Geopolitical",
+    "title": "Conflict-driven tanker demand has pushed freight rates for select voyages through the Strait of Hormuz to record highs of US$1.",
+    "impact_level": "HIGH",
+    "summary": "Market read: Oil bullish / XAU long.",
+    "details": "Conflict-driven tanker demand has pushed freight rates for select voyages through the Strait of Hormuz to record highs of US$1.4 million per day, prompting shipowners to channel hundreds of millions of dollars in windfall earnings into conventional fossil-fuel vessels rather than low-carbon transition ships (KLSE Screener / The Star).\n\nAccording to LSEG data and Reuters interviews cited by KLSE Screener / The Star, CMB.Tech CEO Alexander Saverys warned that regulatory uncertainty and pushback from major energy producers have stalled maritime decarbonization spending, with operators either paying out dividends or ordering conventional and LNG-fueled hulls. Simultaneously, S&P Global Energy warns that surging Middle East-driven wholesale electricity costs threaten European aluminum smelter curtailments, while India Today and Global Affairs Canada detail bilateral trade expansion tracks across Ottawa, New Delhi, and Abu Dhabi.\n\n🔎 Intelligence Deep Dive & Core Developments\n\n📊 Global Capacity & Freight Index Realignment\n\n• Record US$1.4M/Day Hormuz Tanker Rates & Fleet Capital Shift: LSEG shipping telemetry cited by KLSE Screener / The Star confirms that war-induced tanker demand has driven select Strait of Hormuz voyage rates to an unprecedented US$1.4 million per day, generating hundreds of millions of dollars in windfall earnings. Speaking to Reuters, CMB.Tech CEO Alexander Saverys noted that rather than funding green-fuel transition vessels, shipowners are overwhelmingly distributing dividends or ordering conventional fossil-fuel engines—with alternative-fuel orders largely limited to liquefied natural gas (LNG)—due to regulatory ambiguity and resistance from major oil producers.\n\n• European Industrial Power Crunch: S&P Global Energy reports that European Aluminium's climate and energy director Emanuele Manigrassi warned of real curtailment risks across European aluminum smelters as Middle East conflict hostilities drive sustained spikes in European wholesale electricity benchmarks.\n\n🌐 Sovereign & Diplomatic Friction\n\n• India–Canada $70B Trade Acceleration Hurdles: Ahead of Prime Minister Narendra Modi's meetings with Canadian Prime Minister Mark Carney, Canada India Business Council COO Shuchita Sonalika noted that lifting bilateral goods and services trade from $30.4 billion to $70 billion by 2030 requires 23%–25% annual growth—nearly double the 10%–15% historical baseline—requiring predictable policies, investment protection, and rapid implementation across agriculture, AI, and education (India Today).\n\n• Canada–UAE Investment & Defense Diversification: Following his December 5–8 mission to Abu Dhabi, Canadian International Trade Minister Maninder Sidhu highlighted new venture-capital ties and discussions with ADNOC, Masdar, Mubadala, and EDGE Group to operationalize the Canada–UAE CEPA (signed October 27 after a record 47-day negotiation) and the Foreign Investment Promotion and Protection Agreement (Global Affairs Canada).\n\n💡 Strategic Advice & Market Actions\n\n1. ⚠️ Re-Price Gulf Tanker Chartering & Forward Bunker Exposure: Energy procurement and chartering desks must account for US$1.4 million/day peak Hormuz voyage rates and prolonged conventional fossil-fuel/LNG fleet lock-in when modeling 2027–2028 tanker availability and emissions compliance (KLSE Screener / The Star).\n\n2. 📊 Hedge European Primary Aluminum & Power-Intensive Supply Chains: Industrial buyers sourcing European aluminum should build inventory buffers or lock in forward supply contracts before elevated wholesale electricity prices trigger smelter curtailments (S&P Global Energy).\n\n3. ➡️ Align Cross-Border Capital & Clean-Tech Bids With Ottawa's Trade Diversification: Institutional investors and technology firms should leverage Ottawa's newly ratified UAE investment protections and impending India–Canada summit frameworks to secure early bilateral market access (India Today; Global Affairs Canada).",
+    "table": [
+      {
+        "indicator": "Macro-Logistics & Capacity",
+        "signal_level": "HIGH",
+        "signal_label": "High Risk / Strike",
+        "detail": "Strait of Hormuz tanker voyage rates reach a record US$1.4M/day per LSEG data (KLSE Screener / The Star); windfall cash flows are being directed toward dividends and conventional fossil-fuel or LNG-powered newbuilds rather than zero-carbon vessels."
+      },
+      {
+        "indicator": "Energy & Industrial Chokepoint Spillover",
+        "signal_level": "HIGH",
+        "signal_label": "High Risk / Veto",
+        "detail": "European aluminum smelters face acute risk of production cuts (S&P Global Energy) as Middle East conflict pushes European wholesale power prices substantially higher."
+      },
+      {
+        "indicator": "Sovereign De-Risking & Trade Shifts",
+        "signal_level": "MEDIUM",
+        "signal_label": "Moderate Risk / Adaptive Routing",
+        "detail": "India–Canada business leaders map out a 23%–25% annual growth trajectory to scale bilateral trade from $30.4B to $70B by 2030 ahead of PM Modi's visit (India Today); Canadian Trade Minister Maninder Sidhu advances energy, AI, critical-mineral, and defense ties in Abu Dhabi following the Oct 27 Canada–UAE CEPA (Global Affairs Canada)."
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-11T05:59:00+00:00",
+    "category": "Geopolitical",
+    "title": "Iran's Islamic Revolutionary Guard Corps (IRGC) Navy announced on December 10 that its forces seized a third American unmanned underwater vehicle—identified as a second REMUS 600…",
+    "impact_level": "HIGH",
+    "summary": "Market read: Oil bullish / XAU long.",
+    "details": "Iran's Islamic Revolutionary Guard Corps (IRGC) Navy announced on December 10 that its forces seized a third American unmanned underwater vehicle—identified as a second REMUS 600 submersible—alongside acoustic navigation, positioning, and communications equipment and operational data (Aurora News, Anadolu Agency).\n\nAccording to Shafaq News and Bastille Post, the IRGC claimed the seized submersible contained operational intelligence covering its San Diego base, prior European deployments, and Gulf operating ranges, while Iranian state television separately teased footage of an earlier September 8 incident involving an Anduril Dive-LD unmanned underwater vehicle. The exact date, location, and circumstances of the latest seizure were not disclosed and have not been independently verified (Anadolu Agency).\n\n🔎 Intelligence Deep Dive & Core Developments\n\n🛢️ Middle East Oil & Chokepoint Risk\n\n• Third U.S. Submersible Seizure Claim & Data Exploitation: In a December 10 statement carried by state media, the IRGC Navy claimed its specialists seized a third American autonomous underwater vehicle—the second REMUS 600 platform after earlier September 8 (Anduril Dive-LD) and September 27 (REMUS 600) announcements—and recovered acoustic navigation, positioning, and underwater communications gear (Aurora News, Shafaq News). Tehran asserted the vehicle held records on its San Diego maintenance base, European deployments, and Gulf operating range that could support target databases, though neither the location nor timing of the seizure was disclosed or independently verified (Anadolu Agency, Bastille Post).\n\n• Sustained Subsurface & Surface Chokepoint Friction: Because REMUS 600 platforms are utilized for mine countermeasures, seabed mapping, and underwater reconnaissance, Tehran's claimed capture—paired with Iranian state television teasing footage of the September 8 Dive-LD incident—underscores ongoing subsurface contestation around the Strait of Hormuz alongside surface mine-laying drone threats and depressed commercial transit volumes (~65% below pre-war levels).\n\n💡 Strategic Advice & Market Actions\n\n1. ⚠️ Maintain Heightened Subsurface & Acoustic Anomaly Vigilance in Hormuz: Commercial vessels transiting the Strait of Hormuz and Gulf of Oman must treat subsurface mine-countermeasure and electronic-warfare zones as active high-risk environments, adhering strictly to designated coalition transit lanes.\n\n2. 📊 Price 7.5%–10% War-Risk Hull Premia Into Q1 Gulf Chartering: Energy and shipping desks should continue modeling elevated war-risk insurance costs and depressed chokepoint throughput (~65% below pre-war baselines) into Arabian Gulf landed-cost calculations.\n\n3. ➡️ Monitor U.S. Central Command Response & Counter-Unmanned Escalation: Risk analysts should watch for official Pentagon verification or retaliatory naval posture shifts in the Persian Gulf following Tehran's latest underwater-drone disclosure (Anadolu Agency, Shafaq News).",
+    "table": [
+      {
+        "indicator": "Kinetic & Chokepoint Security",
+        "signal_level": "HIGH",
+        "signal_label": "High Risk / Strike",
+        "detail": "IRGC Navy announces capture of a 3rd U.S. unmanned underwater vehicle—its second claimed REMUS 600 seizure—along with acoustic positioning/communications equipment and Gulf operational data (Aurora News, Anadolu Agency); follows earlier September 8 (Anduril Dive-LD) and September 27 (REMUS 600) claims (Shafaq News)."
+      },
+      {
+        "indicator": "Macro-Logistics & Capacity",
+        "signal_level": "HIGH",
+        "signal_label": "High Risk / Veto",
+        "detail": "Strait of Hormuz commercial transits remain ~65% below pre-war levels amid war-risk insurance premiums of 7.5%–10% of hull value and 155 confirmed IMO maritime incidents (26 seafarer fatalities) through Dec 9; QatarEnergy has delayed its North Field West expansion due to Hormuz shipping disruptions."
+      },
+      {
+        "indicator": "Sovereign De-Risking & Trade Shifts",
+        "signal_level": "MEDIUM",
+        "signal_label": "Moderate Risk / Escort",
+        "detail": "U.S.–Iran chokepoint standoff persists following Washington's July reimposition of a naval blockade on Iranian ports and CENTCOM's recent interceptions of IRGC mine-laying sea drones (Nov 29 and Dec 3), keeping regional energy export corridors under acute military friction."
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-11T00:34:00+00:00",
+    "category": "Geopolitical",
+    "title": "A nearly 80% surge in containership traffic through the Suez Canal over the past six months—alongside a 3.",
+    "impact_level": "HIGH",
+    "summary": "Market read: Oil bullish / XAU long.",
+    "details": "A nearly 80% surge in containership traffic through the Suez Canal over the past six months—alongside a 3.5-fold expansion in container carrying capacity on the route—is triggering fresh port congestion and cargo rerouting across northern Europe as faster Suez transits collide with vessels arriving via the Cape of Good Hope (Coface).\n\nAccording to Coface, Suez Canal container volume has rebounded to 74% of late-2023 pre-disruption levels, cutting roughly eight days off voyages between Ningbo and Rotterdam compared with Cape of Good Hope diversions. However, this rapid shift in sailing schedules has created acute vessel bunching at European terminals, prompting several ocean carriers to discharge UK-bound cargo at mainland European ports for onward feeder or truck rerouting.\n\n🔎 Intelligence Deep Dive & Core Developments\n\n📊 Global Capacity & Freight Index Realignment\n\n• Suez Canal Capacity Surge & Schedule Bunching: Analysis from Coface confirms that containership crossings through the Suez Canal have climbed by nearly 80% over the past six months—restoring volume to 74% of late-2023 pre-crisis levels—while deployed container capacity along the corridor has expanded 3.5-fold. Because vessels utilizing the Suez Canal reach Europe roughly eight days faster from major Chinese hubs such as Ningbo to Rotterdam than ships still routing around the Cape of Good Hope, simultaneous arrivals are overwhelming berth and yard capacity at northern European gateways (Coface).\n\n• UK Cargo Diversions & Mainland Transshipment: To manage port queues and keep mainline schedules intact, several container lines have begun unloading UK-bound shipments at continental European ports rather than calling directly at congested UK terminals, requiring secondary feeder or overland transfers (Coface).\n\n💡 Strategic Advice & Market Actions\n\n1. ⚠️ Audit UK & North European Bills of Lading for Mainland Diversion Clauses: Importers moving cargo into the United Kingdom or northern Europe should verify carrier contingency terms immediately, as lines are increasingly discharging UK-bound containers at mainland European hubs to bypass berth congestion (Coface).\n\n2. 📊 Recalibrate Inventory & Demurrage Buffers for Compressed Suez Lead Times: Supply chain planners must adjust arrival forecasts for the ~8-day transit-time compression on Asia–Europe Suez sailings while maintaining port-dwell buffers to absorb terminal bunching (Coface).\n\n3. ➡️ Monitor Dec 11–12 Ottawa Summit Readouts: Trade compliance and corporate strategy teams should track official announcements from Prime Minister Modi's visit to Canada starting Friday for finalized CEPA and energy/defense provisions.",
+    "table": [
+      {
+        "indicator": "Macro-Logistics & Capacity",
+        "signal_level": "HIGH",
+        "signal_label": "High Risk / Strike",
+        "detail": "Suez Canal container transits jump ~80% over six months (reaching 74% of late-2023 baseline) with a 3.5x increase in carrying capacity (Coface); saves ~8 days on Ningbo–Rotterdam voyages but triggers European terminal congestion and mainland discharge of UK-bound cargo."
+      },
+      {
+        "indicator": "Kinetic & Chokepoint Security",
+        "signal_level": "HIGH",
+        "signal_label": "High Risk / Veto",
+        "detail": "Strait of Hormuz and Red Sea security risks remain elevated without new confirmed kinetic strikes since the Dec 10 London forum; carriers continue balancing Suez transit speed against ongoing Red Sea and Gulf of Oman threat advisories."
+      },
+      {
+        "indicator": "Sovereign De-Risking & Trade Shifts",
+        "signal_level": "MEDIUM",
+        "signal_label": "Moderate Risk / Adaptive Routing",
+        "detail": "India–Canada CEPA countdown enters final hours ahead of Prime Minister Narendra Modi's December 11–12 arrival in Toronto and Ottawa to conclude trade and defense agreements."
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-10T16:34:00+00:00",
+    "category": "Geopolitical",
+    "title": "Global port congestion has climbed back near pandemic highs—tying up 3.",
+    "impact_level": "HIGH",
+    "summary": "Market read: Oil bullish / XAU long.",
+    "details": "Global port congestion has climbed back near pandemic highs—tying up 3.56 million TEU, or 10.2% of the world's containership fleet, as overlapping Suez Canal returns and Cape diversions create severe vessel bunching—even as carriers brace for a sharp 2027 vessel glut and Indian Prime Minister Narendra Modi prepares for December 11–12 trade talks in Canada.\n\nAccording to Splash247, average vessel waiting times have nearly doubled compared to 2019, while total port dwell time has risen 31%. Simultaneously, Economic Times highlights warnings from Clarksons that a 9.6% fleet expansion next year will pressure carrier profits as over 300 boxships return to Red Sea routes, and ANI News confirms final preparations for this week's Ottawa talks on the India–Canada CEPA.\n\n🔎 Intelligence Deep Dive & Core Developments\n\n📊 Global Capacity & Freight Index Realignment\n\n• Regional Port Bottlenecks: Splash247 reports North Asia holds roughly 34% of global congestion and Southeast Asia accounts for 11%, with waits at Malaysia's Tanjung Pelepas averaging 4.5 days. Everstream Analytics data shows acute delays across African hubs—averaging 8.7 days at Dar es Salaam, 8 days at Durban, and 6.9 days at Beira—while northern European ports face simultaneous arrivals from Suez Canal and Cape of Good Hope routes.\n\n• Structural Infrastructure Gap & 2027 Oversupply: Clarksons Research and Drewry warn that port handling capacity grew only 21% since 2019 against 28% cargo growth, with just one in ten ports expanding even as newbuilds average 20% longer hulls (Splash247). Meanwhile, Economic Times notes over 300 containerships have resumed Red Sea transits, accelerating a projected 2027 oversupply wave that leaves spot-heavy Asian lines like Evergreen, Wan Hai, and HMM most exposed.\n\n🌐 Sovereign & Diplomatic Friction\n\n• Ottawa Bilateral Summit Countdown: Ahead of Friday's Toronto diaspora event and Saturday's Ottawa talks with Canadian Prime Minister Mark Carney, both sides are finalizing CEPA terms alongside cooperation in energy, artificial intelligence, critical minerals, and defense (ANI News; Economic Times).\n\n💡 Strategic Advice & Market Actions\n\n1. ⚠️ Add 5–9 Day Buffer Windows for African & European Port Calls: Supply chain planners routing cargo through Durban, Dar es Salaam, Beira, Tanjung Pelepas, or northern European hubs must account for near-pandemic berth queues (Splash247).\n\n2. 📊 Keep 2027 Container Contracts Flexible: Procurement teams should favor short-term or index-linked ocean rates to capture expected 2027 freight deflation as newbuilds deliver and Red Sea capacity returns (Economic Times).\n\n3. ➡️ Track Dec 12 Ottawa Outcomes for Sectoral Tariff Shifts: Trade compliance teams should monitor Saturday's summit readout for finalized CEPA schedules across energy, defense, and technology (ANI News).",
+    "table": []
+  },
+  {
     "timestamp": "2026-12-10T11:24:00+00:00",
     "category": "Geopolitical",
     "title": "At a closed-door Freedom of Navigation and Energy Forum in London on December 9, U.S. Central Command (CENTCOM) and energy officials urged shipowners and oil traders to accept higher risk, abandon…",
