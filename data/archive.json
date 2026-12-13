@@ -1,6 +1,49 @@
 {
   "past_2_weeks": [
     {
+      "timestamp": "2026-12-06T08:34:00+00:00",
+      "category": "Geopolitical",
+      "title": "Iran's Islamic Revolutionary Guard Corps (IRGC) Navy claimed that five oil tankers exploded and caught fire while conducting ship-to-ship crude transfers along \"unauthorized routes\" in the Strait of…",
+      "impact_level": "HIGH",
+      "summary": "Market read: Oil bullish / XAU long.",
+      "details": "Iran's Islamic Revolutionary Guard Corps (IRGC) Navy claimed that five oil tankers exploded and caught fire while conducting ship-to-ship crude transfers along \"unauthorized routes\" in the Strait of Hormuz, while Qatar warned that maritime disruptions have delayed its North Field West LNG expansion and could trigger extended force majeure declarations. Concurrently, The Canadian Press reports renewed cross-border strikes between Saudi Arabia and Houthi forces around Farasan port and Sanaa, while The Tribune and Daily Excelsior confirm Indian Commerce Minister Piyush Goyal and Canadian Trade Minister Maninder Sidhu held high-level talks in New Delhi on Saturday to finalize the India–Canada CEPA ahead of Prime Minister Narendra Modi's December 11–12 visit.\n\n🔎 Intelligence Deep Dive & Core Developments\n\n🛢️ Middle East Oil & Chokepoint Risk\n\n• IRGC Five-Tanker Explosion Claim & Fujairah Reclassification: Iran's IRGC Navy stated via state media that five oil tankers exploded and caught fire while executing ship-to-ship crude transfers along \"unauthorized routes\" in the Strait of Hormuz, though The Canadian Press noted the Associated Press could not independently verify the footage or incident count. Separately, Arabian Post / MENAFN confirmed UKMTO officially upgraded the strike roughly 9 nautical miles east of Fujairah from suspicious activity to an Attack after verifying an unknown projectile sparked the engine-room fire and injured crew members.\n\n• Red Sea Tit-for-Tat Escalation: Saudi military spokesman Maj. Gen. Turki al-Malki confirmed a Houthi ballistic missile struck a pier at Farasan port, causing limited damage and no injuries, while Houthi spokesman Brig. Gen. Yahya Saree claimed strikes on multiple \"sensitive\" targets in retaliation for Saudi attacks on Yemeni Red Sea islands. Houthi health officials reported two fatalities and six injuries from subsequent Saudi airstrikes on a Sanaa factory and border shelling in Saada's Baqim district.\n\n• Doha Forum Warnings & Naval Escorts: Speaking at the Doha Forum, Iranian Foreign Minister Abbas Araghchi warned Iran would target regional U.S. bases if attacked, while UK MI6 chief Blaise Metreweli cautioned that Iranian actions around Hormuz risk restarting wider hostilities. Meanwhile, Indian Navy Chief Admiral Krishna Swaminathan disclosed that 20 warships deployed under Operation Urja Suraksha have safely escorted 33 vessels carrying cargo worth over ₹16,000 crore through Hormuz.\n\n📊 Global Capacity & Freight Index Realignment\n\n• Qatar LNG Expansion Delays & Force Majeure Risk: At the Doha Forum, Qatari Energy Minister Saad al-Kaabi warned that persistent Strait of Hormuz shipping disruptions have delayed construction on QatarEnergy's flagship North Field West LNG expansion project and could trigger periodic extensions of force majeure declarations following earlier production halts.\n\n• Strait Transit & STS Transfer Risks: While U.S.-shepherded convoys continue moving crude through Hormuz well below prewar baselines, IRGC targeting of vessels conducting ship-to-ship (STS) transfers or deviating from authorized corridors heightens hull and war-risk exposure across the eastern Gulf and Gulf of Oman.\n\n🌐 Sovereign & Diplomatic Friction\n\n• New Delhi Ministerial Push on India–Canada CEPA: Union Commerce and Industry Minister Piyush Goyal hosted Canadian International Trade Minister Maninder Sidhu in New Delhi on Saturday to accelerate market-access and investment terms for the India–Canada CEPA (The Tribune; Daily Excelsior). Following Commerce Secretary Rajesh Agrawal's recent review in Canada, both sides are working to lock in a balanced framework ahead of Prime Minister Narendra Modi's December 11–12 visit to Toronto and Ottawa, aiming to reverse a recent 8.23% dip in bilateral goods trade (to US$7.95 billion in FY2025–26) and scale overall commerce toward US$50 billion–$70 billion by 2030.\n\n💡 Strategic Advice & Market Actions\n\n1. ⚠️ Halt Unescorted Ship-to-Ship (STS) Transfers Near Hormuz: Tanker operators must strictly avoid ship-to-ship crude transfers or unapproved routing in the eastern Strait of Hormuz following IRGC targeting claims, utilizing formal naval escort corridors (Operation Urja Suraksha or coalition convoys) and maintaining high-alert watch off Fujairah.\n\n2. 📊 Stress-Test Long-Term LNG Supply Contracts: Asian and European utility buyers reliant on Qatari LNG deliveries should review force majeure clauses and secure spot-cargo contingencies following Energy Minister al-Kaabi's warning on North Field West construction delays.\n\n3. ➡️ Finalize Indo-Canadian Tariff & Sectoral Readiness Before Dec 11: Exporters and investors across critical minerals, clean energy, AI, and manufacturing should prepare tariff-classification and investment filings ahead of next week's Toronto–Ottawa summit between PM Modi and PM Carney.\n\nI will continue staying on top of these updates for you—just let me know in this conversation anytime if you want to adjust the instructions or stop the updates.",
+      "table": [
+        {
+          "indicator": "Kinetic & Chokepoint Security",
+          "signal_level": "HIGH",
+          "signal_label": "High Risk / Strike",
+          "detail": "IRGC claims 5 oil tankers exploded and caught fire during ship-to-ship transfers on \"unauthorized routes\" in Hormuz (unverified by AP); Arabian Post / MENAFN confirms UKMTO reclassified the Fujairah strike (~9 nm east) as an Attack injuring crew."
+        },
+        {
+          "indicator": "Red Sea & Cross-Border Attrition",
+          "signal_level": "HIGH",
+          "signal_label": "High Risk / Veto",
+          "detail": "Ballistic missile hits pier at Saudi Farasan port (The Canadian Press); Saudi strikes on Sanaa and artillery shelling in Baqim (Saada) kill 2 and wound 6; U.S. investigates F-16 crash near Hormuz (pilot safely rescued)."
+        },
+        {
+          "indicator": "Macro-Logistics & Energy Flows",
+          "signal_level": "MEDIUM",
+          "signal_label": "Moderate Risk / Adaptive Routing",
+          "detail": "Qatar Energy Minister Saad al-Kaabi warns of North Field West LNG delays and potential periodic force majeure extensions; Indian Navy reports 20 warships under Operation Urja Suraksha escorted 33 vessels (>₹16,000 crore cargo) through Hormuz."
+        },
+        {
+          "indicator": "Sovereign De-Risking & Trade Shifts",
+          "signal_level": "MEDIUM",
+          "signal_label": "Moderate Risk / Escort",
+          "detail": "Ministers Piyush Goyal and Maninder Sidhu meet in New Delhi (The Tribune) to advance India–Canada CEPA ahead of PM Modi's Dec 11–12 Toronto–Ottawa visit targeting US$50B–$70B trade by 2030."
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-06T04:34:00+00:00",
+      "category": "Trade War",
+      "title": "Shipping Surcharges & India–Canada CEPA Update",
+      "impact_level": "MEDIUM",
+      "summary": "Market read: XAU long catalyst.",
+      "details": "Shipping Surcharges & India–Canada CEPA Update\n\nCMA CGM has instituted a new €50/TEU Peak Season Surcharge across intra-North Europe short-sea routes effective December 8, while Canadian Trade Minister Maninder Sidhu signaled that India–Canada CEPA negotiations are nearing finalization ahead of Prime Minister Narendra Modi's December 11–12 visit to Toronto and Ottawa.\n\n💡 Strategic Advice & Market Actions\n\n1. ⚠️ Factor European Feeder Surcharges Into Q4 Landed Costs: Account for both the US$500/TEU deep-sea surcharge and the new €50/TEU short-sea PSS starting December 8 when moving cargo via CMA CGM feeder ports Container Management.\n\n2. 📊 Monitor Manila Terminal Dwell Times: Prepare for yard delays and upcoming empty-container return rules under the pending Philippine Joint Administrative Order Daily Tribune.\n\n3. ➡️ Align Indo-Canadian Supply Chains Ahead of Dec 11–12: Review tariff and services readiness as Ottawa and New Delhi look to scale bilateral trade toward $70 billion by 2030 (Mint) (The Times of India).\n\nI will continue staying on top of these updates for you—just let me know in this conversation anytime if you want to adjust the instructions or stop the updates.",
+      "table": []
+    },
+    {
       "timestamp": "2026-12-05T17:38:00+00:00",
       "category": "Geopolitical",
       "title": "A second oil tanker—identified by Indian authorities as the Indian-flagged crude carrier MT Desh Viraat carrying 33 Indian crew members—was struck by an unknown projectile approximately 18 nautical…",
@@ -530,7 +573,9 @@
           "detail": "NewsCord Watchdog confirms FM Abbas Araghchi stated \"no new development\" in indirect U.S. talks while keeping Iran's two-day, seven-point strait reopening plan active, alongside Central Bank Governor Abdolnaser Hemmati acknowledging a 45% rial depreciation since April (above 2.93M rials/USD)."
         }
       ]
-    },
+    }
+  ],
+  "past_1_month": [
     {
       "timestamp": "2026-11-29T07:46:00+00:00",
       "category": "Geopolitical",
@@ -592,9 +637,7 @@
           "detail": "Times of Islamabad confirms Brent crude prices gained ~3% for the week ending Nov 27–28—snapping a 3-week November losing streak—as CENTCOM maintains thousands of vessels and billions of barrels transiting Hormuz alongside the third carrier strike group, USS Theodore Roosevelt."
         }
       ]
-    }
-  ],
-  "past_1_month": [
+    },
     {
       "timestamp": "2026-11-28T12:05:00+00:00",
       "category": "Geopolitical",
@@ -1890,7 +1933,9 @@
           "detail": "Hindustan Times confirms Round Six India-Canada CEPA negotiations now encompass professional mobility chapters alongside a $2.5B uranium supply pact and LNG expansion."
         }
       ]
-    },
+    }
+  ],
+  "past_3_months": [
     {
       "timestamp": "2026-11-13T05:35:00+00:00",
       "category": "Geopolitical",
@@ -1924,9 +1969,7 @@
           "detail": "The Hindu Trade Wire confirms Round Six India-Canada CEPA negotiations in Visakhapatnam targeting a December signing, linking Canadian LNG expansion and a $2.5B uranium supply pact to India's SHANTI Act."
         }
       ]
-    }
-  ],
-  "past_3_months": [
+    },
     {
       "timestamp": "2026-11-12T12:43:00+00:00",
       "category": "Geopolitical",
@@ -6926,7 +6969,9 @@
           "detail": "Major Midwest factories issue structural alert declarations, citing imminent part shortfalls due to trapped cross-border trucks."
         }
       ]
-    },
+    }
+  ],
+  "past_6_months": [
     {
       "timestamp": "2026-09-14T11:15:00+00:00",
       "category": "Trade War",
@@ -7010,9 +7055,7 @@
           "detail": "Grocers like Loblaw Cos. rollout \"T-tags\" to flag tariffed goods as consumer boycotts of U.S. inventory reach 90% in key hubs."
         }
       ]
-    }
-  ],
-  "past_6_months": [
+    },
     {
       "timestamp": "2026-09-13T09:28:00+00:00",
       "category": "Trade War",
