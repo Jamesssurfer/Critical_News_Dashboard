@@ -770,33 +770,5 @@
         "detail": "India–Canada CEPA closing in on final signature ahead of PM Modi's Dec 11–12 visit with dairy and farm sectors fully protected (The Financial Express); Indian High Commissioner Dinesh K. Patnaik highlights NSA-level security agency coordination rebuilding trust toward the C$70B 2030 trade target (Policy Magazine)."
       }
     ]
-  },
-  {
-    "timestamp": "2026-12-07T00:34:00+00:00",
-    "category": "Geopolitical",
-    "title": "Baltic Exchange container indices surged sharply week-on-week—pushing Asia–North Europe (FBX11) up 24% to $4,368/FEU and Far East–Mediterranean (FBX13) up $1,440 to $7,011/FEU—while South Africa's…",
-    "impact_level": "HIGH",
-    "summary": "Market read: Oil bullish / XAU long.",
-    "details": "Baltic Exchange container indices surged sharply week-on-week—pushing Asia–North Europe (FBX11) up 24% to $4,368/FEU and Far East–Mediterranean (FBX13) up $1,440 to $7,011/FEU—while South Africa's Transnet declared force majeure across five container terminals following a major cyberattack and Ghana's shipowners warned of port diversions over a new cargo-release directive. Simultaneously, Global Affairs Canada and Indian Commerce Minister Piyush Goyal confirmed seven rounds of India–Canada CEPA negotiations are nearing conclusion ahead of Prime Minister Narendra Modi's December 11–12 Toronto–Ottawa visit, alongside imminent closure on the first tranche of an India–U.S. Bilateral Trade Agreement (BTA) (Mint; Business Standard). [1] , [2] , [3]\n\n🔎 Intelligence Deep Dive & Core Developments\n\n📊 Global Capacity & Freight Index Realignment\n\n• Baltic Exchange Container Spike vs. VLCC Moderation: According to The Business Times, Baltic Exchange container indices posted steep week-on-week gains as FBX11 (Asia to North Europe) jumped from $3,522 to $4,368/FEU and FBX13 (Far East to Mediterranean) climbed $1,440 from $5,571 to $7,011/FEU. Conversely, benchmark VLCC tanker rates cooled slightly from extreme highs, with TD3C (270,000 mt Middle East Gulf–China) dipping 47 points to WS987.81 ($1,048,523/day round-trip TCE), TD34 (Gulf of Oman–China) falling nearly 24 points to WS309.06 ($304,580/day TCE), and TD22 (U.S. Gulf–China) dropping roughly $4.3 million to just above $32 million ($232,331/day TCE).\n\n• Sub-Saharan Port Disruptions (Transnet Force Majeure & Ghana Directive): News Central Africa reports South Africa's state-owned logistics operator Transnet declared force majeure across five key container terminals following a cyberattack on its IT systems, forcing manual processing, stranding perishable cargo, and prompting container lines to divert Cape Town and Durban calls toward Maputo or directly to Asia. Separately, Graphic Online notes the Shipowners and Agents Association of Ghana (SOAAG) warned that a Finance Ministry directive allowing importers to clear cargo solely via customs without shipping-line delivery orders exposes carriers to bill-of-lading fraud and could trigger port bypasses. [1] , [2] , [3]\n\n🌐 Sovereign & Diplomatic Friction\n\n• Dual-Track Trade Breakthroughs (India–Canada CEPA & India–U.S. BTA): Global Affairs Canada confirmed that International Trade Minister Maninder Sidhu and Indian Commerce Minister Piyush Goyal concluded New Delhi consultations following seven rounds of CEPA talks, aiming to expand two-way trade from $30.3 billion (2025) to $70 billion by 2030 ahead of Prime Minister Narendra Modi's December 11–12 stops in Toronto and Ottawa. On Sunday in Mumbai, Minister Goyal also announced that India and the United States—following three days of New Delhi talks with USTR chief negotiator Brendan Lynch—are days away from finalizing the first tranche of their Bilateral Trade Agreement (BTA) across technology, defense, and critical minerals while shielding Indian agriculture and dairy (Mint; Business Standard). [1] , [2]\n\n💡 Strategic Advice & Market Actions\n\n1. ⚠️ Reroute & Buffer Sub-Saharan Container Calls Immediately: Shippers moving perishable or time-sensitive cargo through South Africa must prepare for manual-processing backlogs and vessel diversions to Maputo under Transnet's force majeure, while West African operators should audit bill-of-lading release controls in Ghana. [1] , [2]\n\n2. 📊 Re-Benchmark Asia–Europe Freight Budgets to FBX11/FBX13 Spot Reality: Procurement teams should update Q4/Q1 landed-cost models to reflect $4,368/FEU (North Europe) and $7,011/FEU (Mediterranean) spot clearing levels, while leveraging the slight $1.05M/day TCE cooling in VLCC TD3C for near-term crude chartering. [1]\n\n3. ➡️ Position Supply Chains for Dual India Trade Pacts: Exporters and investors in tech, critical minerals, defense, and manufacturing should prepare compliance and origin documentation ahead of both the India–U.S. BTA first-tranche signing and Prime Minister Modi's December 11–12 Ottawa summit. [1] , [2]\n\nI will continue staying on top of these updates for you—just let me know in this conversation anytime if you want to adjust the instructions or stop the updates.",
-    "table": [
-      {
-        "indicator": "Macro-Logistics & Capacity",
-        "signal_level": "HIGH",
-        "signal_label": "High Risk / Strike",
-        "detail": "Baltic Exchange container rates jump sharply: FBX11 (Asia–North Europe) rises +24.0% WoW to $4,368/FEU and FBX13 (Far East–Med) surges +$1,440 to $7,011/FEU (The Business Times); VLCC TD3C eases 47 pts to WS987.81 ($1,048,523/day TCE)."
-      },
-      {
-        "indicator": "Port Infrastructure & Cyber Attrition",
-        "signal_level": "HIGH",
-        "signal_label": "High Risk / Veto",
-        "detail": "South Africa's Transnet declares force majeure across 5 national container terminals (News Central Africa) after a cyberattack forced manual operations and vessel diversions to Maputo and Asia; Ghana's SOAAG warns shipping lines may bypass Ghanaian ports over a cargo-release directive (Graphic Online)."
-      },
-      {
-        "indicator": "Sovereign De-Risking & Trade Shifts",
-        "signal_level": "MEDIUM",
-        "signal_label": "Moderate Risk / Adaptive Routing",
-        "detail": "India–Canada CEPA completes 7 negotiation rounds (Global Affairs Canada) targeting $70B trade by 2030 ahead of PM Modi's Dec 11–12 visit; Minister Goyal signals first tranche of India–U.S. BTA ready within days (Mint)."
-      }
-    ]
   }
 ]
