@@ -742,33 +742,5 @@
         "detail": "The blockade has blocked over $35 billion in Iranian crude exports this year (Iran International). The Pentagon is officially phasing out the term \"friendly fire\" in favor of \"Incorrect Targeting\" (CBS News)."
       }
     ]
-  },
-  {
-    "timestamp": "2026-12-07T04:34:00+00:00",
-    "category": "Geopolitical",
-    "title": "QatarEnergy CEO Saad Sherida Al Kaabi confirmed that two major North Field liquefied natural gas expansion projects—part of a plan to scale export capacity from 77 million to 142 million tonnes per…",
-    "impact_level": "HIGH",
-    "summary": "Market read: Oil bullish / XAU long.",
-    "details": "QatarEnergy CEO Saad Sherida Al Kaabi confirmed that two major North Field liquefied natural gas expansion projects—part of a plan to scale export capacity from 77 million to 142 million tonnes per annum—are poised for construction delays due to Strait of Hormuz shipping disruptions, while University of Oxford research revised annual maritime chokepoint cargo risk to $191 billion. Concurrently, The Financial Express reports Indian Commerce Minister Piyush Goyal confirmed Sunday that India and Canada are days away from sealing the India–Canada CEPA with full domestic safeguards excluding dairy, agriculture, fisheries, and MSMEs from market-opening concessions. [1] , [2] , [3] , [4]\n\n🔎 Intelligence Deep Dive & Core Developments\n\n🛢️ Middle East Oil & Chokepoint Risk\n\n• QatarEnergy North Field Capacity Delays: Speaking at the Doha Forum, QatarEnergy Chief Executive Saad Sherida Al Kaabi confirmed that two critical LNG expansion projects within the three-phase North Field development face schedule delays due to ongoing Strait of Hormuz shipping disruptions, directly impacting Qatar's roadmap to boost total export capacity from 77 million tonnes per annum (tpa) to 142 million tpa (Upstream Online).\n\n• Global Chokepoint Exposure Valuation: Updated University of Oxford research published in Nature Communications estimates that maritime chokepoint disruptions put $191 billion worth of cargo at risk annually, noting that four major corridors—including the Strait of Hormuz, Bosphorus, Bohai Strait, and Danish Straits—lack viable maritime bypasses and carry 78% of UAE seaborne imports (Crisis Monitor).\n\n📊 Global Capacity & Freight Index Realignment\n\n• Transnet Cyber Disruption Spillover: Following the cyberattack that crippled IT systems across five South African container terminals, Transnet's force majeure declaration continues to force manual cargo clearance and complicate Southern Hemisphere container schedules already strained by Red Sea and Persian Gulf rerouting.\n\n🌐 Sovereign & Diplomatic Friction\n\n• India–Canada CEPA Sectoral Carve-Outs & Security Track: Ahead of Prime Minister Narendra Modi's December 11–12 visit to Canada, Minister Piyush Goyal emphasized on Sunday in Mumbai that the impending India–Canada CEPA preserves strict domestic protections—explicitly confirming that India's dairy sector has not been opened alongside safeguards for farmers, fishermen, and MSMEs—while also noting imminent closure on the first tranche of the India–U.S. Bilateral Trade Agreement (The Financial Express; The Financial Express Facebook).\n\n• Bilateral Security Institutionalization: In an interview published December 6, Indian High Commissioner to Canada Dinesh K. Patnaik detailed regular NSA-level exchanges (including the October 2026 visit of Canada's new NSA to India) and law-enforcement cooperation on organized crime and extremism to stabilize political trust alongside the C$70 billion 2030 trade goal (Policy Magazine).\n\n💡 Strategic Advice & Market Actions\n\n1. ⚠️ Re-Price Medium-Term Global LNG & Fertilizer Supply Buffers: Energy and agricultural procurement desks should account for delayed North Field LNG supply additions (Upstream Online) and heightened Gulf fertilizer transit exposure (Crisis Monitor) when structuring 2027–2028 forward contracts.\n\n2. 📊 Maintain Contingency Routing Around South African Terminals: Keep alternative Indian Ocean transshipment and Maputo discharge options active while Transnet works through manual recovery across its five affected container terminals.\n\n3. ➡️ Target Non-Sensitive Sectors Under India–Canada CEPA: Trade and investment teams should focus immediate market-entry preparations on industrial goods, critical minerals, clean energy, and services—recognizing that dairy and primary agricultural lines remain excluded from tariff liberalization (The Financial Express).\n\nI will continue staying on top of these updates for you—just let me know in this conversation anytime if you want to adjust the instructions or stop the updates.",
-    "table": [
-      {
-        "indicator": "Macro-Logistics & Energy Flows",
-        "signal_level": "HIGH",
-        "signal_label": "High Risk / Strike",
-        "detail": "Two QatarEnergy North Field LNG expansion projects poised for delay amid Hormuz transit disruptions (threatening capacity scale-up from 77M to 142M tpa); Oxford study estimates $191B/year in global cargo exposed to chokepoint obstacles."
-      },
-      {
-        "indicator": "Port Infrastructure & Cyber Attrition",
-        "signal_level": "HIGH",
-        "signal_label": "High Risk / Veto",
-        "detail": "South Africa's Transnet force majeure across 5 national container terminals continues following the cyberattack on port IT infrastructure, sustaining manual processing backlogs and regional vessel diversions."
-      },
-      {
-        "indicator": "Sovereign De-Risking & Trade Shifts",
-        "signal_level": "MEDIUM",
-        "signal_label": "Moderate Risk / Adaptive Routing",
-        "detail": "India–Canada CEPA closing in on final signature ahead of PM Modi's Dec 11–12 visit with dairy and farm sectors fully protected (The Financial Express); Indian High Commissioner Dinesh K. Patnaik highlights NSA-level security agency coordination rebuilding trust toward the C$70B 2030 trade target (Policy Magazine)."
-      }
-    ]
   }
 ]
