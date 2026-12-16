@@ -1,6 +1,34 @@
 {
   "past_2_weeks": [
     {
+      "timestamp": "2026-12-09T21:36:00+00:00",
+      "category": "Geopolitical",
+      "title": "Indian Oil Corporation (IOC) has purchased 3 million barrels of Iraqi Basra Heavy crude for late December 2026 to early January 2027 delivery as Strait of Hormuz flows recover via phased…",
+      "impact_level": "HIGH",
+      "summary": "Market read: Oil bullish / XAU long.",
+      "details": "Indian Oil Corporation (IOC) has purchased 3 million barrels of Iraqi Basra Heavy crude for late December 2026 to early January 2027 delivery as Strait of Hormuz flows recover via phased shuttle-tanker voyages, while ship-to-ship (STS) crude transfers have shifted closer to India’s coastlines to avoid Gulf of Oman congestion and tanker attack threats (NewzTodays).\n\n🔎 Intelligence Deep Dive & Core Developments\n\n🛢️ Middle East Oil & Chokepoint Risk\n\n• Phased Shuttle-Tanker Recovery & Coastal STS Relocation: According to trade reports cited by NewzTodays, Iraqi crude shipments transiting the Strait of Hormuz have rebounded through phased shuttle-tanker voyages operating inside and outside the chokepoint. To bypass acute congestion in the Gulf of Oman and mitigate persistent tanker attack threats near Hormuz, operators have shifted ship-to-ship (STS) crude transfer zones closer to India's coastlines (NewzTodays).\n\n• IOC's Third Consecutive Iraqi Buying Round: India's largest state-owned refiner, Indian Oil Corporation (IOC), acquired 2 million barrels of Basra Heavy crude (reported as sold by Trafigura at $5/bbl to Dubai quotes on a delivered-at-port basis, though quantity, price, and seller details were not independently confirmed across all trade wires) alongside 1 million barrels secured via a tender the prior week for late December 2026 to early January 2027 delivery (NewzTodays). This follows IOC's September purchase of 2 million barrels of Basrah Medium and Basrah Heavy from Mercuria (Oct 21–31 delivery) and an October tender for 3 million barrels for December delivery across two Indian ports (Mundra and Paradip), marking a sharp recovery from the ~84% drop in India's Iraqi crude imports during the February 28–April 8 US–Iran fighting and June VLCC shortages (NewzTodays).\n\n📊 Global Capacity & Freight Index Realignment\n\n• Gulf Supplier Substitution & Freight Cost Offsets: While Russia remains India's largest single crude supplier, shorter maritime transit distances from the Persian Gulf and Saudi crude discounts designed to offset elevated transportation expenses have driven a broader rebound in Indian Gulf crude imports—including record-high total Indian crude imports in October 2026 and an eight-month peak in Saudi supplies (NewzTodays).\n\n🌐 Sovereign & Diplomatic Friction\n\n• Iraq's OPEC Quota & Export Expansion Push: Iraq's oil minister confirmed that national crude exports rose to 3.6 million bpd by late November 2026, underscoring Baghdad's push to secure expanded production capacity and higher quota baselines within OPEC as the group's second-largest producer (NewzTodays).\n\n💡 Strategic Advice & Market Actions\n\n1. ⚠️ Adjust Arabian Sea & Indian Coastal STS Operations for Higher Traffic Density: Maritime operators and port authorities along India's western coastline must prepare for heightened ship-to-ship transfer volume and lightering congestion as Gulf crude transshipment migrates away from the Gulf of Oman (NewzTodays).\n\n2. 📊 Factor Delivered-at-Port (DAP) Pricing & Shuttle-Tanker Spreads Into Asian Crude Procurement: Asian refiners should evaluate delivered-at-port Gulf crude contracts and Saudi official discounts to transfer Hormuz transit and war-risk execution exposure onto traders and shuttle operators (NewzTodays).\n\n3. ➡️ Monitor OPEC Quota Friction Around Iraq's 3.6M bpd Export Ramp: Energy desks should track Baghdad's push for higher OPEC quota baselines alongside recovering Basra Heavy loadings for potential Q1 2027 sour-crude supply loosening (NewzTodays).",
+      "table": [
+        {
+          "indicator": "Macro-Logistics & Energy Flows",
+          "signal_level": "MEDIUM",
+          "signal_label": "Moderate Risk / Adaptive Routing",
+          "detail": "IOC purchases 3M barrels of Iraqi Basra Heavy crude (2M barrels reported via Trafigura at $5/bbl to Dubai quotes on a delivered-at-port basis, plus 1M barrels via a prior-week tender) for late Dec 2026–early Jan 2027 delivery, marking its third consecutive monthly Iraqi buying round (NewzTodays)."
+        },
+        {
+          "indicator": "Kinetic & Chokepoint Security",
+          "signal_level": "HIGH",
+          "signal_label": "High Risk / Strike",
+          "detail": "Ship-to-ship (STS) crude transfers relocate closer to Indian coastlines amid Gulf of Oman congestion and tanker attack fears, while phased shuttle-tanker operations inside and outside the Strait of Hormuz support a steady rebound in Iraqi transit flows (NewzTodays)."
+        },
+        {
+          "indicator": "Sovereign De-Risking & Trade Shifts",
+          "signal_level": "MEDIUM",
+          "signal_label": "Moderate Risk / Escort",
+          "detail": "Iraq’s oil exports climb to 3.6 million barrels per day (bpd) as of late November as Baghdad lobbies OPEC for higher production capacity and quota baselines; Saudi crude price discounts and shorter shipping distances further lift Indian Gulf crude intakes (NewzTodays)."
+        }
+      ]
+    },
+    {
       "timestamp": "2026-12-09T08:34:00+00:00",
       "category": "Geopolitical",
       "title": "India is seeking a long-term Canadian investment commitment potentially exceeding US$100 billion over 15 to 20 years—modeled on its EFTA trade pact—in exchange for duty-free agricultural quotas on…",
@@ -769,7 +797,9 @@
           "detail": "Wisevoter and MarketScreener note Iran's floating storage outside the region hit zero (Kpler) as the rial weakened to 2.82M/USD following Nov 30 U.S. sanctions on 22 entities and 8 individuals, while the U.S. Dollar Index hit a 21-month high of 104.88 with 89% odds priced for a 25 bps Fed hike on Dec 9."
         }
       ]
-    },
+    }
+  ],
+  "past_1_month": [
     {
       "timestamp": "2026-12-02T17:31:00+00:00",
       "category": "Geopolitical",
@@ -803,9 +833,7 @@
           "detail": "WMBD Radio reports the Iranian rial hitting a record low of 3 million per USD (Bonbast) as President Masoud Pezeshkian warns of an \"economic war\" and senior IRGC Navy official Ali Mohammadi states Iran has plans ready to counter the U.S. blockade."
         }
       ]
-    }
-  ],
-  "past_1_month": [
+    },
     {
       "timestamp": "2026-12-02T10:47:00+00:00",
       "category": "Geopolitical",
@@ -2149,7 +2177,9 @@
           "detail": "Clarksons Research records the ClarkSea Index at $64,148/day (+77% YTD; +95% vs 10-year trend) with global VLCC earnings at $519,000/day and Hormuz crude steady at ~10m bpd; UANI flags shared MMSI spoofing between FLEXI 2 and NORITA."
         }
       ]
-    },
+    }
+  ],
+  "past_3_months": [
     {
       "timestamp": "2026-11-16T19:35:00+00:00",
       "category": "Geopolitical",
@@ -2183,9 +2213,7 @@
           "detail": "Clarksons Research records the ClarkSea Index softening 14% week-on-week to $55,298/day (+77% YTD; +95% vs 10-year trend), while Oman's National Committee for Emergency Management convenes over a stranded tanker off Al Qibliya Island."
         }
       ]
-    }
-  ],
-  "past_3_months": [
+    },
     {
       "timestamp": "2026-11-16T13:06:00+00:00",
       "category": "Geopolitical",
@@ -6941,7 +6969,9 @@
           "detail": "Loblaw and major Canadian distributors[](https://bworldonline.com/agribusiness/2026/09/14/776476/canada-boycotts-push-grocers-to-explore-new-alternatives-to-us-produce-following-tariff-row/) execute long-term cargo shifts toward European maritime freight lines to bypass the U.S. border network."
         }
       ]
-    },
+    }
+  ],
+  "past_6_months": [
     {
       "timestamp": "2026-09-17T22:35:00+00:00",
       "category": "Trade War",
@@ -6969,9 +6999,7 @@
           "detail": "LSEG cargo tracking logs Brent crude easing 2.2% to $105.50 / bbl as catastrophic supply cuts are avoided."
         }
       ]
-    }
-  ],
-  "past_6_months": [
+    },
     {
       "timestamp": "2026-09-17T15:12:16.638860+00:00",
       "category": "Trade War",
