@@ -1,6 +1,24 @@
 {
   "past_2_weeks": [
     {
+      "timestamp": "2026-12-10T02:24:00+00:00",
+      "category": "Geopolitical",
+      "title": "Kinetic & Chokepoint Security: Iran’s regular navy reported an oil tanker striking a naval mine in the eastern Strait of Hormuz, causing a fire (Anadolu Agency).",
+      "impact_level": "MEDIUM",
+      "summary": "Market read: Oil bullish / XAU long.",
+      "details": "Kinetic & Chokepoint Security: Iran’s regular navy reported an oil tanker striking a naval mine in the eastern Strait of Hormuz, causing a fire (Anadolu Agency). Separately, the IRGC Navy reported two tankers caught fire following explosions during a ship-to-ship crude transfer east of the strait (Anadolu Agency). Tehran blamed the vessels for disabling navigation systems and reiterated that the strait remains closed, while warning against U.S. security assurances (Anadolu Agency, Anadolu Agency).\n\n• Chokepoint Contagion: Analysis from GIS Reports indicates that tensions in the Strait of Hormuz threaten to spill over into the Strait of Malacca, which handles over $2.4 trillion in annual trade, raising concerns over insurance premiums and Indo-Pacific shipping risks (GIS Reports).\n\n• Trade & Sovereign Policy: The Asia Pacific Foundation of Canada notes that ongoing Canada–India CEPA negotiations target a $50 billion (C$70 billion) trade volume by 2030 alongside energy deals, though structural freight costs and regional crude competition remain challenges (Asia Pacific Foundation of Canada).\n\n💡 Key Recommendations\n\n1. Avoid Dark Transits: Maritime operators should refrain from disabling AIS systems or conducting unauthorized ship-to-ship transfers near the eastern Strait of Hormuz to mitigate mine and kinetic strike risks (Anadolu Agency, Anadolu Agency).\n\n2. Track War-Risk Insurance: Monitor hull and cargo insurance adjustments across both the Persian Gulf and the Strait of Malacca (GIS Reports).\n\n3. Factor Freight Economics: Consider ocean shipping rates and alternative crude suppliers when modeling Canada–India trade flows (Asia Pacific Foundation of Canada).\n\nLet me know if you would like to adjust or pause these updates at any time.",
+      "table": []
+    },
+    {
+      "timestamp": "2026-12-10T00:34:00+00:00",
+      "category": "Geopolitical",
+      "title": "Tactical Risk Matrix & Operational Signals",
+      "impact_level": "HIGH",
+      "summary": "Market read: Oil bullish / XAU long.",
+      "details": "Tactical Risk Matrix & Operational Signals\n\n• Kinetic & Chokepoint Security: UNOPS warned that ongoing Strait of Hormuz shipping disruptions—blocking roughly 25% of global nitrogenous fertiliser exports—threaten to push 45 million people into hunger and 30 million into extreme poverty (Euronews). A proposed UN transit mechanism could clear five fertiliser vessels daily within 7–10 days of U.S. and Iranian approval (Euronews).\n\n• Macro-Logistics & Capacity Shocks: Clarksons projects global container fleet capacity to expand by 9.6% in 2027—outstripping 3.2% global economic growth and threatening a major vessel glut following a 119% year-to-date rally in the Shanghai Containerized Freight Index (Transport Topics). Meanwhile, secondhand boxship demand remains active heading into early 2027 (Lloyd's List).\n\n• Sovereign De-Risking & Trade Shifts: Prime Minister Narendra Modi is embarking on a four-nation tour (December 10–17) covering the Czech Republic, Canada , the United States, and Belgium (Economic Times, India's World). Key developments include finalized terms for the India–Canada CEPA alongside a multi-year Cameco uranium supply deal (2027–2035) and preparations to sign the India–EU FTA in Belgium (Economic Times, India's World).\n\n💡 Strategic Guidance\n\n• Fertiliser Procurement: Hedge forward urea and ammonia supplies while monitoring potential implementation of the UNOPS Hormuz transit corridor (Euronews).\n\n• Container Contracting: Avoid locking into multi-year ocean freight rates at peak levels, utilizing index-linked adjustments to benefit from projected 2027 capacity additions (Transport Topics, Lloyd's List).\n\n• Diplomatic Tracking: Monitor bilateral outcomes from PM Modi's December tour, including USTR Section 301 developments and the finalization of the India–EU trade pact (Economic Times, India's World).\n\nI will continue tracking these developments. Let me know if you would like to adjust or pause these updates at any time.",
+      "table": []
+    },
+    {
       "timestamp": "2026-12-09T21:36:00+00:00",
       "category": "Geopolitical",
       "title": "Indian Oil Corporation (IOC) has purchased 3 million barrels of Iraqi Basra Heavy crude for late December 2026 to early January 2027 delivery as Strait of Hormuz flows recover via phased…",
@@ -6913,7 +6931,9 @@
           "detail": "Loblaw and major Canadian distributors[](https://bworldonline.com/agribusiness/2026/09/14/776476/canada-boycotts-push-grocers-to-explore-new-alternatives-to-us-produce-following-tariff-row/) execute long-term cargo shifts toward European maritime freight lines to bypass the U.S. border network."
         }
       ]
-    },
+    }
+  ],
+  "past_6_months": [
     {
       "timestamp": "2026-09-18T00:17:33.823624+00:00",
       "category": "Trade War",
@@ -6969,9 +6989,7 @@
           "detail": "Loblaw and major Canadian distributors[](https://bworldonline.com/agribusiness/2026/09/14/776476/canada-boycotts-push-grocers-to-explore-new-alternatives-to-us-produce-following-tariff-row/) execute long-term cargo shifts toward European maritime freight lines to bypass the U.S. border network."
         }
       ]
-    }
-  ],
-  "past_6_months": [
+    },
     {
       "timestamp": "2026-09-17T22:35:00+00:00",
       "category": "Trade War",
