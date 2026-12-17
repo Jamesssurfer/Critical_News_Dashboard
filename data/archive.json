@@ -1,6 +1,34 @@
 {
   "past_2_weeks": [
     {
+      "timestamp": "2026-12-10T11:24:00+00:00",
+      "category": "Geopolitical",
+      "title": "At a closed-door Freedom of Navigation and Energy Forum in London on December 9, U.S. Central Command (CENTCOM) and energy officials urged shipowners and oil traders to accept higher risk, abandon…",
+      "impact_level": "HIGH",
+      "summary": "Market read: Oil bullish / XAU long.",
+      "details": "At a closed-door Freedom of Navigation and Energy Forum in London on December 9, U.S. Central Command (CENTCOM) and energy officials urged shipowners and oil traders to accept higher risk, abandon Gulf of Oman ship-to-ship (STS) transfer workarounds, and increase direct tanker traffic through the Strait of Hormuz despite ongoing Iranian attacks (Hindustan Times).\n\nDuring the two-day London forum—which gathered roughly 100 representatives from national oil companies, trading houses, shipping lines, and marine insurers—CENTCOM Rear Adm. Adan Cruz pledged enhanced military protection against attacks targeting ship-to-ship oil transfers in the Gulf of Oman, while reporting that approximately 4,500 commercial vessels carrying over 2 billion barrels of crude oil have transited the Strait of Hormuz under U.S. military protection in recent months (up from November's 1.7 billion-barrel tally) (Hindustan Times). However, shipping and insurance executives pushed back against Washington's appeal, citing severe crew safety hazards, high war-risk insurance costs, and over 130 commercial vessels attacked in the strait this year—including the December 7 projectile strike that set the Qatari LNG carrier Umm Slal ablaze near Oman amid six vessel attacks in the Gulf of Oman over two weeks (Hindustan Times).\n\n🔎 Intelligence Deep Dive & Core Developments\n\n🛢️ Middle East Oil & Chokepoint Risk\n\n• Washington's London Appeal to Abandon STS Workarounds: Chaired by CENTCOM Rear Adm. Adan Cruz on December 9, the two-day Freedom of Navigation and Energy Forum brought U.S. military and energy officials together with roughly 100 shipping, trading, and insurance executives (Hindustan Times). Cruz pledged stronger naval protection against attacks on Gulf of Oman ship-to-ship (STS) transfers—declaring \"We have to stop attacks on ship-to-ship transfers\"—while pressing shipowners to phase out Gulf of Oman transshipment altogether and return to direct pre-war Strait of Hormuz voyages (Hindustan Times).\n\n• Insurer & Shipowner Pushback on Risk Math: John Addison, a U.S. Secretary of Energy Advisory Board member and former senior Vitol trader, argued that doubling Hormuz tanker traffic would not double successful strikes and urged reluctant owners to sell vessels to national oil companies or more risk-tolerant operators (Hindustan Times). Marine insurers and fleet executives rejected that premise, emphasizing that absolute hit counts (exceeding 130 ships in 2026), crew safety exposure—underscored by the December 7 fire aboard the Qatari LNG carrier Umm Slal—and punitive war-risk premiums remain the decisive barriers to restoring unescorted direct transits (Hindustan Times).\n\n📊 Global Capacity & Freight Index Realignment\n\n• Conflicting Gulf Export & Transit Assessments: While CENTCOM reported that roughly 4,500 commercial vessels carrying over 2 billion barrels of crude have transited Hormuz under U.S. military protection in recent months (up from 1.7 billion barrels reported November 14), MarineTraffic recorded just 118 weekly crossings in the week ending December 6, and the International Energy Agency (IEA) estimates cumulative global crude supply losses of 2.8 billion barrels and natural gas losses of 60 billion cubic meters since February 28—with Kpler reporting lower export figures than outlets tracking near-prewar workaround flows.\n\n🌐 Sovereign & Diplomatic Friction\n\n• 100-Day Financial Attrition Campaign & Secondary Fleet Shifts: Alongside Washington's push for national oil companies to absorb greater tanker ownership and transit risk (Hindustan Times), U.S. Treasury Secretary Scott Bessent and Director of National Intelligence Jay Clayton outlined a 100-day campaign targeting foreign intermediaries holding Iranian assets, projecting a 25% contraction in Iran's economy between March 2026 and March 2027 amid ~86%–91% inflation and a rial exchange rate past 3 million per U.S. dollar.\n\n💡 Strategic Advice & Market Actions\n\n1. ⚠️ Do Not Expect Near-Term War-Risk Insurance Relief From U.S. Diplomatic Appeals: Charterers and energy buyers must continue pricing elevated war-risk premia into Persian Gulf and Gulf of Oman liftings, as marine underwriters confirmed at the London forum that hit frequency—not total traffic volume—governs underwriting rates (Hindustan Times).\n\n2. 📊 Prepare for Tighter Gulf of Oman STS Oversight & Tonnage Ownership Shifts: Tanker operators conducting ship-to-ship transfers in the Gulf of Oman should anticipate heightened coalition naval patrol activity—and potential regulatory pressure against prolonged STS staging—while watching for state-backed national oil companies to acquire additional VLCC/Suezmax tonnage (Hindustan Times).\n\n3. ➡️ Maintain Multi-Source Export Tracking Across Kpler, Vortexa, and MarineTraffic: Commodity desks should cross-verify conflicting Gulf recovery narratives against physical arrival telemetry, as the gap between protected transit claims and actual weekly crossings (118 vessels) points to ongoing supply tightness.",
+      "table": [
+        {
+          "indicator": "Kinetic & Chokepoint Security",
+          "signal_level": "HIGH",
+          "signal_label": "High Risk / Strike",
+          "detail": "US urges shipowners to resume direct Strait of Hormuz tanker transits at the Dec 9 London Freedom of Navigation and Energy Forum (Hindustan Times); >130 vessels attacked in Hormuz in 2026, including Qatari LNG carrier Umm Slal (Dec 7); JMIC holds Gulf of Oman at SUBSTANTIAL threat level after 6 vessel attacks in two weeks."
+        },
+        {
+          "indicator": "Macro-Logistics & Capacity",
+          "signal_level": "HIGH",
+          "signal_label": "High Risk / Veto",
+          "detail": "CENTCOM reports ~4,500 protected commercial transits (>2B barrels of crude) in recent months vs. 118 weekly crossings recorded by MarineTraffic (week ending Dec 6); IEA estimates global crude supplies fell by 2.8B barrels and natural gas by 60B cubic meters since Feb 28; insurers reject claims that higher transit volume lowers war-risk pricing (Hindustan Times)."
+        },
+        {
+          "indicator": "Sovereign De-Risking & Trade Shifts",
+          "signal_level": "MEDIUM",
+          "signal_label": "Moderate Risk / Escort",
+          "detail": "US Energy Advisory Board member John Addison urges reluctant shipowners to sell tankers to national oil companies or risk-tolerant operators (Hindustan Times); US Treasury projects 25% Iranian GDP contraction (Mar 2026–Mar 2027) and targets offshore intermediaries over the next 100 days."
+        }
+      ]
+    },
+    {
       "timestamp": "2026-12-10T04:34:00+00:00",
       "category": "Geopolitical",
       "title": "Indian High Commissioner to Canada Dinesh Patnaik confirmed on Wednesday that the India–Canada Comprehensive Economic Partnership Agreement (CEPA) is \"99% done\" and awaits only prime ministerial and…",
@@ -809,7 +837,9 @@
           "detail": "NourNews reports Tehran's open-market dollar rate reaching 305,200 tomans (up >14,000 in 4 days), official YoY consumer inflation hitting 85.8% (month ending Nov 21), and Speaker Ghalibaf warning on Dec 3 that the U.S. blockade threatens food and healthcare access."
         }
       ]
-    },
+    }
+  ],
+  "past_1_month": [
     {
       "timestamp": "2026-12-03T06:53:00+00:00",
       "category": "Geopolitical",
@@ -843,9 +873,7 @@
           "detail": "Wisevoter and MarketScreener note Iran's floating storage outside the region hit zero (Kpler) as the rial weakened to 2.82M/USD following Nov 30 U.S. sanctions on 22 entities and 8 individuals, while the U.S. Dollar Index hit a 21-month high of 104.88 with 89% odds priced for a 25 bps Fed hike on Dec 9."
         }
       ]
-    }
-  ],
-  "past_1_month": [
+    },
     {
       "timestamp": "2026-12-02T17:31:00+00:00",
       "category": "Geopolitical",
