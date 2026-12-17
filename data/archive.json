@@ -1,6 +1,15 @@
 {
   "past_2_weeks": [
     {
+      "timestamp": "2026-12-10T16:34:00+00:00",
+      "category": "Geopolitical",
+      "title": "Global port congestion has climbed back near pandemic highs—tying up 3.",
+      "impact_level": "HIGH",
+      "summary": "Market read: Oil bullish / XAU long.",
+      "details": "Global port congestion has climbed back near pandemic highs—tying up 3.56 million TEU, or 10.2% of the world's containership fleet, as overlapping Suez Canal returns and Cape diversions create severe vessel bunching—even as carriers brace for a sharp 2027 vessel glut and Indian Prime Minister Narendra Modi prepares for December 11–12 trade talks in Canada.\n\nAccording to Splash247, average vessel waiting times have nearly doubled compared to 2019, while total port dwell time has risen 31%. Simultaneously, Economic Times highlights warnings from Clarksons that a 9.6% fleet expansion next year will pressure carrier profits as over 300 boxships return to Red Sea routes, and ANI News confirms final preparations for this week's Ottawa talks on the India–Canada CEPA.\n\n🔎 Intelligence Deep Dive & Core Developments\n\n📊 Global Capacity & Freight Index Realignment\n\n• Regional Port Bottlenecks: Splash247 reports North Asia holds roughly 34% of global congestion and Southeast Asia accounts for 11%, with waits at Malaysia's Tanjung Pelepas averaging 4.5 days. Everstream Analytics data shows acute delays across African hubs—averaging 8.7 days at Dar es Salaam, 8 days at Durban, and 6.9 days at Beira—while northern European ports face simultaneous arrivals from Suez Canal and Cape of Good Hope routes.\n\n• Structural Infrastructure Gap & 2027 Oversupply: Clarksons Research and Drewry warn that port handling capacity grew only 21% since 2019 against 28% cargo growth, with just one in ten ports expanding even as newbuilds average 20% longer hulls (Splash247). Meanwhile, Economic Times notes over 300 containerships have resumed Red Sea transits, accelerating a projected 2027 oversupply wave that leaves spot-heavy Asian lines like Evergreen, Wan Hai, and HMM most exposed.\n\n🌐 Sovereign & Diplomatic Friction\n\n• Ottawa Bilateral Summit Countdown: Ahead of Friday's Toronto diaspora event and Saturday's Ottawa talks with Canadian Prime Minister Mark Carney, both sides are finalizing CEPA terms alongside cooperation in energy, artificial intelligence, critical minerals, and defense (ANI News; Economic Times).\n\n💡 Strategic Advice & Market Actions\n\n1. ⚠️ Add 5–9 Day Buffer Windows for African & European Port Calls: Supply chain planners routing cargo through Durban, Dar es Salaam, Beira, Tanjung Pelepas, or northern European hubs must account for near-pandemic berth queues (Splash247).\n\n2. 📊 Keep 2027 Container Contracts Flexible: Procurement teams should favor short-term or index-linked ocean rates to capture expected 2027 freight deflation as newbuilds deliver and Red Sea capacity returns (Economic Times).\n\n3. ➡️ Track Dec 12 Ottawa Outcomes for Sectoral Tariff Shifts: Trade compliance teams should monitor Saturday's summit readout for finalized CEPA schedules across energy, defense, and technology (ANI News).",
+      "table": []
+    },
+    {
       "timestamp": "2026-12-10T11:24:00+00:00",
       "category": "Geopolitical",
       "title": "At a closed-door Freedom of Navigation and Energy Forum in London on December 9, U.S. Central Command (CENTCOM) and energy officials urged shipowners and oil traders to accept higher risk, abandon…",
@@ -803,7 +812,9 @@
           "detail": "Bab el-Mandeb and Red Sea corridors remain on high alert following Saudi-led coalition intercepts of a Houthi cruise missile aimed at Riyadh and strikes targeting Jeddah port and Eastern Province gas facilities."
         }
       ]
-    },
+    }
+  ],
+  "past_1_month": [
     {
       "timestamp": "2026-12-03T16:53:00+00:00",
       "category": "Geopolitical",
@@ -837,9 +848,7 @@
           "detail": "NourNews reports Tehran's open-market dollar rate reaching 305,200 tomans (up >14,000 in 4 days), official YoY consumer inflation hitting 85.8% (month ending Nov 21), and Speaker Ghalibaf warning on Dec 3 that the U.S. blockade threatens food and healthcare access."
         }
       ]
-    }
-  ],
-  "past_1_month": [
+    },
     {
       "timestamp": "2026-12-03T06:53:00+00:00",
       "category": "Geopolitical",
@@ -2189,7 +2198,9 @@
           "detail": "Clarksons Research holds the ClarkSea Index at $64,148/day (+77% YTD) with VLCC earnings at $519,000/day and global bunker spend projected at a record $220B; Fujairah VLSFO trades at $860.50/mt (+$4.00) against Singapore at $878.00/mt."
         }
       ]
-    },
+    }
+  ],
+  "past_3_months": [
     {
       "timestamp": "2026-11-17T19:28:00+00:00",
       "category": "Trade War",
@@ -2217,9 +2228,7 @@
           "detail": "Prime Minister's Office Release confirms Air Canada launching new Vancouver–Guangzhou flights in May 2027, alongside a Canada-China CEO Roundtable and a 2027 Year of e-Commerce."
         }
       ]
-    }
-  ],
-  "past_3_months": [
+    },
     {
       "timestamp": "2026-11-17T04:18:00+00:00",
       "category": "Geopolitical",
