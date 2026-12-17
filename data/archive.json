@@ -1,6 +1,34 @@
 {
   "past_2_weeks": [
     {
+      "timestamp": "2026-12-10T04:34:00+00:00",
+      "category": "Geopolitical",
+      "title": "Indian High Commissioner to Canada Dinesh Patnaik confirmed on Wednesday that the India–Canada Comprehensive Economic Partnership Agreement (CEPA) is \"99% done\" and awaits only prime ministerial and…",
+      "impact_level": "HIGH",
+      "summary": "Market read: Oil bullish / XAU long.",
+      "details": "Indian High Commissioner to Canada Dinesh Patnaik confirmed on Wednesday that the India–Canada Comprehensive Economic Partnership Agreement (CEPA) is \"99% done\" and awaits only prime ministerial and trade ministerial sign-off ahead of Prime Minister Narendra Modi's December 11–12 visit, while Bloomberg reports both governments are poised to unveil a parallel military training, intelligence-sharing, and Indian Ocean maritime liaison pact alongside nearly a dozen agreements (CTV News, Bloomberg).\n\nSimultaneously, CTV News notes that Patnaik explicitly acknowledged Ottawa has not formally withdrawn its 2023 allegations linking Indian agents to the killing of Sikh activist Hardeep Singh Nijjar, even as Prime Minister Mark Carney moves forward with bilateral economic and security rapprochement—while declining to attend Modi's Friday stadium rally in Toronto ahead of Saturday's official Ottawa summit. On the macro-logistics front, Shipping Gazette and The Loadstar highlight compounding year-end container port bunching across Northern Europe and severe air-cargo diversion bottlenecks in Brazil.\n\n🔎 Intelligence Deep Dive & Core Developments\n\n🌐 Sovereign & Diplomatic Friction\n\n• 99% CEPA Confirmation & Unresolved Diplomatic Friction: In a Wednesday interview with CTV News, Indian High Commissioner Dinesh Patnaik stated he is \"99 per cent confirmed\" the trade deal is complete and requires only final sign-off by prime ministers and trade ministers ahead of Prime Minister Narendra Modi's visit this week—seeking over US$100 billion in long-term Canadian investment pledges alongside duty-free pulse quotas to scale bilateral trade toward US$50 billion by 2030 (Mint). However, Patnaik acknowledged Canada has not formally retracted its 2023 allegations regarding the killing of Sikh activist Hardeep Singh Nijjar, and a senior Prime Minister's Office source confirmed on Wednesday that Prime Minister Mark Carney will not attend Modi's Friday stadium rally in Toronto before hosting official talks in Ottawa on Saturday, December 12 (CTV News).\n\n• Defense, Intelligence-Sharing & IFC-IOR Maritime Liaison Pact: According to Bloomberg, Modi and Carney are expected to announce nearly a dozen agreements on Saturday—including a provisional CEPA, a sensitive-information security pact enabling critical-technology sharing, reinforced uranium supply arrangements, and a defense cooperation agreement covering military training and counter-terrorism/organized-crime intelligence sharing. Notably, Ottawa is set to post a Canadian liaison officer at the Indian Navy's Information Fusion Centre–Indian Ocean Region (IFC-IOR) to enhance real-time monitoring of shipping movements and maritime threats (Bloomberg).\n\n📊 Global Capacity & Freight Index Realignment\n\n• Northern European Hub Bunching & Brazilian Airfreight Shock: Shipping Gazette reports that overlapping arrivals from vessels returning to the Suez Canal and ships finishing longer Cape of Good Hope diversions are straining container yards and berths at Rotterdam, Antwerp-Bruges, and Hamburg, prompting blank sailings and port omissions ahead of the February 6, 2027 Lunar New Year rush. Separately, The Loadstar notes that São Paulo Guarulhos Airport's suspension of international dry-cargo arrivals through December 11 has pushed Viracopos International Airport to crisis congestion—with truck unloading queues exceeding three days and diverted 100 kg airfreight rates surging 98% from India to $15.83/kg and climbing from €2.90 to $8.09/kg out of Germany.\n\n💡 Strategic Advice & Market Actions\n\n1. ⚠️ Factor Critical-Tech & Maritime Security Provisions Into Indo-Canadian Ventures: Enterprises in defense, aerospace, nuclear fuel, and critical technologies should prepare compliance protocols for new bilateral classified-information safeguards and expanded IFC-IOR maritime domain awareness following Saturday's Ottawa summit (Bloomberg).\n\n2. 📊 Buffer Northern European Terminal Dwell Times & Reroute Brazil Air Cargo: Logistics desks moving freight into Rotterdam, Antwerp-Bruges, or Hamburg must build schedule buffers for overlapping Suez/Cape vessel bunching (Shipping Gazette), while air shippers bound for Brazil should divert shipments to Rio de Janeiro or São José dos Campos until Guarulhos lifts dry-cargo curbs after December 11 (The Loadstar).\n\n3. ➡️ Monitor Domestic Political Pushback Around the Dec 12 Ottawa Sign-Off: Sovereign risk teams should track Canadian parliamentary and coalition reactions to the unresolved 2023 diplomatic allegations, which could affect legislative ratification timelines even after Saturday's provisional CEPA announcement (CTV News).",
+      "table": [
+        {
+          "indicator": "Sovereign De-Risking & Trade Shifts",
+          "signal_level": "MEDIUM",
+          "signal_label": "Moderate Risk / Adaptive Routing",
+          "detail": "Envoy Dinesh Patnaik states India–Canada CEPA is \"99% done\" (CTV News), awaiting sign-off during PM Modi's Dec 11–12 visit alongside a military training, intelligence-sharing, and critical-technology protection pact (Bloomberg); Canada has not retracted 2023 Nijjar allegations, and PM Carney will skip Modi's Friday Toronto rally."
+        },
+        {
+          "indicator": "Macro-Logistics & Capacity",
+          "signal_level": "MEDIUM",
+          "signal_label": "Moderate Risk / Escort",
+          "detail": "Asia–Europe terminals (Rotterdam, Antwerp-Bruges, Hamburg) face yard/berth congestion from overlapping Suez and Cape arrivals ahead of Feb 6 Lunar New Year (Shipping Gazette); São Paulo Guarulhos dry-cargo curbs through Dec 11 overwhelm Viracopos (>3-day truck queues; India–Brazil air rates +98% to $15.83/kg) (The Loadstar)."
+        },
+        {
+          "indicator": "Kinetic & Chokepoint Security",
+          "signal_level": "HIGH",
+          "signal_label": "High Risk / Strike",
+          "detail": "Eastern Strait of Hormuz remains under SEVERE threat following Wednesday's Iranian Navy and IRGC reports of mine and ship-to-ship transfer explosions on vessels operating with disabled transponders; Canada to post a liaison officer at the Indian Navy's IFC-IOR to bolster maritime threat sharing (Bloomberg)."
+        }
+      ]
+    },
+    {
       "timestamp": "2026-12-10T02:24:00+00:00",
       "category": "Geopolitical",
       "title": "Kinetic & Chokepoint Security: Iran’s regular navy reported an oil tanker striking a naval mine in the eastern Strait of Hormuz, causing a fire (Anadolu Agency).",
@@ -2161,7 +2189,9 @@
           "detail": "Prime Minister's Office Release confirms Air Canada launching new Vancouver–Guangzhou flights in May 2027, alongside a Canada-China CEO Roundtable and a 2027 Year of e-Commerce."
         }
       ]
-    },
+    }
+  ],
+  "past_3_months": [
     {
       "timestamp": "2026-11-17T04:18:00+00:00",
       "category": "Geopolitical",
@@ -2195,9 +2225,7 @@
           "detail": "Clarksons Research records the ClarkSea Index at $64,148/day (+77% YTD; +95% vs 10-year trend) with global VLCC earnings at $519,000/day and Hormuz crude steady at ~10m bpd; UANI flags shared MMSI spoofing between FLEXI 2 and NORITA."
         }
       ]
-    }
-  ],
-  "past_3_months": [
+    },
     {
       "timestamp": "2026-11-16T19:35:00+00:00",
       "category": "Geopolitical",
