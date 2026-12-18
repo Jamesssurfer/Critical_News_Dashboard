@@ -1,6 +1,62 @@
 {
   "past_2_weeks": [
     {
+      "timestamp": "2026-12-11T08:34:00+00:00",
+      "category": "Geopolitical",
+      "title": "Conflict-driven tanker demand has pushed freight rates for select voyages through the Strait of Hormuz to record highs of US$1.",
+      "impact_level": "HIGH",
+      "summary": "Market read: Oil bullish / XAU long.",
+      "details": "Conflict-driven tanker demand has pushed freight rates for select voyages through the Strait of Hormuz to record highs of US$1.4 million per day, prompting shipowners to channel hundreds of millions of dollars in windfall earnings into conventional fossil-fuel vessels rather than low-carbon transition ships (KLSE Screener / The Star).\n\nAccording to LSEG data and Reuters interviews cited by KLSE Screener / The Star, CMB.Tech CEO Alexander Saverys warned that regulatory uncertainty and pushback from major energy producers have stalled maritime decarbonization spending, with operators either paying out dividends or ordering conventional and LNG-fueled hulls. Simultaneously, S&P Global Energy warns that surging Middle East-driven wholesale electricity costs threaten European aluminum smelter curtailments, while India Today and Global Affairs Canada detail bilateral trade expansion tracks across Ottawa, New Delhi, and Abu Dhabi.\n\n🔎 Intelligence Deep Dive & Core Developments\n\n📊 Global Capacity & Freight Index Realignment\n\n• Record US$1.4M/Day Hormuz Tanker Rates & Fleet Capital Shift: LSEG shipping telemetry cited by KLSE Screener / The Star confirms that war-induced tanker demand has driven select Strait of Hormuz voyage rates to an unprecedented US$1.4 million per day, generating hundreds of millions of dollars in windfall earnings. Speaking to Reuters, CMB.Tech CEO Alexander Saverys noted that rather than funding green-fuel transition vessels, shipowners are overwhelmingly distributing dividends or ordering conventional fossil-fuel engines—with alternative-fuel orders largely limited to liquefied natural gas (LNG)—due to regulatory ambiguity and resistance from major oil producers.\n\n• European Industrial Power Crunch: S&P Global Energy reports that European Aluminium's climate and energy director Emanuele Manigrassi warned of real curtailment risks across European aluminum smelters as Middle East conflict hostilities drive sustained spikes in European wholesale electricity benchmarks.\n\n🌐 Sovereign & Diplomatic Friction\n\n• India–Canada $70B Trade Acceleration Hurdles: Ahead of Prime Minister Narendra Modi's meetings with Canadian Prime Minister Mark Carney, Canada India Business Council COO Shuchita Sonalika noted that lifting bilateral goods and services trade from $30.4 billion to $70 billion by 2030 requires 23%–25% annual growth—nearly double the 10%–15% historical baseline—requiring predictable policies, investment protection, and rapid implementation across agriculture, AI, and education (India Today).\n\n• Canada–UAE Investment & Defense Diversification: Following his December 5–8 mission to Abu Dhabi, Canadian International Trade Minister Maninder Sidhu highlighted new venture-capital ties and discussions with ADNOC, Masdar, Mubadala, and EDGE Group to operationalize the Canada–UAE CEPA (signed October 27 after a record 47-day negotiation) and the Foreign Investment Promotion and Protection Agreement (Global Affairs Canada).\n\n💡 Strategic Advice & Market Actions\n\n1. ⚠️ Re-Price Gulf Tanker Chartering & Forward Bunker Exposure: Energy procurement and chartering desks must account for US$1.4 million/day peak Hormuz voyage rates and prolonged conventional fossil-fuel/LNG fleet lock-in when modeling 2027–2028 tanker availability and emissions compliance (KLSE Screener / The Star).\n\n2. 📊 Hedge European Primary Aluminum & Power-Intensive Supply Chains: Industrial buyers sourcing European aluminum should build inventory buffers or lock in forward supply contracts before elevated wholesale electricity prices trigger smelter curtailments (S&P Global Energy).\n\n3. ➡️ Align Cross-Border Capital & Clean-Tech Bids With Ottawa's Trade Diversification: Institutional investors and technology firms should leverage Ottawa's newly ratified UAE investment protections and impending India–Canada summit frameworks to secure early bilateral market access (India Today; Global Affairs Canada).",
+      "table": [
+        {
+          "indicator": "Macro-Logistics & Capacity",
+          "signal_level": "HIGH",
+          "signal_label": "High Risk / Strike",
+          "detail": "Strait of Hormuz tanker voyage rates reach a record US$1.4M/day per LSEG data (KLSE Screener / The Star); windfall cash flows are being directed toward dividends and conventional fossil-fuel or LNG-powered newbuilds rather than zero-carbon vessels."
+        },
+        {
+          "indicator": "Energy & Industrial Chokepoint Spillover",
+          "signal_level": "HIGH",
+          "signal_label": "High Risk / Veto",
+          "detail": "European aluminum smelters face acute risk of production cuts (S&P Global Energy) as Middle East conflict pushes European wholesale power prices substantially higher."
+        },
+        {
+          "indicator": "Sovereign De-Risking & Trade Shifts",
+          "signal_level": "MEDIUM",
+          "signal_label": "Moderate Risk / Adaptive Routing",
+          "detail": "India–Canada business leaders map out a 23%–25% annual growth trajectory to scale bilateral trade from $30.4B to $70B by 2030 ahead of PM Modi's visit (India Today); Canadian Trade Minister Maninder Sidhu advances energy, AI, critical-mineral, and defense ties in Abu Dhabi following the Oct 27 Canada–UAE CEPA (Global Affairs Canada)."
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-11T05:59:00+00:00",
+      "category": "Geopolitical",
+      "title": "Iran's Islamic Revolutionary Guard Corps (IRGC) Navy announced on December 10 that its forces seized a third American unmanned underwater vehicle—identified as a second REMUS 600…",
+      "impact_level": "HIGH",
+      "summary": "Market read: Oil bullish / XAU long.",
+      "details": "Iran's Islamic Revolutionary Guard Corps (IRGC) Navy announced on December 10 that its forces seized a third American unmanned underwater vehicle—identified as a second REMUS 600 submersible—alongside acoustic navigation, positioning, and communications equipment and operational data (Aurora News, Anadolu Agency).\n\nAccording to Shafaq News and Bastille Post, the IRGC claimed the seized submersible contained operational intelligence covering its San Diego base, prior European deployments, and Gulf operating ranges, while Iranian state television separately teased footage of an earlier September 8 incident involving an Anduril Dive-LD unmanned underwater vehicle. The exact date, location, and circumstances of the latest seizure were not disclosed and have not been independently verified (Anadolu Agency).\n\n🔎 Intelligence Deep Dive & Core Developments\n\n🛢️ Middle East Oil & Chokepoint Risk\n\n• Third U.S. Submersible Seizure Claim & Data Exploitation: In a December 10 statement carried by state media, the IRGC Navy claimed its specialists seized a third American autonomous underwater vehicle—the second REMUS 600 platform after earlier September 8 (Anduril Dive-LD) and September 27 (REMUS 600) announcements—and recovered acoustic navigation, positioning, and underwater communications gear (Aurora News, Shafaq News). Tehran asserted the vehicle held records on its San Diego maintenance base, European deployments, and Gulf operating range that could support target databases, though neither the location nor timing of the seizure was disclosed or independently verified (Anadolu Agency, Bastille Post).\n\n• Sustained Subsurface & Surface Chokepoint Friction: Because REMUS 600 platforms are utilized for mine countermeasures, seabed mapping, and underwater reconnaissance, Tehran's claimed capture—paired with Iranian state television teasing footage of the September 8 Dive-LD incident—underscores ongoing subsurface contestation around the Strait of Hormuz alongside surface mine-laying drone threats and depressed commercial transit volumes (~65% below pre-war levels).\n\n💡 Strategic Advice & Market Actions\n\n1. ⚠️ Maintain Heightened Subsurface & Acoustic Anomaly Vigilance in Hormuz: Commercial vessels transiting the Strait of Hormuz and Gulf of Oman must treat subsurface mine-countermeasure and electronic-warfare zones as active high-risk environments, adhering strictly to designated coalition transit lanes.\n\n2. 📊 Price 7.5%–10% War-Risk Hull Premia Into Q1 Gulf Chartering: Energy and shipping desks should continue modeling elevated war-risk insurance costs and depressed chokepoint throughput (~65% below pre-war baselines) into Arabian Gulf landed-cost calculations.\n\n3. ➡️ Monitor U.S. Central Command Response & Counter-Unmanned Escalation: Risk analysts should watch for official Pentagon verification or retaliatory naval posture shifts in the Persian Gulf following Tehran's latest underwater-drone disclosure (Anadolu Agency, Shafaq News).",
+      "table": [
+        {
+          "indicator": "Kinetic & Chokepoint Security",
+          "signal_level": "HIGH",
+          "signal_label": "High Risk / Strike",
+          "detail": "IRGC Navy announces capture of a 3rd U.S. unmanned underwater vehicle—its second claimed REMUS 600 seizure—along with acoustic positioning/communications equipment and Gulf operational data (Aurora News, Anadolu Agency); follows earlier September 8 (Anduril Dive-LD) and September 27 (REMUS 600) claims (Shafaq News)."
+        },
+        {
+          "indicator": "Macro-Logistics & Capacity",
+          "signal_level": "HIGH",
+          "signal_label": "High Risk / Veto",
+          "detail": "Strait of Hormuz commercial transits remain ~65% below pre-war levels amid war-risk insurance premiums of 7.5%–10% of hull value and 155 confirmed IMO maritime incidents (26 seafarer fatalities) through Dec 9; QatarEnergy has delayed its North Field West expansion due to Hormuz shipping disruptions."
+        },
+        {
+          "indicator": "Sovereign De-Risking & Trade Shifts",
+          "signal_level": "MEDIUM",
+          "signal_label": "Moderate Risk / Escort",
+          "detail": "U.S.–Iran chokepoint standoff persists following Washington's July reimposition of a naval blockade on Iranian ports and CENTCOM's recent interceptions of IRGC mine-laying sea drones (Nov 29 and Dec 3), keeping regional energy export corridors under acute military friction."
+        }
+      ]
+    },
+    {
       "timestamp": "2026-12-11T00:34:00+00:00",
       "category": "Geopolitical",
       "title": "A nearly 80% surge in containership traffic through the Suez Canal over the past six months—alongside a 3.",
@@ -784,7 +840,9 @@
           "detail": "See News reports Iraq seeking a quota hike from 4.431M bpd to 5.9M bpd amid delayed SOMO loadings of 20M–30M barrels, while U.S. blockade depletes Iran's floating storage off Malaysia/Singapore from 136M bbl to zero and Israel's Gadi Eisenkot moves to form a minority government."
         }
       ]
-    },
+    }
+  ],
+  "past_1_month": [
     {
       "timestamp": "2026-12-04T11:05:00+00:00",
       "category": "Geopolitical",
@@ -840,9 +898,7 @@
           "detail": "Bab el-Mandeb and Red Sea corridors remain on high alert following Saudi-led coalition intercepts of a Houthi cruise missile aimed at Riyadh and strikes targeting Jeddah port and Eastern Province gas facilities."
         }
       ]
-    }
-  ],
-  "past_1_month": [
+    },
     {
       "timestamp": "2026-12-03T16:53:00+00:00",
       "category": "Geopolitical",
@@ -2158,7 +2214,9 @@
           "detail": "Al Jazeera and Channel NewsAsia report Carney touting >50 critical minerals agreements across 15+ nations and renewed Canada-China central bank currency swaps at APEC in Shenzhen."
         }
       ]
-    },
+    }
+  ],
+  "past_3_months": [
     {
       "timestamp": "2026-11-18T06:55:00+00:00",
       "category": "Geopolitical",
@@ -2192,9 +2250,7 @@
           "detail": "The Daily Star / AFP and Tasnim confirm Canada added 32 steel/aluminum tariff items to its 2-year remission extension alongside C$400M in Chinese pork/seafood relief, following Ottawa's newly concluded Philippines FTA."
         }
       ]
-    }
-  ],
-  "past_3_months": [
+    },
     {
       "timestamp": "2026-11-17T23:33:00+00:00",
       "category": "Geopolitical",
@@ -6800,7 +6856,9 @@
           "detail": "Spillover from the Strait of Hormuz blockades[](https://news.usni.org/2026/09/18/hormuz-transits-hit-three-week-high-vlcc-rates-explode) violently drives the West Africa-to-China VLCC shipping index to an all-time record of $509,000 per day [USNI News Tanker Rates Explode]."
         }
       ]
-    },
+    }
+  ],
+  "past_6_months": [
     {
       "timestamp": "2026-09-19T10:24:48.991776+00:00",
       "category": "Trade War",
@@ -6856,9 +6914,7 @@
           "detail": "Baltic Exchange data records historic VLCC spot rates crossing $1.035 million per day for daring assets entering the Strait of Hormuz [Yahoo Finance Tanker Spikes]."
         }
       ]
-    }
-  ],
-  "past_6_months": [
+    },
     {
       "timestamp": "2026-09-19T00:13:48.711431+00:00",
       "category": "Trade War",
