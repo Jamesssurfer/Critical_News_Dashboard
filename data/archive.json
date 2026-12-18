@@ -1,6 +1,34 @@
 {
   "past_2_weeks": [
     {
+      "timestamp": "2026-12-11T00:34:00+00:00",
+      "category": "Geopolitical",
+      "title": "A nearly 80% surge in containership traffic through the Suez Canal over the past six months—alongside a 3.",
+      "impact_level": "HIGH",
+      "summary": "Market read: Oil bullish / XAU long.",
+      "details": "A nearly 80% surge in containership traffic through the Suez Canal over the past six months—alongside a 3.5-fold expansion in container carrying capacity on the route—is triggering fresh port congestion and cargo rerouting across northern Europe as faster Suez transits collide with vessels arriving via the Cape of Good Hope (Coface).\n\nAccording to Coface, Suez Canal container volume has rebounded to 74% of late-2023 pre-disruption levels, cutting roughly eight days off voyages between Ningbo and Rotterdam compared with Cape of Good Hope diversions. However, this rapid shift in sailing schedules has created acute vessel bunching at European terminals, prompting several ocean carriers to discharge UK-bound cargo at mainland European ports for onward feeder or truck rerouting.\n\n🔎 Intelligence Deep Dive & Core Developments\n\n📊 Global Capacity & Freight Index Realignment\n\n• Suez Canal Capacity Surge & Schedule Bunching: Analysis from Coface confirms that containership crossings through the Suez Canal have climbed by nearly 80% over the past six months—restoring volume to 74% of late-2023 pre-crisis levels—while deployed container capacity along the corridor has expanded 3.5-fold. Because vessels utilizing the Suez Canal reach Europe roughly eight days faster from major Chinese hubs such as Ningbo to Rotterdam than ships still routing around the Cape of Good Hope, simultaneous arrivals are overwhelming berth and yard capacity at northern European gateways (Coface).\n\n• UK Cargo Diversions & Mainland Transshipment: To manage port queues and keep mainline schedules intact, several container lines have begun unloading UK-bound shipments at continental European ports rather than calling directly at congested UK terminals, requiring secondary feeder or overland transfers (Coface).\n\n💡 Strategic Advice & Market Actions\n\n1. ⚠️ Audit UK & North European Bills of Lading for Mainland Diversion Clauses: Importers moving cargo into the United Kingdom or northern Europe should verify carrier contingency terms immediately, as lines are increasingly discharging UK-bound containers at mainland European hubs to bypass berth congestion (Coface).\n\n2. 📊 Recalibrate Inventory & Demurrage Buffers for Compressed Suez Lead Times: Supply chain planners must adjust arrival forecasts for the ~8-day transit-time compression on Asia–Europe Suez sailings while maintaining port-dwell buffers to absorb terminal bunching (Coface).\n\n3. ➡️ Monitor Dec 11–12 Ottawa Summit Readouts: Trade compliance and corporate strategy teams should track official announcements from Prime Minister Modi's visit to Canada starting Friday for finalized CEPA and energy/defense provisions.",
+      "table": [
+        {
+          "indicator": "Macro-Logistics & Capacity",
+          "signal_level": "HIGH",
+          "signal_label": "High Risk / Strike",
+          "detail": "Suez Canal container transits jump ~80% over six months (reaching 74% of late-2023 baseline) with a 3.5x increase in carrying capacity (Coface); saves ~8 days on Ningbo–Rotterdam voyages but triggers European terminal congestion and mainland discharge of UK-bound cargo."
+        },
+        {
+          "indicator": "Kinetic & Chokepoint Security",
+          "signal_level": "HIGH",
+          "signal_label": "High Risk / Veto",
+          "detail": "Strait of Hormuz and Red Sea security risks remain elevated without new confirmed kinetic strikes since the Dec 10 London forum; carriers continue balancing Suez transit speed against ongoing Red Sea and Gulf of Oman threat advisories."
+        },
+        {
+          "indicator": "Sovereign De-Risking & Trade Shifts",
+          "signal_level": "MEDIUM",
+          "signal_label": "Moderate Risk / Adaptive Routing",
+          "detail": "India–Canada CEPA countdown enters final hours ahead of Prime Minister Narendra Modi's December 11–12 arrival in Toronto and Ottawa to conclude trade and defense agreements."
+        }
+      ]
+    },
+    {
       "timestamp": "2026-12-10T16:34:00+00:00",
       "category": "Geopolitical",
       "title": "Global port congestion has climbed back near pandemic highs—tying up 3.",
@@ -2164,7 +2192,9 @@
           "detail": "The Daily Star / AFP and Tasnim confirm Canada added 32 steel/aluminum tariff items to its 2-year remission extension alongside C$400M in Chinese pork/seafood relief, following Ottawa's newly concluded Philippines FTA."
         }
       ]
-    },
+    }
+  ],
+  "past_3_months": [
     {
       "timestamp": "2026-11-17T23:33:00+00:00",
       "category": "Geopolitical",
@@ -2198,9 +2228,7 @@
           "detail": "Clarksons Research holds the ClarkSea Index at $64,148/day (+77% YTD) with VLCC earnings at $519,000/day and global bunker spend projected at a record $220B; Fujairah VLSFO trades at $860.50/mt (+$4.00) against Singapore at $878.00/mt."
         }
       ]
-    }
-  ],
-  "past_3_months": [
+    },
     {
       "timestamp": "2026-11-17T19:28:00+00:00",
       "category": "Trade War",
@@ -6828,7 +6856,9 @@
           "detail": "Baltic Exchange data records historic VLCC spot rates crossing $1.035 million per day for daring assets entering the Strait of Hormuz [Yahoo Finance Tanker Spikes]."
         }
       ]
-    },
+    }
+  ],
+  "past_6_months": [
     {
       "timestamp": "2026-09-19T00:13:48.711431+00:00",
       "category": "Trade War",
@@ -6996,9 +7026,7 @@
           "detail": "Loblaw and major Canadian distributors[](https://bworldonline.com/agribusiness/2026/09/14/776476/canada-boycotts-push-grocers-to-explore-new-alternatives-to-us-produce-following-tariff-row/) execute long-term cargo shifts toward European maritime freight lines to bypass the U.S. border network."
         }
       ]
-    }
-  ],
-  "past_6_months": [
+    },
     {
       "timestamp": "2026-09-18T00:17:33.823624+00:00",
       "category": "Trade War",
