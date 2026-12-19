@@ -1,6 +1,15 @@
 {
   "past_2_weeks": [
     {
+      "timestamp": "2026-12-12T12:34:00+00:00",
+      "category": "Geopolitical",
+      "title": "Indian Prime Minister Narendra Modi announced in Toronto on Saturday that India and Canada are putting the finishing touches on their Comprehensive Economic Partnership Agreement (CEPA) to expand…",
+      "impact_level": "HIGH",
+      "summary": "Market read: Oil bullish / XAU long.",
+      "details": "Indian Prime Minister Narendra Modi announced in Toronto on Saturday that India and Canada are putting the finishing touches on their Comprehensive Economic Partnership Agreement (CEPA) to expand bilateral trade to C$70 billion (US$50 billion) by 2030 (DD News, Press Information Bureau). Speaking to members of the Indian community alongside engagement with Canadian Prime Minister Mark Carney, Modi highlighted new market openings across energy, critical minerals, artificial intelligence, and agriculture while noting Canadian foreign direct investment in India has grown tenfold over the past 12 years to nearly US$5 billion (DD News).\n\n🔎 Intelligence Deep Dive & Core Developments\n\n🌐 Sovereign & Diplomatic Friction\n\n• Toronto Rally Milestone & Bilateral Investment Surge: Addressing the diaspora in Toronto, Prime Minister Modi credited Prime Minister Mark Carney's leadership for accelerating trade talks since their 2025 G7 meeting, confirming both nations are giving final shape to the bilateral pact (DD News, Press Information Bureau). Modi underscored that Canadian investment into India has climbed from US$500 million to nearly US$5 billion over 12 years and urged cross-border business networks—linking Bay Street finance with Bengaluru startups—to operationalize upcoming tariff and investment pathways toward the 2030 target (DD News).\n\n• Canadian Supply-Chain Intelligence Mandate: Ahead of the Ottawa summit meetings, the Business Council of Canada backed Ottawa's new strategy elevating economic sovereignty to a national intelligence priority tasked with identifying external threats to domestic businesses and supply chains.\n\n📊 Global Capacity & Freight Index Realignment\n\n• 2027 Air Freight Moderation & Sea-to-Air Reversal: According to Shipping Gazette, IATA expects air cargo tonnage growth to slow from 4.8% in 2026 to 2.7% in 2027 (75.7 million tonnes) as capacity outpaces demand, pressuring freight yields. IATA attributed the deceleration to moderating AI hardware shipments, household budget constraints, and cargo returning to ocean carriers—though its baseline relies on a WTO merchandise trade growth forecast of 4.1% that assumes Middle East maritime disruptions ease (Shipping Gazette).\n\n💡 Strategic Advice & Market Actions\n\n1. ⚠️ Align Bilateral Market-Entry & Investment Filings Ahead of Formal CEPA Sign-Off: Trade and corporate development teams operating between India and Canada should finalize sector-specific roadmaps across energy, critical minerals, AI, and agriculture following Modi's Toronto confirmation (DD News).\n\n2. 📊 Avoid Long-Term Fixed Airfreight Commitments Above 2026 Peak Yields: Logistics procurement desks should favor flexible 2027 air cargo agreements to capture softer yields as capacity expands, while keeping ocean contingency buffers active in case Middle East chokepoint disruptions persist (Shipping Gazette).\n\n3. ➡️ Audit Cross-Border Supply Chains for Sovereign Security Screening: Enterprises expanding into Canadian critical-mineral or technology sectors should review partner vetting protocols in light of Ottawa's heightened economic-sovereignty intelligence mandate (Business Council of Canada).",
+      "table": []
+    },
+    {
       "timestamp": "2026-12-12T07:43:00+00:00",
       "category": "Geopolitical",
       "title": "Middle East Gulf-to-Asia VLCC voyage durations have stretched from 50–55 days to roughly 90 days as attacks off Fujairah force ship-to-ship (STS) crude transfers toward India, even as U.S. Energy…",
@@ -2214,7 +2223,9 @@
           "detail": "Lianhe Zaobao confirms Beijing granted South Korea most-favoured-nation (MFN) treatment and non-discriminatory pre-review rules across cultural, gaming, and audiovisual co-production sectors."
         }
       ]
-    },
+    }
+  ],
+  "past_3_months": [
     {
       "timestamp": "2026-11-19T16:19:00+00:00",
       "category": "Geopolitical",
@@ -2248,9 +2259,7 @@
           "detail": "Clarksons Research reports Jan–Oct 2026 global newbuild contracting at a record 2,859 ships (79.7m CGT)—more than double the 10-year average—while Hormuz crude flows hold steady near 9m bpd and Brent eases to $89.95/bbl."
         }
       ]
-    }
-  ],
-  "past_3_months": [
+    },
     {
       "timestamp": "2026-11-19T10:01:00+00:00",
       "category": "Geopolitical",
