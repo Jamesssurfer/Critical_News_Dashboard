@@ -1,6 +1,34 @@
 {
   "past_2_weeks": [
     {
+      "timestamp": "2026-12-12T07:43:00+00:00",
+      "category": "Geopolitical",
+      "title": "Middle East Gulf-to-Asia VLCC voyage durations have stretched from 50–55 days to roughly 90 days as attacks off Fujairah force ship-to-ship (STS) crude transfers toward India, even as U.S. Energy…",
+      "impact_level": "HIGH",
+      "summary": "Market read: Oil bullish / XAU long.",
+      "details": "Middle East Gulf-to-Asia VLCC voyage durations have stretched from 50–55 days to roughly 90 days as attacks off Fujairah force ship-to-ship (STS) crude transfers toward India, even as U.S. Energy Secretary Chris Wright renewed Washington's push on December 11 for shipowners to increase direct Strait of Hormuz transits or sell vessels to Middle Eastern national oil companies following the London Freedom of Navigation and Energy Forum (Crisis Monitor).\n\nAccording to Crisis Monitor, senior shipping executives—including DHT CEO Svein Moxnes Harfjeld , Frontline CEO Lars Barstad , and Okeanis Eco Tankers CEO Aristides Alafouzos—resisted the U.S. appeal, citing acute crew safety risks, lack of additional CENTCOM protection inside Hormuz or at Bab el-Mandeb, and lucrative VLCC spot rates outside the strait ($200,000–$350,000/day). Simultaneously, U.S. Treasury officials held parallel meetings in London with Greek shipping and government representatives amid escalated sanctions enforcement under Operation Economic Outcast (Crisis Monitor).\n\n🔎 Intelligence Deep Dive & Core Developments\n\n📊 Global Capacity & Freight Index Realignment\n\n• 90-Day Gulf–Asia VLCC Voyage Cycles & Indian STS Migration: Crisis Monitor reports that ship-to-ship transfer bottlenecks and sustained attacks off Fujairah have pushed transshipment activity toward India, extending standard 50–55 day Middle East Gulf-to-Asia VLCC round-trip durations to roughly 90 days. With VLCC spot earnings outside the chokepoint reaching $250,000–$350,000/day (cited by DHT CEO Svein Moxnes Harfjeld) and $200,000–$250,000/day (cited by Frontline CEO Lars Barstad), listed tanker owners have minimal commercial incentive to risk direct Hormuz transits (Crisis Monitor).\n\n🛢️ Middle East Oil & Chokepoint Risk\n\n• Post-Forum Washington Pressure vs. Tanker Owner Resistance: Following the December 9–10 Freedom of Navigation and Energy Forum in London, U.S. Energy Secretary Chris Wright reiterated on December 11 that tanker operators should return to direct Strait of Hormuz routes (Crisis Monitor). During the talks, U.S. officials argued that roughly 96% of transiting vessels pass unharmed and urged reluctant owners to sell ships to Middle Eastern national oil companies, but shipowners and maritime security chief Dimitris Maniatis rejected the push—noting CENTCOM offered no additional escorts inside Hormuz or at Bab el-Mandeb while Lloyd's List tracked tanker attacks accelerating to one every 21 hours in October–November (up from 14 monthly in July–September) (Crisis Monitor).\n\n🌐 Sovereign & Diplomatic Friction\n\n• U.S. Treasury Engagement With Greek Shipping: Parallel to the London energy talks, U.S. Treasury officials held targeted meetings with Greek shipping and government representatives as Washington intensifies enforcement against sanctions-evading oil networks under Operation Economic Outcast (Crisis Monitor).\n\n💡 Strategic Advice & Market Actions\n\n1. ⚠️ Model 90-Day VLCC Turnaround Cycles Into Q1 Asian Crude Arrival Schedules: Refiners and charterers lifting Persian Gulf barrels for Asian discharge must expand working-capital and inventory buffers to absorb ~90-day voyage durations and Indian coastal STS queuing (Crisis Monitor).\n\n2. 📊 Prepare for Secondary-Market Tanker Consolidation by National Oil Companies: Shipping desks should monitor potential S&P transactions as Washington pressures commercial owners to divest tonnage to state-backed Middle Eastern buyers willing to absorb direct Hormuz transit risk (Crisis Monitor).\n\n3. ➡️ Tighten Sanctions Compliance Across Greek & Mediterranean Tanker Counterparties: Maritime compliance teams must verify enhanced due diligence on vessel ownership and charter chains following U.S. Treasury consultations in London under Operation Economic Outcast (Crisis Monitor).",
+      "table": [
+        {
+          "indicator": "Macro-Logistics & Capacity",
+          "signal_level": "HIGH",
+          "signal_label": "High Risk / Strike",
+          "detail": "Middle East Gulf–Asia VLCC voyages lengthen from 50–55 days to ~90 days due to STS transfer delays and Fujairah attacks shifting transshipment operations toward India (Crisis Monitor); spot VLCC rates outside Hormuz hold at $200,000–$350,000/day."
+        },
+        {
+          "indicator": "Kinetic & Chokepoint Security",
+          "signal_level": "HIGH",
+          "signal_label": "High Risk / Veto",
+          "detail": "US Energy Secretary Chris Wright (Dec 11) presses shipowners to boost Hormuz transits or sell tonnage to Gulf national oil companies following the Dec 9–10 London forum; CENTCOM offers no added military protection inside Hormuz or Bab el-Mandeb, though Rear Adm. Adan Cruz signaled potential protection for Gulf of Oman STS zones (Crisis Monitor)."
+        },
+        {
+          "indicator": "Sovereign De-Risking & Trade Shifts",
+          "signal_level": "MEDIUM",
+          "signal_label": "Moderate Risk / Escort",
+          "detail": "US Treasury officials meet Greek shipping and government representatives parallel to the London forum amid escalated sanctions under Operation Economic Outcast (Crisis Monitor), which has blocked the equivalent of $35B in Iranian oil exports."
+        }
+      ]
+    },
+    {
       "timestamp": "2026-12-12T01:22:00+00:00",
       "category": "Geopolitical",
       "title": "The Council of the European Union has formally authorized the signing and provisional application of the landmark India–EU Free Trade Agreement (IEU-CEPA / FTA), clearing the final procedural hurdle…",
@@ -2220,7 +2248,9 @@
           "detail": "Clarksons Research reports Jan–Oct 2026 global newbuild contracting at a record 2,859 ships (79.7m CGT)—more than double the 10-year average—while Hormuz crude flows hold steady near 9m bpd and Brent eases to $89.95/bbl."
         }
       ]
-    },
+    }
+  ],
+  "past_3_months": [
     {
       "timestamp": "2026-11-19T10:01:00+00:00",
       "category": "Geopolitical",
@@ -2254,9 +2284,7 @@
           "detail": "CNBC and The Standard confirm Trump, Xi, and Putin gathering in Shenzhen on Nov 19 for trilateral talks on Iran, Ukraine, and trade, while Trump and Canadian PM Carney hold bilateral trade talks on the summit sidelines."
         }
       ]
-    }
-  ],
-  "past_3_months": [
+    },
     {
       "timestamp": "2026-11-18T17:17:00+00:00",
       "category": "Geopolitical",
@@ -6902,7 +6930,9 @@
           "detail": "Baltic Exchange TD3C benchmark registries smash historical records as VLCC daily time charter equivalents surge tenfold to $1.21 million [Finance BigGo Shipping Boom]."
         }
       ]
-    },
+    }
+  ],
+  "past_6_months": [
     {
       "timestamp": "2026-09-20T10:30:00+00:00",
       "category": "Trade War",
@@ -6930,9 +6960,7 @@
           "detail": "Spillover from the Strait of Hormuz blockades[](https://news.usni.org/2026/09/18/hormuz-transits-hit-three-week-high-vlcc-rates-explode) violently drives the West Africa-to-China VLCC shipping index to an all-time record of $509,000 per day [USNI News Tanker Rates Explode]."
         }
       ]
-    }
-  ],
-  "past_6_months": [
+    },
     {
       "timestamp": "2026-09-19T10:24:48.991776+00:00",
       "category": "Trade War",
