@@ -796,7 +796,9 @@
       "summary": "Market read: XAU long catalyst.",
       "details": "Shipping Surcharges & India–Canada CEPA Update\n\nCMA CGM has instituted a new €50/TEU Peak Season Surcharge across intra-North Europe short-sea routes effective December 8, while Canadian Trade Minister Maninder Sidhu signaled that India–Canada CEPA negotiations are nearing finalization ahead of Prime Minister Narendra Modi's December 11–12 visit to Toronto and Ottawa.\n\n💡 Strategic Advice & Market Actions\n\n1. ⚠️ Factor European Feeder Surcharges Into Q4 Landed Costs: Account for both the US$500/TEU deep-sea surcharge and the new €50/TEU short-sea PSS starting December 8 when moving cargo via CMA CGM feeder ports Container Management.\n\n2. 📊 Monitor Manila Terminal Dwell Times: Prepare for yard delays and upcoming empty-container return rules under the pending Philippine Joint Administrative Order Daily Tribune.\n\n3. ➡️ Align Indo-Canadian Supply Chains Ahead of Dec 11–12: Review tariff and services readiness as Ottawa and New Delhi look to scale bilateral trade toward $70 billion by 2030 (Mint) (The Times of India).\n\nI will continue staying on top of these updates for you—just let me know in this conversation anytime if you want to adjust the instructions or stop the updates.",
       "table": []
-    },
+    }
+  ],
+  "past_1_month": [
     {
       "timestamp": "2026-12-05T17:38:00+00:00",
       "category": "Geopolitical",
@@ -824,9 +826,7 @@
           "detail": "Brent crude holds near $91.70/bbl (Dec 4 evening); Vortexa tracks Middle East Gulf crude exports (excluding Red Sea) at ~13.5M bpd in Nov 2026 (-1M bpd MoM, ~75% of pre-war 18M bpd baseline); IMO confirms ≥150 commercial vessel incidents through Dec 2."
         }
       ]
-    }
-  ],
-  "past_1_month": [
+    },
     {
       "timestamp": "2026-12-05T05:57:00+00:00",
       "category": "Geopolitical",
@@ -2195,7 +2195,9 @@
           "detail": "Clarksons Research holds the ClarkSea Index at $64,148/day (+77% YTD) with VLCC earnings at $519,000/day and global newbuild orderbooks at a record 226m CGT ($700bn); Caixin Global confirms negative-list and anti-reversal clauses in the upgraded China-ROK FTA."
         }
       ]
-    },
+    }
+  ],
+  "past_3_months": [
     {
       "timestamp": "2026-11-19T19:19:00+00:00",
       "category": "Trade War",
@@ -2223,9 +2225,7 @@
           "detail": "Lianhe Zaobao confirms Beijing granted South Korea most-favoured-nation (MFN) treatment and non-discriminatory pre-review rules across cultural, gaming, and audiovisual co-production sectors."
         }
       ]
-    }
-  ],
-  "past_3_months": [
+    },
     {
       "timestamp": "2026-11-19T16:19:00+00:00",
       "category": "Geopolitical",
