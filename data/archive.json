@@ -787,7 +787,9 @@
           "detail": "Brent crude holds near $91.70/bbl (Dec 4 evening); Vortexa tracks Middle East Gulf crude exports (excluding Red Sea) at ~13.5M bpd in Nov 2026 (-1M bpd MoM, ~75% of pre-war 18M bpd baseline); IMO confirms ≥150 commercial vessel incidents through Dec 2."
         }
       ]
-    },
+    }
+  ],
+  "past_1_month": [
     {
       "timestamp": "2026-12-05T05:57:00+00:00",
       "category": "Geopolitical",
@@ -815,9 +817,7 @@
           "detail": "Iranian President Pezeshkian welcomes Islamabad talks proposed by PM Sharif; Donald Trump signals backing for renewed Israeli strikes once a new coalition government forms in Israel."
         }
       ]
-    }
-  ],
-  "past_1_month": [
+    },
     {
       "timestamp": "2026-12-05T00:34:00+00:00",
       "category": "Geopolitical",
