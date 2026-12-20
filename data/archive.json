@@ -771,7 +771,9 @@
           "detail": "India–Canada CEPA completes 7 negotiation rounds (Global Affairs Canada) targeting $70B trade by 2030 ahead of PM Modi's Dec 11–12 visit; Minister Goyal signals first tranche of India–U.S. BTA ready within days (Mint)."
         }
       ]
-    },
+    }
+  ],
+  "past_1_month": [
     {
       "timestamp": "2026-12-06T12:34:00+00:00",
       "category": "Geopolitical",
@@ -799,9 +801,7 @@
           "detail": "Indian Commerce Minister Piyush Goyal and Canadian Trade Minister Maninder Sidhu conclude New Delhi CEPA review (Times of Oman, Business Standard) ahead of PM Modi's Dec 11–12 Toronto–Ottawa visit targeting US$70B bilateral trade by 2030."
         }
       ]
-    }
-  ],
-  "past_1_month": [
+    },
     {
       "timestamp": "2026-12-06T08:34:00+00:00",
       "category": "Geopolitical",
