@@ -6873,7 +6873,9 @@
           "detail": "Provisional Kpler telemetry logs just 4 trackable vessels exiting the Gulf on Sunday, as premium carriers run completely dark to evade projectile tracking [NST Strait Trickle]."
         }
       ]
-    },
+    }
+  ],
+  "past_6_months": [
     {
       "timestamp": "2026-09-21T16:00:00+00:00",
       "category": "Trade War",
@@ -6929,9 +6931,7 @@
           "detail": "Baltic Exchange TD3C benchmark registries spike to an unprecedented $1,241,097 per day for Middle East-to-China voyages [Finance BigGo Freight Cost]."
         }
       ]
-    }
-  ],
-  "past_6_months": [
+    },
     {
       "timestamp": "2026-09-21T08:40:00+00:00",
       "category": "Trade War",
