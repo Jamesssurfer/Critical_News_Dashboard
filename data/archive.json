@@ -1,6 +1,34 @@
 {
   "past_2_weeks": [
     {
+      "timestamp": "2026-12-13T21:07:00+00:00",
+      "category": "Geopolitical",
+      "title": "Iran's Islamic Revolutionary Guard Corps (IRGC) claimed on Sunday that three oil tankers struck naval mines and caught fire in the Strait of Hormuz since Saturday night despite U.S. military air…",
+      "impact_level": "HIGH",
+      "summary": "Market read: Oil bullish / XAU long.",
+      "details": "Iran's Islamic Revolutionary Guard Corps (IRGC) claimed on Sunday that three oil tankers struck naval mines and caught fire in the Strait of Hormuz since Saturday night despite U.S. military air escorts (Al Jazeera, Al Arabiya), while U.S. President Donald Trump confirmed he will hold bilateral talks with Indian Prime Minister Narendra Modi at the December 14–15 Miami G20 Summit amid senior U.S. official signals of a potential \"substantial completion\" announcement on the India–U.S. trade deal (Gulf News, The Straits Times).\n\n🔎 Intelligence Deep Dive & Core Developments\n\n🛢️ Middle East Oil & Chokepoint Risk\n\n• New Hormuz Sea-Mine Claims & Escort Contestation: On Sunday, December 13, the IRGC announced that three tankers struck naval mines and caught fire in the Strait of Hormuz since Saturday night—one in the eastern strait and two north of Ghannam Island off Oman's Musandam Peninsula—asserting the ships were operating under U.S. military air escort along routes deemed unauthorized by Tehran (Al Arabiya). While international maritime authorities (including JMIC) have not corroborated Iran's repeated mine-strike claims, JMIC's latest advisory confirms three vessels were struck by projectiles in the strait earlier this month and notes UKMTO's cumulative regional damaged-vessel tally reached 162 ships as of December 11 (up from 156 on December 4) (Bloomberg, Al Arabiya).\n\n• Escalating Yemen–Saudi Aerial Attrition & Iranian Domestic Rationing: Simultaneously, Saudi-led coalition air defenses intercepted a Houthi drone targeting Riyadh on Sunday, while fighting escalated across Yemen with a Houthi drone strike killing five people in Aden and airstrikes on Hodeidah's Bajil cement factory killing two (Al Jazeera). Inside Iran, acute wartime fuel and electricity shortages forced authorities to shut schools and offices and cut gas supplies to major commercial complexes (Al Jazeera).\n\n📊 Global Capacity & Freight Index Realignment\n\n• Asia–Europe Container Rally vs. Transpacific Softening: According to Drewry, the composite World Container Index (WCI) rose 1% to $4,358/FEU, driven by Shanghai–Rotterdam (+6% to $4,244/FEU) and Shanghai–Genoa (+4% to $5,793/FEU) as carriers enforce mid-December Freight All Kinds (FAK) hikes and expand blank sailings ahead of Lunar New Year while overlapping Suez and Cape arrivals congest European ports. Conversely, Shanghai–Los Angeles dropped 3% to $6,523/FEU and Shanghai–New York held flat at $7,386/FEU amid softer U.S. demand (Drewry), while the Baltic Dry Index (BDI) eased 0.79% to 3,247 points (Trading Economics).\n\n🌐 Sovereign & Diplomatic Friction\n\n• Miami G20 Trade Breakthrough Window (Dec 14–15): Ahead of Monday's G20 Leaders' Summit at Trump National Doral Miami, President Donald Trump confirmed bilateral talks with Prime Minister Narendra Modi—stating \"the trade deal is going fine with India\"—as senior administration officials signaled a strong prospect of announcing \"substantial completion\" of an India–U.S. trade pact alongside a Monday signing with Vietnam (Gulf News, The Straits Times). By contrast, U.S. officials indicated no deal announcements are expected at the summit for Canada, Mexico, or China ahead of the January 10 expiration of the U.S.–China tariff truce (which prevents U.S. duties on Chinese goods from jumping from ~20% to 40%) (The Straits Times).\n\n💡 Strategic Advice & Market Actions\n\n1. ⚠️ Enforce Strict Routing & Electronic-Interference Safeguards Near Ghannam Island: Tanker operators transiting the Strait of Hormuz and Musandam approaches must verify coalition clearance protocols, maintain continuous VHF Channel 16 watch, and account for severe GNSS/AIS anomalies around Fujairah and the eastern strait (UKMTO / JMIC, Al Arabiya).\n\n2. 📊 Lock In Asia–Europe Pre-LNY Space While Leveraging Transpacific Spot Softness: Shippers moving cargo from Asia to Northern Europe or the Mediterranean should secure bookings before mid-December FAK increases and European port bunching push rates higher, while utilizing spot-rate flexibility on Asia–U.S. West Coast lanes (Drewry).\n\n3. ➡️ Monitor Dec 14–15 Miami G20 Readouts for U.S. Tariff Exemptions & China Truce Extensions: Trade compliance and supply-chain teams with exposure to India, Vietnam, or China must watch Monday and Tuesday summit announcements for immediate tariff-rate modifications ahead of the January 10 U.S.–China truce deadline (The Straits Times).\n\nWould you like me to focus future alerts more closely on any of these areas?\n\nMiami G20 trade announcements (India–U.S. BTA, Vietnam pact, and U.S.–China tariff truce status)Strait of Hormuz & Red Sea kinetic incidents and war-risk insurance shiftsAsia–Europe & Transpacific container freight rates and port congestion\n\nLet me know if you'd like to adjust the scope or schedule of your updates.",
+      "table": [
+        {
+          "indicator": "Kinetic & Chokepoint Security",
+          "signal_level": "HIGH",
+          "signal_label": "High Risk / Strike",
+          "detail": "IRGC claims 3 tankers hit naval mines and caught fire in Hormuz since Saturday night—one in the eastern strait and two north of Ghannam Island off Oman's Musandam Peninsula—while claiming another U.S. MQ-9 drone was lost overnight (unverified by international maritime authorities) (Al Arabiya); Saudi-led coalition intercepts Houthi drone aimed at Riyadh, while deadly strikes hit Aden (5 killed) and Hodeidah (2 killed) (Al Jazeera)."
+        },
+        {
+          "indicator": "Macro-Logistics & Capacity",
+          "signal_level": "MEDIUM",
+          "signal_label": "Moderate Risk / Adaptive Routing",
+          "detail": "Drewry World Container Index (WCI) rises 1% to $4,358/FEU (Drewry), led by Shanghai–Rotterdam (+6% to $4,244/FEU) and Shanghai–Genoa (+4% to $5,793/FEU) amid European port bunching, while Shanghai–Los Angeles eases 3% to $6,523/FEU; Baltic Dry Index dips 0.79% to 3,247 points (up 7.52% MoM) (Trading Economics)."
+        },
+        {
+          "indicator": "Sovereign De-Risking & Trade Shifts",
+          "signal_level": "MEDIUM",
+          "signal_label": "Moderate Risk / Escort",
+          "detail": "Trump confirms bilateral talks with Modi at Miami G20 (Dec 14–15) with senior U.S. officials pointing to a \"good chance\" of announcing \"substantial completion\" of an India–U.S. trade pact alongside a Monday Vietnam trade deal signing (Gulf News, The Straits Times); no announcements expected on China (Jan 10 tariff truce deadline), Canada, or Mexico."
+        }
+      ]
+    },
+    {
       "timestamp": "2026-12-13T08:34:00+00:00",
       "category": "Geopolitical",
       "title": "Canadian Prime Minister Mark Carney and Indian Prime Minister Narendra Modi officially concluded negotiations on the Canada–India trade pact in Ottawa and exchanged a political declaration, targeting…",
@@ -6845,7 +6873,9 @@
           "detail": "Regional tracking indices contract as the La Stephanie attack marks the fourth confirmed maritime strike inside the Gulf envelope within a 92-hour window [Seatrade Maritime Tanker Strikes]."
         }
       ]
-    },
+    }
+  ],
+  "past_6_months": [
     {
       "timestamp": "2026-09-21T20:15:00+00:00",
       "category": "Trade War",
@@ -6873,9 +6903,7 @@
           "detail": "Provisional Kpler telemetry logs just 4 trackable vessels exiting the Gulf on Sunday, as premium carriers run completely dark to evade projectile tracking [NST Strait Trickle]."
         }
       ]
-    }
-  ],
-  "past_6_months": [
+    },
     {
       "timestamp": "2026-09-21T16:00:00+00:00",
       "category": "Trade War",
