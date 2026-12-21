@@ -771,7 +771,9 @@
           "detail": "India–Canada CEPA closing in on final signature ahead of PM Modi's Dec 11–12 visit with dairy and farm sectors fully protected (The Financial Express); Indian High Commissioner Dinesh K. Patnaik highlights NSA-level security agency coordination rebuilding trust toward the C$70B 2030 trade target (Policy Magazine)."
         }
       ]
-    },
+    }
+  ],
+  "past_1_month": [
     {
       "timestamp": "2026-12-07T00:34:00+00:00",
       "category": "Geopolitical",
@@ -799,9 +801,7 @@
           "detail": "India–Canada CEPA completes 7 negotiation rounds (Global Affairs Canada) targeting $70B trade by 2030 ahead of PM Modi's Dec 11–12 visit; Minister Goyal signals first tranche of India–U.S. BTA ready within days (Mint)."
         }
       ]
-    }
-  ],
-  "past_1_month": [
+    },
     {
       "timestamp": "2026-12-06T12:34:00+00:00",
       "category": "Geopolitical",
@@ -2201,7 +2201,9 @@
           "detail": "Asia Pacific Foundation of Canada and The New Indian Express confirm Round Six India-Canada CEPA talks wrapped Nov 20 across 16 policy areas (3 chapters closed), positioning for conclusion before PM Modi's Dec 11–12 visit to Canada toward a C$70B 2030 trade target."
         }
       ]
-    },
+    }
+  ],
+  "past_3_months": [
     {
       "timestamp": "2026-11-21T00:04:00+00:00",
       "category": "Geopolitical",
@@ -2235,9 +2237,7 @@
           "detail": "Northeast Now and New Indian Express confirm Round Six India-Canada CEPA talks wrap Nov 20 in New Delhi with 3 chapters closed across 16 policy areas, ahead of PM Modi's Dec 11–12 visit to Toronto and Ottawa to sign a defence pact and finalize trade terms toward a $70B 2030 target."
         }
       ]
-    }
-  ],
-  "past_3_months": [
+    },
     {
       "timestamp": "2026-11-20T08:33:00+00:00",
       "category": "Geopolitical",
@@ -6845,7 +6845,9 @@
           "detail": "Following the direct missile strike on the La Stephanie, commercial underwriters prepare to freeze non-escorted war risk coverage entirely [Seatrade Maritime Tanker Strikes]."
         }
       ]
-    },
+    }
+  ],
+  "past_6_months": [
     {
       "timestamp": "2026-09-22T01:15:00+00:00",
       "category": "Trade War",
@@ -6873,9 +6875,7 @@
           "detail": "Regional tracking indices contract as the La Stephanie attack marks the fourth confirmed maritime strike inside the Gulf envelope within a 92-hour window [Seatrade Maritime Tanker Strikes]."
         }
       ]
-    }
-  ],
-  "past_6_months": [
+    },
     {
       "timestamp": "2026-09-21T20:15:00+00:00",
       "category": "Trade War",
