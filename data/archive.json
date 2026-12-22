@@ -1,6 +1,62 @@
 {
   "past_2_weeks": [
     {
+      "timestamp": "2026-12-14T23:54:00+00:00",
+      "category": "Geopolitical",
+      "title": "QatarEnergy has notified India's largest liquefied natural gas importer, Petronet LNG Ltd.",
+      "impact_level": "HIGH",
+      "summary": "Market read: Oil bullish / XAU long.",
+      "details": "QatarEnergy has notified India's largest liquefied natural gas importer, Petronet LNG Ltd., that it is cutting 2027 Annual Contract Quantity deliveries by one-third (33%) due to production-facility damage and ongoing Strait of Hormuz blockades—reducing expected 2027 volumes under their 7.5 million-tonne-per-year agreement to roughly 5 million tonnes (Business Post).\n\nAccording to Petronet's December 14 Regulation 30 filing with Indian stock exchanges, force majeure remains active across its Qatari supply chain and chartered vessels (Disha, Raahi, and Aseem), compounding a cumulative shortfall of roughly 75–80 delayed cargoes since the February 28 outbreak of Middle East hostilities (Business Post). Simultaneously, City Air News and Democracy Now report escalating verbal sparring between Tehran and Washington over disputed Hormuz sea-mine claims, while Yahoo Finance details Japan's expansion of joint crude storage capacity with Saudi Arabia, the UAE, and Kuwait to 52 million barrels starting April 2027.\n\n🔎 Intelligence Deep Dive & Core Developments\n\n📊 Global Capacity & Freight Index Realignment\n\n• QatarEnergy's 33% 2027 LNG Allocation Cut & Downstream Mitigation: In a December 14 regulatory disclosure cited by Business Post, Petronet LNG Ltd. confirmed that QatarEnergy's Annual Delivery Programme for contract year 2027 slashes the Annual Contract Quantity by one-third (33%) due to earlier strike damage across two of Qatar's 14 LNG production trains (not expected to return until mid-2029) and persistent Strait of Hormuz transit restrictions. Under Petronet's 25-year, 7.5 million-tonne-per-year contract running through April 2028, the cut removes roughly 2.5 million tonnes of contracted 2027 supply—on top of roughly 75–80 delayed cargoes accumulated since February 28. To cushion downstream Indian buyers (GAIL, IOCL, and BPCL), Petronet is offering spare unloading slots and regasification capacity at its 17.5 MMTPA Dahej and 5 MMTPA Puthuvypu terminals while sourcing replacement cargoes from the U.S., Oman, Nigeria, Angola, Trinidad, and Australia (Business Post).\n\n🛢️ Middle East Oil & Chokepoint Risk\n\n• Escalating Information & Mine-Zone Contestation in Hormuz: Following CENTCOM's formal rejection of weekend IRGC reports claiming five tankers struck naval mines in international shipping lanes, IRGC spokesperson Brig. Gen. Hossein Mohebi mocked the U.S. statement on Monday—insisting \"it was the sea mines that struck the vessels\" and emphasizing that targeted tankers were operating along \"unauthorised\" routes with disabled identification systems (City Air News). Meanwhile, acute domestic natural gas deficits—exacerbated by war damage and sanctions—forced Iranian authorities to close schools and public institutions and cut gas supplies to major government buildings in Tehran (Democracy Now).\n\n🌐 Sovereign & Diplomatic Friction\n\n• Tokyo's 52-Million-Barrel Chokepoint Buffer Strategy: To insulate refiners built for Middle Eastern grades against Hormuz transit interruptions, Japan's economy ministry and JOGMEC have finalized agreements expanding joint crude storage capacity in Japan for Saudi Arabia (to 24M barrels), the UAE (to 24M barrels), and Kuwait (to ~4M barrels)—totaling up to 52 million barrels (~29 days of domestic demand) from April 2027, alongside plans to purchase up to 16M barrels directly for national reserves and advance route-change shipping subsidies and crisis marine insurance legislation (Yahoo Finance).\n\n💡 Strategic Advice & Market Actions\n\n1. ⚠️ Secure Atlantic & Pacific Basin Spot LNG Coverage for 2027: Asian gas utilities and industrial consumers reliant on Qatari term contracts must immediately lock in alternative LNG cargoes from the U.S., Australia, or West Africa to offset QatarEnergy's 33% 2027 volume reduction and Ras Laffan repair delays through mid-2029 (Business Post).\n\n2. 📊 Adhere Strictly to Cleared International Transit Lanes & Continuous AIS Broadcasts in Hormuz: Commercial vessel operators moving through the Strait of Hormuz must avoid unauthorized coastal shortcuts or dark AIS transits, as Iranian forces explicitly tie mine and kinetic targeting to deviations from cleared corridors (City Air News).\n\n3. ➡️ Leverage Expanded Northeast Asian Crude Storage & Regasification Terminals: Energy traders and refiners should utilize spare unloading capacity at India's Dahej and Puthuvypu LNG terminals (Business Post) and model Japan's upcoming 52-million-barrel Gulf storage buffer (Yahoo Finance) into 2027 regional supply balances.",
+      "table": [
+        {
+          "indicator": "Macro-Logistics & Energy Flows",
+          "signal_level": "HIGH",
+          "signal_label": "High Risk / Strike",
+          "detail": "QatarEnergy cuts 2027 LNG supplies to India's Petronet by one-third (33%) under its 2027 Annual Delivery Programme (Business Post), reducing expected deliveries from 7.5M tonnes/year to ~5M tonnes amid damage to two of Qatar's 14 LNG trains (offline until mid-2029) and a cumulative shortfall of ~75–80 cargoes."
+        },
+        {
+          "indicator": "Kinetic & Chokepoint Security",
+          "signal_level": "HIGH",
+          "signal_label": "High Risk / Veto",
+          "detail": "IRGC publicly mocks CENTCOM's denial of Hormuz sea-mine strikes (City Air News, Democracy Now), asserting that sea mines struck vessels transiting \"unauthorised\" routes outside cleared international lanes while domestic gas shortages force public closures in Iran."
+        },
+        {
+          "indicator": "Sovereign De-Risking & Trade Shifts",
+          "signal_level": "MEDIUM",
+          "signal_label": "Moderate Risk / Adaptive Routing",
+          "detail": "Japan scales joint crude storage with Saudi Arabia, UAE, and Kuwait to up to 52M barrels (~29 days of consumption, up from ~19.5M barrels) starting April 2027 (Yahoo Finance), backed by legislative shipping-route subsidies, crisis marine insurance, and POWERR Asia bypass-pipeline initiatives."
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-14T17:31:00+00:00",
+      "category": "Geopolitical",
+      "title": "A missile strike near Khasab, Oman, destroyed the Dubai-registered cargo vessel Emirate-5 on Monday—leaving two Indian crew members missing and injuring others—while UKMTO issued Warning 241-26 after…",
+      "impact_level": "HIGH",
+      "summary": "Market read: Oil bullish / XAU long.",
+      "details": "A missile strike near Khasab, Oman, destroyed the Dubai-registered cargo vessel Emirate-5 on Monday—leaving two Indian crew members missing and injuring others—while UKMTO issued Warning 241-26 after an unidentified projectile struck an outbound oil tanker 11 nautical miles northeast of Limah, Oman, sparking an onboard fire (Siasat, UKMTO).\n\n🔎 Intelligence Deep Dive & Core Developments\n\n🛢️ Middle East Oil & Chokepoint Risk\n\n• Destruction of Emirate-5 Off Khasab: On Monday, December 14, a missile or aerial strike hit the Dubai-registered cargo vessel Emirate-5 near Khasab, Oman, while sailing from Somalia to Sharjah, UAE, with 11 Indian crew members (including Captain Yunus Ahmed Jafrani) and a cargo of goats and sheep (Siasat, NDTV). The impact sparked a massive blaze that completely destroyed the vessel; the Oman Coast Guard and local fishermen rescued surviving crew to Khasab Port, while two sailors from Gujarat (one from the Mandvi-Salaya region and one from Jodiya) remain missing and two to three crew members suffered burn injuries (Siasat).\n\n• Outbound Tanker Projectile Strike Off Limah (UKMTO Warning 241-26): In a separate Monday incident reported at 00:05 UTC, UKMTO confirmed via the vessel's master that an unidentified projectile struck the starboard side of an oil tanker transiting outbound from the Strait of Hormuz approximately 11 nautical miles northeast of Limah, Oman, igniting an onboard fire (WANA). No casualties were reported, while authorities investigate the extent of hull and environmental damage (Gulf News).\n\n📊 Global Capacity & Freight Index Realignment\n\n• Depressed Chokepoint Throughput & Risk-Premia Floor: Citing UKMTO telemetry, Gulf News notes that commercial traffic through the Strait of Hormuz remains roughly 80% below pre-conflict levels with just 161 vessel transits recorded over the past seven days. Unlike Sunday's disputed IRGC mine-strike claims, Monday's verified UKMTO projectile strike off Limah provides official confirmation of active kinetic attrition on outbound Gulf energy shipments, underpinning Brent crude near $85/bbl and sustaining elevated war-risk insurance pricing (InvestingLive).\n\n💡 Strategic Advice & Market Actions\n\n1. ⚠️ Enforce Maximum Anti-Projectile & Abandon-Ship Readiness Along Oman's Musandam Coast: All commercial vessels—including non-tanker cargo and livestock carriers—transiting near Khasab and Limah must maintain peak aerial/surface watch, verified firefighting readiness, and updated crew rescue protocols following the total loss of Emirate-5 (Siasat, UKMTO).\n\n2. 📊 Factor Sustained 80% Hormuz Transit Contraction Into Q1 Energy & Freight Hedges: Commodity and chartering desks must treat official UKMTO projectile confirmations as a structural floor under Gulf war-risk premia and outbound tanker delays (Gulf News, InvestingLive).\n\n3. ➡️ Maintain Continuous Reporting With UKMTO Under Warning 241-26: Bridge teams operating between the Strait of Hormuz and the Gulf of Oman should report any anomalous radar contacts or projectile activity immediately to UKMTO.",
+      "table": [
+        {
+          "indicator": "Kinetic & Chokepoint Security",
+          "signal_level": "HIGH",
+          "signal_label": "High Risk / Strike",
+          "detail": "Dubai-registered vessel Emirate-5 destroyed by missile strike near Khasab, Oman (carrying 11 Indian crew and livestock from Somalia to Sharjah; 2 sailors missing, 2–3 injured) (Siasat, NDTV); UKMTO Warning 241-26 logs starboard-side projectile hit on an outbound tanker 11 nm northeast of Limah, Oman at 00:05 UTC (onboard fire, zero casualties reported) (UKMTO, WANA)."
+        },
+        {
+          "indicator": "Macro-Logistics & Capacity",
+          "signal_level": "HIGH",
+          "signal_label": "High Risk / Veto",
+          "detail": "Strait of Hormuz commercial transits hold ~80% below pre-conflict levels with only 161 vessel crossings logged over the preceding seven days per UKMTO data (Gulf News); Brent crude trades around $85/bbl (+1% in early Asian trade) as confirmed projectile attrition counters weekend disputes over mine claims (InvestingLive)."
+        },
+        {
+          "indicator": "Sovereign De-Risking & Trade Shifts",
+          "signal_level": "MEDIUM",
+          "signal_label": "Moderate Risk / Escort",
+          "detail": "Oman Coast Guard and local fishermen deploy search-and-rescue operations out of Khasab Port for survivors of Emirate-5, while broader regional military friction persists across the Gulf corridor (Siasat)."
+        }
+      ]
+    },
+    {
       "timestamp": "2026-12-14T13:52:00+00:00",
       "category": "Geopolitical",
       "title": "U.S. Central Command (CENTCOM) and the Joint Maritime Information Center (JMIC) have formally refuted Iran's claims that five oil tankers hit sea mines in the Strait of Hormuz over the…",
@@ -631,7 +687,9 @@
           "detail": "Brent crude rebounds to $93.73/bbl (WTI $83.94–$84.37/bbl) after UAE tanker strikes threaten STS transfers (Quartz); Kpler tracks overall Gulf oil exports at 81% of prewar levels through Dec 1, while direct Strait of Hormuz transits fell to 53% and expected December Gulf crude loadings drop."
         }
       ]
-    },
+    }
+  ],
+  "past_1_month": [
     {
       "timestamp": "2026-12-07T20:34:00+00:00",
       "category": "Geopolitical",
@@ -687,9 +745,7 @@
           "detail": "CENTCOM's preliminary assessment confirms \"incorrect targeting\" by a U.S. aircraft caused the Dec 4 F-16 ejection near Hormuz (pilot rescued by a Saronic Corsair unmanned vessel; IRGC capture claim denied by CENTCOM), alongside U.S. precision disablement of the blockade-violating tanker M/T Fogas in the Gulf of Oman (166 ships redirected, 7 disabled since July)."
         }
       ]
-    }
-  ],
-  "past_1_month": [
+    },
     {
       "timestamp": "2026-12-07T12:34:00+00:00",
       "category": "Geopolitical",
@@ -2161,7 +2217,9 @@
           "detail": "India Press Information Bureau (PIB), ANI News, and Moneycontrol confirm Round Six India–Canada CEPA talks concluded in New Delhi with a year-end target for final treaty wrap-up."
         }
       ]
-    },
+    }
+  ],
+  "past_3_months": [
     {
       "timestamp": "2026-11-21T23:37:00+00:00",
       "category": "Geopolitical",
@@ -2229,9 +2287,7 @@
           "detail": "Asia Pacific Foundation of Canada and The New Indian Express confirm Round Six India-Canada CEPA talks wrapped Nov 20 across 16 policy areas (3 chapters closed), positioning for conclusion before PM Modi's Dec 11–12 visit to Canada toward a C$70B 2030 trade target."
         }
       ]
-    }
-  ],
-  "past_3_months": [
+    },
     {
       "timestamp": "2026-11-21T00:04:00+00:00",
       "category": "Geopolitical",
@@ -6789,7 +6845,9 @@
           "detail": "Independent vessel registries confirm the volume of transiting ships remains severely limited, operating at a fraction of the standard 135 daily baselines."
         }
       ]
-    },
+    }
+  ],
+  "past_6_months": [
     {
       "timestamp": "2026-09-22T23:15:00+00:00",
       "category": "Trade War",
@@ -6845,9 +6903,7 @@
           "detail": "Baltic Exchange TD3C telemetry shows Middle East-to-China VLCC spot freight hitting $24/bbl, consuming a brutal 25% of the FOB crude price."
         }
       ]
-    }
-  ],
-  "past_6_months": [
+    },
     {
       "timestamp": "2026-09-22T14:15:00+00:00",
       "category": "Trade War",
