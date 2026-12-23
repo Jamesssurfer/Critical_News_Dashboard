@@ -1,6 +1,62 @@
 {
   "past_2_weeks": [
     {
+      "timestamp": "2026-12-16T20:34:00+00:00",
+      "category": "Geopolitical",
+      "title": "Saudi Arabian Energy Minister Prince Abdulaziz bin Salman announced that OPEC+ will not set new crude oil production quotas until tanker security issues are resolved—noting Saudi output fell more…",
+      "impact_level": "HIGH",
+      "summary": "Market read: Oil bullish / XAU long.",
+      "details": "Saudi Arabian Energy Minister Prince Abdulaziz bin Salman announced that OPEC+ will not set new crude oil production quotas until tanker security issues are resolved—noting Saudi output fell more than 10% in November and Russian output declined nearly 9% between October and November—as Iran expanded its Strait of Hormuz non-compliance blacklist to 294 ships and an unnamed bulk carrier crew retreated to its citadel during a suspected attack in the Gulf of Aden (Riviera Maritime Media).\n\n🔎 Intelligence Deep Dive & Core Developments\n\n🌐 Sovereign & Diplomatic Friction\n\n• OPEC+ Production Quota Freeze Tied to Tanker Security: Speaking on Rossiya-24 (reported by Riviera Maritime Media), Saudi Arabian Energy Minister Prince Abdulaziz bin Salman confirmed that OPEC+ will refrain from establishing new crude oil production quotas until maritime tanker security issues are resolved. He disclosed that sustained transit and lifting constraints pushed Saudi crude output down by more than 10% in November, while Russian crude production declined by nearly 9% between October and November (Riviera Maritime Media).\n\n• Bilateral Trade Follow-Through (India–Canada & India–U.S.): Following the conclusion of the Financial Services Chapter of the India–Canada CEPA covering digital payments and banking (KNN India), trade analysts note that India's interim trade framework with Washington could accelerate global apparel sourcing shifts toward India (Fibre2Fashion).\n\n🛢️ Middle East Oil & Chokepoint Risk\n\n• Iran's 294-Vessel Blacklist Expansion & Gulf of Aden Citadel Incident: According to Riviera Maritime Media, Tehran added 32 vessels to its blacklist of ships crossing the Strait of Hormuz without permission—bringing the cumulative tally to 294 vessels (up from 266 earlier this month) with specific targeting directed at Adnoc and Sinokor tankers—while Iranian attacks on Gulf of Oman ship-to-ship transfer zones failed to lift broader VLCC rates. Concurrently, Iran International reports the IRGC accused Washington of using threats and inducements to pressure tanker owners into transiting Hormuz amid ongoing disputes over satellite imagery of the oil tanker ACERS, while in the Gulf of Aden, the crew of an unnamed bulk carrier retreated to its citadel during a suspected attack (Riviera Maritime Media).\n\n• Khasab Cross-Strait Smuggling & 48% Hormuz Flow Baseline: Reporting from Oman's Musandam exclave, Inkstick Media notes total petroleum product flows through the Strait of Hormuz now stand at roughly 48% of pre-war volume, while dozens of small boats make daily 37-mile crossings between Iran and Khasab—evading U.S. drones and navigating past stranded ships under an August Iran–Oman maritime transit corridor arrangement.\n\n📊 Global Capacity & Freight Index Realignment\n\n• Non-Gulf VLCC Rate Slump & Post-Suez Air Cargo Pressure: While Persian Gulf transit premia remain extreme, non-Gulf VLCC rates slumped to a three-month low as Petrobras fixed a Shell-operated VLCC from Brazil to the U.S. West Coast for $19.8 million, and Mercuria won the right to appeal its VLCC rate dispute against the Baltic Exchange while pushing for freight index assessment reforms (Riviera Maritime Media). Meanwhile, The Loadstar warns that carriers returning to Suez Canal ocean schedules pose a direct volume threat to air cargo, while Euronews and Gard highlight prolonged Qatari gas shipment constraints and long-term marine underwriting adjustments.\n\n💡 Strategic Advice & Market Actions\n\n1. ⚠️ Audit Fleet Exposure Against Iran's Expanded 294-Vessel Blacklist: Tanker operators—particularly those managing Adnoc or Sinokor tonnage—must screen fleet registries and Gulf of Oman ship-to-ship transfer schedules against Tehran's updated 294-ship blacklist (Riviera Maritime Media).\n\n2. 📊 Factor OPEC+'s Quota Freeze & Saudi/Russian Output Drops Into Q1 Sour-Crude Hedges: Energy procurement desks must account for Saudi Arabia's >10% November output drop, Russia's ~9% decline, and OPEC+'s refusal to set new quotas until tanker security stabilizes (Riviera Maritime Media).\n\n3. ➡️ Enforce Gulf of Aden Citadel Readiness & Rebalance Air-to-Sea Modal Splits: Maritime crews transiting the Gulf of Aden must maintain active citadel drills following the latest bulk carrier incident (Riviera Maritime Media), while cargo shippers should re-evaluate airfreight allocations as returning Suez ocean services pull volume back to sea (The Loadstar).",
+      "table": [
+        {
+          "indicator": "Sovereign De-Risking & Trade Shifts",
+          "signal_level": "HIGH",
+          "signal_label": "High Risk / Veto",
+          "detail": "OPEC+ suspends new crude production quota decisions until tanker security issues are resolved, per Saudi Energy Minister Prince Abdulaziz bin Salman on Rossiya-24, noting Saudi output dropped >10% in November and Russian output fell nearly 9% between October and November (Riviera Maritime Media)."
+        },
+        {
+          "indicator": "Kinetic & Chokepoint Security",
+          "signal_level": "HIGH",
+          "signal_label": "High Risk / Strike",
+          "detail": "Iran adds 32 vessels to its Strait of Hormuz non-compliance blacklist, raising the total to 294 ships and targeting Adnoc and Sinokor tankers (Riviera Maritime Media); unnamed bulker crew retreats to citadel during a suspected attack in the Gulf of Aden, while the IRGC accuses Washington of pressuring tanker owners to transit Hormuz (Iran International)."
+        },
+        {
+          "indicator": "Macro-Logistics & Capacity",
+          "signal_level": "MEDIUM",
+          "signal_label": "Moderate Risk / Adaptive Routing",
+          "detail": "Total Strait of Hormuz petroleum product flows sit at ~48% of pre-war volume while Omani port Khasab emerges as a cross-strait triangular smuggling hub (Inkstick Media); Petrobras fixes a Shell-operated VLCC (Brazil–USWC) at $19.8M amid a 3-month low in non-Gulf VLCC rates, while return to ocean services post-Suez threatens air cargo yields (The Loadstar)."
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-16T14:16:00+00:00",
+      "category": "Geopolitical",
+      "title": "At least five missile launches and multiple explosions were reported across southern Iran's Hormozgan Province around 03:00 UTC on December 16—including two simultaneous launches from Larak Island…",
+      "impact_level": "HIGH",
+      "summary": "Market read: Oil bullish / XAU long.",
+      "details": "At least five missile launches and multiple explosions were reported across southern Iran's Hormozgan Province around 03:00 UTC on December 16—including two simultaneous launches from Larak Island directed toward the Strait of Hormuz and additional firings from Jask—following Tehran's directive to break a U.S. naval blockade and target approaching American warships (YouTube). Concurrently, steep Iraqi crude price discounts of up to $26.50–$28 per barrel and offshore ship-to-ship transfer workarounds off Oman have revived Gulf export volumes despite tanker charter rates exceeding $1 million per day and at least five tanker attacks in the corridor (Iraqi News).\n\n🔎 Intelligence Deep Dive & Core Developments\n\n🛢️ Middle East Oil & Chokepoint Risk\n\n• Hormozgan Missile Launches Toward the Strait of Hormuz: Reports emerging on December 16 around 03:00 UTC indicate heightened military confrontation in southern Iran following Tehran's directive to break a U.S. naval blockade and target American warships approaching Iranian vessels (YouTube). Initial dispatches logged at least five missile launches and multiple explosions originating from Jask and Larak in Hormozgan Province, with two missiles fired simultaneously from Larak toward the Strait of Hormuz (YouTube). These southern launches follow heightened military activity in northwestern Iran around Tabriz between December 11 and 12, where the Islamic Revolutionary Guard Corps claimed three drones were downed alongside unverified video footage of a missile launch over Tabriz (YouTube).\n\n• Tanker Attrition Across Hormuz & the Gulf of Oman: According to UK Maritime Trade Operations reports cited on December 15, at least five tanker attacks in the Strait of Hormuz and Gulf of Oman between November 11 and December 4 inflicted direct engine-room hits or fires—including multiple Adnoc ships struck by Iranian attacks and a damaged Vitol vessel (Iraqi News).\n\n📊 Global Capacity & Freight Index Realignment\n\n• $1M+ Daily Tanker Rates & War-Risk Cost Structure: War risks and aggressive vessel buying by Ga-Hyun Chung's Sinokor Maritime Co. have driven Gulf-to-China tanker charter rates from $75,000 per day in January to over $1 million per day (Iraqi News). A standard 30-day voyage now carries estimated expenses of $35 million for the vessel, $17 million for insurance, and $5 million for cargo holding, while Iraqi Oil Minister Basim Mohammed Khudair noted transport costs rose from $26 to $37 per barrel (Iraqi News).\n\n• Trader & NOC Lifting Shares: Bloomberg shipping data indicates Vitol handled roughly 30% of Iraq's exports from June to October (~60 cargoes), while Adnoc shipped over 30 cargoes, Mercuria shipped 25, and Adnoc became the primary loader of Basrah crude in November—including deliveries to its Ruwais refinery (Iraqi News).\n\n🌐 Sovereign & Diplomatic Friction\n\n• Deep Iraqi Price Discounts & Offshore Oman STS Workarounds: After shipping disruptions caused Iraq's monthly oil exports to plunge 83% between February and May—straining fiscal reserves needed to cover public salaries (~$54/bbl breakeven) and halting state drug importer Kimadia deliveries—Iraq's State Oil Marketing Organization (SOMO) deployed steep discounts of up to $26.50/bbl on Basrah Medium and $28/bbl on Basrah Heavy (with January Basrah Medium OSPs to Asia set at minus $10.80/bbl) (Iraqi News). To bypass direct chokepoint friction, Baghdad chartered three tankers in November for ship-to-ship transfers off Oman and offered 12 million barrels for pickup off Sohar and Fujairah between December 11 and January 7, helping lift October production to its highest level since 2019 (Iraqi News).\n\n💡 Strategic Advice & Market Actions\n\n1. ⚠️ Enforce Maximum Anti-Missile & Naval Deconfliction Watch Near Larak & Jask: Commercial vessels transiting the Strait of Hormuz must maintain SEVERE threat posture, active citadel readiness, and continuous coalition naval monitoring following December 16 missile launches toward the chokepoint (YouTube).\n\n2. 📊 Factor $1M+/Day Charter & $17M War-Risk Insurance Costs Into Q1 Crude Economics: Energy procurement desks must balance Iraq's deep official selling price discounts (minus $10.80/bbl Jan OSP; up to $26.50–$28/bbl peak discounts) against $57 million total 30-day voyage and insurance outlays (Iraqi News).\n\n3. ➡️ Utilize Sohar & Fujairah STS Pickup Windows Through January 7: Asian refiners seeking discounted Basrah grades should evaluate SOMO's 12-million-barrel ship-to-ship allocation off Sohar and Fujairah while building berth buffers for regional anchorage congestion (Iraqi News).",
+      "table": [
+        {
+          "indicator": "Kinetic & Chokepoint Security",
+          "signal_level": "HIGH",
+          "signal_label": "High Risk / Strike",
+          "detail": "At least 5 missile launches and multiple explosions reported around 03:00 UTC on Dec 16 from Jask and Larak in Hormozgan Province, including 2 simultaneous launches from Larak toward the Strait of Hormuz amid naval confrontation and Tehran's order to break the U.S. blockade (YouTube)."
+        },
+        {
+          "indicator": "Macro-Logistics & Capacity",
+          "signal_level": "HIGH",
+          "signal_label": "High Risk / Veto",
+          "detail": "Gulf-to-China tanker charter rates jump from $75,000/day to >$1M/day (with a 30-day voyage costing ~$35M for the vessel, $17M for insurance, and $5M for cargo holding), while at least 5 tanker attacks in Hormuz and the Gulf of Oman (Nov 11–Dec 4) caused direct engine-room hits or fires (Iraqi News)."
+        },
+        {
+          "indicator": "Sovereign De-Risking & Trade Shifts",
+          "signal_level": "MEDIUM",
+          "signal_label": "Moderate Risk / Adaptive Routing",
+          "detail": "Iraq slashes crude official selling prices by up to $26.50/bbl (Basrah Medium) and $28/bbl (Basrah Heavy)—offering 12M barrels for ship-to-ship pickup off Sohar and Fujairah (Dec 11–Jan 7) after October output hit its highest level since 2019 (Iraqi News)."
+        }
+      ]
+    },
+    {
       "timestamp": "2026-12-16T02:11:00+00:00",
       "category": "Geopolitical",
       "title": "UK Maritime Trade Operations (UKMTO) logged two distinct projectile strikes on outbound commercial vessels near Khasab, Oman, in the Strait of Hormuz corridor—including an outbound bulk carrier…",
@@ -593,7 +649,9 @@
       "summary": "Market read: Oil bullish / XAU long.",
       "details": "Tactical Risk Matrix & Operational Signals\n\n• Kinetic & Chokepoint Security: UNOPS warned that ongoing Strait of Hormuz shipping disruptions—blocking roughly 25% of global nitrogenous fertiliser exports—threaten to push 45 million people into hunger and 30 million into extreme poverty (Euronews). A proposed UN transit mechanism could clear five fertiliser vessels daily within 7–10 days of U.S. and Iranian approval (Euronews).\n\n• Macro-Logistics & Capacity Shocks: Clarksons projects global container fleet capacity to expand by 9.6% in 2027—outstripping 3.2% global economic growth and threatening a major vessel glut following a 119% year-to-date rally in the Shanghai Containerized Freight Index (Transport Topics). Meanwhile, secondhand boxship demand remains active heading into early 2027 (Lloyd's List).\n\n• Sovereign De-Risking & Trade Shifts: Prime Minister Narendra Modi is embarking on a four-nation tour (December 10–17) covering the Czech Republic, Canada , the United States, and Belgium (Economic Times, India's World). Key developments include finalized terms for the India–Canada CEPA alongside a multi-year Cameco uranium supply deal (2027–2035) and preparations to sign the India–EU FTA in Belgium (Economic Times, India's World).\n\n💡 Strategic Guidance\n\n• Fertiliser Procurement: Hedge forward urea and ammonia supplies while monitoring potential implementation of the UNOPS Hormuz transit corridor (Euronews).\n\n• Container Contracting: Avoid locking into multi-year ocean freight rates at peak levels, utilizing index-linked adjustments to benefit from projected 2027 capacity additions (Transport Topics, Lloyd's List).\n\n• Diplomatic Tracking: Monitor bilateral outcomes from PM Modi's December tour, including USTR Section 301 developments and the finalization of the India–EU trade pact (Economic Times, India's World).\n\nI will continue tracking these developments. Let me know if you would like to adjust or pause these updates at any time.",
       "table": []
-    },
+    }
+  ],
+  "past_1_month": [
     {
       "timestamp": "2026-12-09T21:36:00+00:00",
       "category": "Geopolitical",
@@ -621,9 +679,7 @@
           "detail": "Iraq’s oil exports climb to 3.6 million barrels per day (bpd) as of late November as Baghdad lobbies OPEC for higher production capacity and quota baselines; Saudi crude price discounts and shorter shipping distances further lift Indian Gulf crude intakes (NewzTodays)."
         }
       ]
-    }
-  ],
-  "past_1_month": [
+    },
     {
       "timestamp": "2026-12-09T08:34:00+00:00",
       "category": "Geopolitical",
@@ -2193,7 +2249,9 @@
           "detail": "FM Abbas Araghchi vows the Hormuz blockade continues despite Qatari envoy Ali Al-Thawadi's visit to Tehran and Omani talks; U.S. House Democratic Leader Hakeem Jeffries threatens impeachment over Defense Secretary Pete Hegseth, while Pakistan and Turkey warn of broader economic fallout."
         }
       ]
-    },
+    }
+  ],
+  "past_3_months": [
     {
       "timestamp": "2026-11-23T21:32:00+00:00",
       "category": "Geopolitical",
@@ -2261,9 +2319,7 @@
           "detail": "WSJ and Tempo.co confirm the EU–Indonesia CEPA and IPA signed in Brussels (saving €600M/yr in duties from Jan 1, 2027), while CNA reports 29 deals signed in Singapore across services, RMB fast-payment links, and CSFTA 4.0."
         }
       ]
-    }
-  ],
-  "past_3_months": [
+    },
     {
       "timestamp": "2026-11-22T23:53:00+00:00",
       "category": "Geopolitical",
@@ -6863,7 +6919,9 @@
           "detail": "Reuters tracking logs show daily Hormuz commodity transits dropping into single digits, bottoming out well below the 10-day moving average."
         }
       ]
-    },
+    }
+  ],
+  "past_6_months": [
     {
       "timestamp": "2026-09-24T14:46:00+00:00",
       "category": "Trade War",
@@ -6891,9 +6949,7 @@
           "detail": "Clarksons Research registries confirm average global fleet capacity costs remain triple their long-term trend line."
         }
       ]
-    }
-  ],
-  "past_6_months": [
+    },
     {
       "timestamp": "2026-09-23T20:49:00+00:00",
       "category": "Trade War",
