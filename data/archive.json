@@ -1,6 +1,62 @@
 {
   "past_2_weeks": [
     {
+      "timestamp": "2026-12-16T02:11:00+00:00",
+      "category": "Geopolitical",
+      "title": "UK Maritime Trade Operations (UKMTO) logged two distinct projectile strikes on outbound commercial vessels near Khasab, Oman, in the Strait of Hormuz corridor—including an outbound bulk carrier…",
+      "impact_level": "HIGH",
+      "summary": "Market read: Oil bullish / XAU long.",
+      "details": "UK Maritime Trade Operations (UKMTO) logged two distinct projectile strikes on outbound commercial vessels near Khasab, Oman, in the Strait of Hormuz corridor—including an outbound bulk carrier struck 17 nautical miles northeast of Khasab (Warning 247-26) and an outbound LNG tanker hit 11 nautical miles west of Khasab that sparked an engine-room fire (Warning 245-26) (Anadolu Agency, gCaptain).\n\n🔎 Intelligence Deep Dive & Core Developments\n\n🛢️ Middle East Oil & Chokepoint Risk\n\n• Outbound Bulk Carrier Projectile Strike (UKMTO Warning 247-26): On Tuesday, December 15, UK Maritime Trade Operations received a delayed report confirming that an outbound bulk carrier was struck by an unidentified projectile approximately 17 nautical miles northeast of Khasab, Oman, during Monday, December 14 operations (Anadolu Agency).\n\n• Outbound LNG Tanker Engine-Room Fire (UKMTO Warning 245-26): Alongside the bulk carrier incident, UKMTO issued Warning 245-26 after an outbound liquefied natural gas tanker was struck by an unknown projectile roughly 11 nautical miles west of Khasab, Oman, sparking an engine-room fire (gCaptain).\n\n• Widening Vessel-Class Targeting: Together, the two incidents demonstrate active projectile targeting on both sides of Oman's Musandam Peninsula—affecting dry-bulk carriers as well as outbound LNG tankers exiting the Strait of Hormuz (Anadolu Agency, gCaptain).\n\n💡 Strategic Advice & Market Actions\n\n1. ⚠️ Enforce Maximum Anti-Projectile & Engine-Room Fire Readiness Off Khasab: All outbound dry-bulk, LNG, and tanker vessels transiting between 11 nm west and 17 nm northeast of Khasab must maintain peak radar watch, citadel protocols, and engine-room firefighting readiness (Anadolu Agency, gCaptain).\n\n2. 📊 Extend Chokepoint Risk Controls Beyond Tankers to Dry Bulk Carriers: Charterers and fleet managers operating bulk carriers in the Strait of Hormuz corridor must apply the same elevated war-risk routing and insurance protocols previously concentrated on energy tankers (Anadolu Agency).\n\n3. ➡️ Maintain Immediate Reporting With UKMTO Under Warnings 245-26 & 247-26: Bridge teams transiting the Musandam approaches should log any anomalous sightings or delayed incident telemetry directly with UKMTO (Anadolu Agency, gCaptain).",
+      "table": [
+        {
+          "indicator": "Kinetic & Chokepoint Security",
+          "signal_level": "HIGH",
+          "signal_label": "High Risk / Strike",
+          "detail": "UKMTO Warning 247-26 reports a delayed notification on Dec 15 of an outbound bulk carrier struck by an unidentified projectile 17 nm northeast of Khasab, Oman (occurring Dec 14) (Anadolu Agency); UKMTO Warning 245-26 logs an outbound LNG tanker struck by an unknown projectile 11 nm west of Khasab, igniting an engine-room fire (gCaptain)."
+        },
+        {
+          "indicator": "Macro-Logistics & Capacity",
+          "signal_level": "HIGH",
+          "signal_label": "High Risk / Veto",
+          "detail": "Fresh attacks on Hormuz shipping compound multi-vessel attrition off Oman's Musandam Peninsula, sustaining severe war-risk exposure for outbound gas and dry-bulk tonnage (gCaptain)."
+        },
+        {
+          "indicator": "Sovereign De-Risking & Trade Shifts",
+          "signal_level": "MEDIUM",
+          "signal_label": "Moderate Risk / Escort",
+          "detail": "Active UKMTO maritime advisories remain in force across the Strait of Hormuz and Khasab approaches as authorities assess vessel damage (Anadolu Agency, gCaptain)."
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-16T01:31:00+00:00",
+      "category": "Geopolitical",
+      "title": "Four unauthorized individuals boarded an unidentified bulk carrier transiting westbound through the Internationally Recommended Transit Corridor (IRTC) approximately 98 nautical miles south of…",
+      "impact_level": "HIGH",
+      "summary": "Market read: Oil bullish / XAU long.",
+      "details": "Four unauthorized individuals boarded an unidentified bulk carrier transiting westbound through the Internationally Recommended Transit Corridor (IRTC) approximately 98 nautical miles south of Nishtun, Yemen, on December 15, forcing the crew into the citadel and prompting UKMTO and the EU Maritime Security Centre Indian Ocean to reclassify the incident as an illegal boarding (WMBD Radio). Military authorities observed a skiff equipped with boarding gear alongside the vessel while investigations remain ongoing (WMBD Radio).\n\n🔎 Intelligence Deep Dive & Core Developments\n\n🛢️ Middle East Oil & Chokepoint Risk\n\n• IRTC Bulk Carrier Boarding Off Nishtun: On December 15, UK Maritime Trade Operations (UKMTO) and the EU Maritime Security Centre Indian Ocean reported that a small craft approached an unidentified bulk carrier sailing westbound inside the Internationally Recommended Transit Corridor (IRTC) roughly 98 nautical miles south of Nishtun, Yemen, forcing the crew to retreat into the citadel (WMBD Radio). Military responders subsequently confirmed four unauthorized individuals aboard the vessel and observed a skiff outfitted with boarding ladders/equipment, leading UKMTO to upgrade the alert to an illegal boarding as naval forces monitor the situation (WMBD Radio).\n\n• Escalating Gulf of Aden & Somali Basin Piracy Wave: Tuesday's boarding follows a string of recent Gulf of Aden incidents—including the December 11 gunfire exchange ~60 nm southwest of Aden, the December 8 attack on the bulk carrier Manta Merve ~103 nm southeast of Nishtun, and the November 28 boarding of the 1,118-TEU containership Marsa Virgo southwest of Balhaf—bringing UKMTO's 2026 regional tally to 49 piracy-related events (13 boardings/hijackings) while the product tanker MT Asana remains held since July 17 (WMBD Radio).\n\n📊 Global Capacity & Freight Index Realignment\n\n• Q1 2027 Weather Window & Corridor Vulnerability: Maritime security analysts and the Joint Maritime Information Center (JMIC) warn that calmer seasonal conditions (~1.5-meter seas and 17-knot winds) extending from December 2026 into March 2027 provide an ideal operating window for Somali piracy action groups, layered atop elevated bunker costs and renewed conflict in Yemen between Saudi-backed forces and Houthi militants (WMBD Radio).\n\n💡 Strategic Advice & Market Actions\n\n1. ⚠️ Enforce Maximum Anti-Boarding & Citadel Drills Across the IRTC: All commercial vessels transiting the Gulf of Aden—even inside the Internationally Recommended Transit Corridor off Nishtun and Mukalla—must deploy razor wire, water cannons, embarked armed security teams (PCASP), and verified citadel communication checks (WMBD Radio).\n\n2. 📊 Maintain High-Alert Lookout for Skiffs With Boarding Gear Through Q1 2027: Bridge teams operating between the Arabian Sea and Bab el-Mandeb must maintain continuous radar/visual watch against small boats carrying boarding ladders during the favorable December–March sea window (WMBD Radio).\n\n3. ➡️ Register All Gulf of Aden Transits With UKMTO & EU MSCIO: Fleet operations desks should ensure mandatory pre-transit reporting with UKMTO and EUNAVFOR Atalanta to expedite naval response if a skiff approach occurs (WMBD Radio).",
+      "table": [
+        {
+          "indicator": "Kinetic & Chokepoint Security",
+          "signal_level": "HIGH",
+          "signal_label": "High Risk / Strike",
+          "detail": "Four unauthorized boarders confirmed aboard a westbound bulk carrier ~98 nm south of Nishtun, Yemen, in the IRTC on Dec 15 (WMBD Radio); crew sheltered in the citadel as military forces spotted a skiff carrying boarding equipment, pushing UKMTO to reclassify the incident as an illegal boarding."
+        },
+        {
+          "indicator": "Gulf of Aden & Somali Piracy Baseline",
+          "signal_level": "HIGH",
+          "signal_label": "High Risk / Veto",
+          "detail": "Cumulative 2026 UKMTO piracy incidents reach 49 (including 13 boardings and hijackings, 7 attacks, and 29 suspicious approaches through Dec 9), alongside 29 incidents tracked by EUNAVFOR Atalanta around Somalia since April 2026; Tanzanian-flagged product tanker MT Asana (hijacked July 17 roughly 65 nm southwest of Mukalla) remains in pirate custody (WMBD Radio)."
+        },
+        {
+          "indicator": "Macro-Logistics & Regional Drivers",
+          "signal_level": "MEDIUM",
+          "signal_label": "Moderate Risk / Adaptive Routing",
+          "detail": "Favorable piracy sea window (~1.5-meter seas and 17-knot winds) projected by JMIC from December 2026 through Q1 2027, compounded by Somali piracy networks, elevated fuel prices, and renewed fighting in Yemen since July 2026 (WMBD Radio)."
+        }
+      ]
+    },
+    {
       "timestamp": "2026-12-16T00:03:00+00:00",
       "category": "Geopolitical",
       "title": "Iranian Foreign Minister Abbas Araghchi announced in Accra on December 15 that Tehran has submitted a written \"two-day plan\" to Washington to revive the collapsed Islamabad Memorandum of…",
@@ -621,7 +677,9 @@
           "detail": "Brent drops to $89.81/bbl amid IEA surplus projections and Saudi Aramco OSP price cuts (Bloomberg)."
         }
       ]
-    },
+    }
+  ],
+  "past_1_month": [
     {
       "timestamp": "2026-12-09T04:34:00+00:00",
       "category": "Geopolitical",
@@ -649,9 +707,7 @@
           "detail": "Renewed India–Canada Ministerial Energy Dialogue convenes (ANI News) to expand crude oil, LNG, LPG, and refined product trade, upstream Samudra Manthan exploration, and critical minerals/green hydrogen ahead of PM Modi's visit targeting C$70B trade by 2030 (Policy Magazine)."
         }
       ]
-    }
-  ],
-  "past_1_month": [
+    },
     {
       "timestamp": "2026-12-08T16:34:00+00:00",
       "category": "Geopolitical",
