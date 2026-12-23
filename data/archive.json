@@ -621,7 +621,9 @@
           "detail": "Iraq’s oil exports climb to 3.6 million barrels per day (bpd) as of late November as Baghdad lobbies OPEC for higher production capacity and quota baselines; Saudi crude price discounts and shorter shipping distances further lift Indian Gulf crude intakes (NewzTodays)."
         }
       ]
-    },
+    }
+  ],
+  "past_1_month": [
     {
       "timestamp": "2026-12-09T08:34:00+00:00",
       "category": "Geopolitical",
@@ -677,9 +679,7 @@
           "detail": "Brent drops to $89.81/bbl amid IEA surplus projections and Saudi Aramco OSP price cuts (Bloomberg)."
         }
       ]
-    }
-  ],
-  "past_1_month": [
+    },
     {
       "timestamp": "2026-12-09T04:34:00+00:00",
       "category": "Geopolitical",
