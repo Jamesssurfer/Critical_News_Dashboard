@@ -782,33 +782,5 @@
         "detail": "Favorable piracy sea window (~1.5-meter seas and 17-knot winds) projected by JMIC from December 2026 through Q1 2027, compounded by Somali piracy networks, elevated fuel prices, and renewed fighting in Yemen since July 2026 (WMBD Radio)."
       }
     ]
-  },
-  {
-    "timestamp": "2026-12-16T00:03:00+00:00",
-    "category": "Geopolitical",
-    "title": "Iranian Foreign Minister Abbas Araghchi announced in Accra on December 15 that Tehran has submitted a written \"two-day plan\" to Washington to revive the collapsed Islamabad Memorandum of…",
-    "impact_level": "HIGH",
-    "summary": "Market read: Oil bullish / XAU long.",
-    "details": "Iranian Foreign Minister Abbas Araghchi announced in Accra on December 15 that Tehran has submitted a written \"two-day plan\" to Washington to revive the collapsed Islamabad Memorandum of Understanding—offering to reopen the Strait of Hormuz and resume talks on day two if the U.S. fulfills its commitments on day one—even as Supreme National Security Council Secretary Major General Mohsen Rezaee warned that Iran will strike any territory used by U.S. or Israeli aircraft to launch attacks against Iran (YouTube).\n\n🔎 Intelligence Deep Dive & Core Developments\n\n🛢️ Middle East Oil & Chokepoint Risk\n\n• Written \"Two-Day Plan\" for Hormuz Reopening: Speaking at a joint press conference in Accra on December 15 alongside Ghanaian Foreign Minister Samuel Okudzeto Ablakwa , Iranian Foreign Minister Abbas Araghchi disclosed that Tehran has delivered a written \"two-day plan\" to Washington aimed at reviving the June 17, 2026 Islamabad Memorandum of Understanding (YouTube). Under the proposed sequence, if the United States implements its commitments on day one, Iran will reopen the Strait of Hormuz and resume negotiations on day two (YouTube).\n\n• Escalatory Strike Warning on Regional Airbases: Simultaneously on December 15, Iranian Supreme National Security Council Secretary Major General Mohsen Rezaee stated on Press TV that Iranian forces will strike any territory utilized by U.S. or Israeli aircraft to launch attacks against Iran, underscoring acute regional escalation risks even as diplomatic proposals circulate (YouTube).\n\n🌐 Sovereign & Diplomatic Friction\n\n• Deadlock Over Blockades & Regional Security Frameworks: The December 15 statements follow Araghchi's December 14 visit to Tripoli—the first by an Iranian foreign minister to Libya in 17 years—where he argued that U.S. sanctions and naval blockades of Persian Gulf and Gulf of Oman ports are doomed to fail and called for a regional security framework excluding foreign forces (YouTube). Both sides continue trading blame over the collapse of the Pakistan-brokered 14-point Islamabad MoU amid ongoing tanker, mine, and drone attrition (YouTube).\n\n💡 Strategic Advice & Market Actions\n\n1. ⚠️ Maintain High-Alert Transit Posture Until Day-One Commitments Are Verified: Maritime operators must keep SEVERE Strait of Hormuz risk controls active and avoid premature unescorted bookings until Washington formally responds to Tehran's two-day proposal and verifies physical mine clearance (YouTube).\n\n2. 📊 Monitor Regional Airspace & Gulf Infrastructure Exposure: Energy and logistics desks operating near U.S. or allied air facilities in the Middle East should factor Maj. Gen. Rezaee's December 15 cross-border strike warning into contingency planning (YouTube).\n\n3. ➡️ Prepare Rapid Chartering & Hedging Pivots for Potential Day-Two Reopening: Commodity traders should establish trigger thresholds for sudden war-risk premium compression and crude price pullbacks in the event Washington accepts Day 1 terms to reopen Hormuz (YouTube).",
-    "table": [
-      {
-        "indicator": "Kinetic & Chokepoint Security",
-        "signal_level": "HIGH",
-        "signal_label": "High Risk / Strike",
-        "detail": "SNSC Secretary Maj. Gen. Mohsen Rezaee warns on Dec 15 that Iran will strike any territory used by U.S. or Israeli aircraft to launch attacks against Iran (YouTube); follows recent Dec 13 IRGC reports of 5 tankers damaged by naval mines and capture of a U.S. MQM-170 drone over southern Qeshm Island (claimed total: 12)."
-      },
-      {
-        "indicator": "Sovereign De-Risking & Trade Shifts",
-        "signal_level": "MEDIUM",
-        "signal_label": "Moderate Risk / Adaptive Routing",
-        "detail": "Foreign Minister Abbas Araghchi unveils written \"two-day plan\" in Accra on Dec 15 alongside Ghanaian FM Samuel Okudzeto Ablakwa to revive the 14-point Islamabad MoU (YouTube): Day 1 U.S. commitment implementation triggers Day 2 Strait of Hormuz reopening and talk resumption."
-      },
-      {
-        "indicator": "Macro-Logistics & Energy Flows",
-        "signal_level": "HIGH",
-        "signal_label": "High Risk / Veto",
-        "detail": "Strait of Hormuz remains restricted amid ongoing U.S. naval blockades of Persian Gulf and Gulf of Oman ports and mutual violation accusations following the collapse of the June 17 Islamabad agreement (YouTube)."
-      }
-    ]
   }
 ]
