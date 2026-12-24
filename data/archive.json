@@ -1,6 +1,34 @@
 {
   "past_2_weeks": [
     {
+      "timestamp": "2026-12-17T05:35:00+00:00",
+      "category": "Geopolitical",
+      "title": "The Dominica-flagged product tanker Lilac (IMO: 9411721), linked to Saudi Arabia's Bakri Group, sank approximately 33 nautical miles (61 km) northeast of Djibouti near the Bab al-Mandeb strait and…",
+      "impact_level": "HIGH",
+      "summary": "Market read: Oil bullish / XAU long.",
+      "details": "The Dominica-flagged product tanker Lilac (IMO: 9411721), linked to Saudi Arabia's Bakri Group, sank approximately 33 nautical miles (61 km) northeast of Djibouti near the Bab al-Mandeb strait and western Gulf of Aden after being struck by an unidentified projectile at 13:37 UTC on December 16—leaving four of its 23 crew members missing and an unspecified number injured while a sailing yacht rescued 19 seafarers (Arab News PK, Argus Media).\n\n🔎 Intelligence Deep Dive & Core Developments\n\n🛢️ Middle East Oil & Chokepoint Risk\n\n• Sinking of Product Tanker Lilac Off Djibouti (UKMTO Warning 250-26): According to Argus Media and Arab News PK, UK Maritime Trade Operations (UKMTO) Warning 250-26 confirmed via a verified source that an unidentified projectile struck a tanker roughly 33 nautical miles northeast of Djibouti in the western Gulf of Aden near the Bab al-Mandeb strait at 13:37 UTC on Wednesday, December 16, causing major structural damage before the vessel sank. Maritime security firms Vanguard Tech and Orbital Risk Intelligence identified the ship as the 2009-built, Dominica-flagged product tanker Lilac (IMO: 9411721), linked to Saudi Arabia's Bakri Group via Tarazona Shipping Company and operated by Dubai-based Red Sea Marine Services. A nearby sailing yacht rescued 19 of the 23 crew members, leaving four seafarers missing and an unspecified number injured while the Djibouti Coast Guard coordinates search-and-rescue operations.\n\n• Attribution Assessment & End of Red Sea Attack Pause: While no group has formally claimed responsibility for the sinking, analysts at Vanguard Tech and Marisks assessed Houthi involvement as likely given the vessel's Saudi ownership links and the Houthis' July 20 declaration targeting Saudi-linked shipping following the collapse of a four-year truce. Per a December 10 Joint Maritime Information Center (JMIC) baseline, the strike marks the first corroborated commercial shipping attack in the Red Sea corridor since August 24, 2026, when the Saudi tanker Amzan was hit off Yanbu.\n\n• Concurrent Gulf Maritime & Missile Incidents: Earlier on December 16 at 09:49 UTC, vessels at Fujairah anchorage in the UAE reported falling debris from unidentified projectiles causing minor damage—classified by UKMTO as \"suspicious activity\"—alongside the 05:55 UTC port-quarter projectile strike 96 nm east of Ras Al Khafji, Saudi Arabia, and uncorroborated IRGC claims of four tankers suffering explosions and fires in the Strait of Hormuz. Concurrently, the Saudi-led coalition reported intercepting a Houthi cruise missile headed toward Riyadh and briefly issued and lifted a civil defense alert for Jazan province.\n\n📊 Global Capacity & Freight Index Realignment\n\n• Multi-Corridor Chokepoint Strain: At his year-end press conference in New York on December 16, UN Secretary-General António Guterres warned that compounding maritime disruptions across the Bab al-Mandeb strait, Strait of Hormuz, and Black Sea are driving global economic pressures, while UKMTO advised all commercial vessels transiting the Bab al-Mandeb and Gulf of Aden approaches to exercise heightened caution and report suspicious activity during ongoing investigations (Argus Media).\n\n💡 Strategic Advice & Market Actions\n\n1. ⚠️ Enforce Maximum Anti-Projectile & Abandon-Ship Readiness Across Bab al-Mandeb & Gulf of Aden: Commercial operators transiting near Djibouti and the Bab al-Mandeb approaches must immediately elevate security posture, verify embarked armed security and citadel protocols, and audit Saudi-linked ownership or charter ties following the sinking of Lilac (Arab News PK, Argus Media).\n\n2. 📊 Re-Price Red Sea & Suez Return War-Risk Premia Immediately: Charterers and container/tanker lines phasing vessels back through the Red Sea must factor renewed kinetic lethality—breaking a ~114-day attack pause—and falling-debris hazards at Fujairah anchorage into Q1 war-risk insurance and routing models.\n\n3. ➡️ Maintain Strict Navigation & SAR Watch Around Djibouti Approaches: Bridge teams operating in the western Gulf of Aden must monitor Djibouti Coast Guard search-and-rescue advisories, avoid floating wreckage near 33 nm northeast of Djibouti, and report all anomalies directly to UKMTO under Warning 250-26 (Argus Media).",
+      "table": [
+        {
+          "indicator": "Kinetic & Chokepoint Security",
+          "signal_level": "HIGH",
+          "signal_label": "High Risk / Strike",
+          "detail": "Product tanker Lilac (IMO: 9411721) sinks ~33 nm northeast of Djibouti near Bab al-Mandeb (UKMTO Warning 250-26) at 13:37 UTC Dec 16 after a projectile hit; 19 of 23 crew rescued by a sailing yacht, 4 missing, and multiple casualties (Arab News PK)."
+        },
+        {
+          "indicator": "Gulf & Regional Aerial Attrition",
+          "signal_level": "HIGH",
+          "signal_label": "High Risk / Veto",
+          "detail": "Projectiles/debris hit vessels at Fujairah anchorage (UAE) at 09:49 UTC Dec 16 (minor damage, classified \"suspicious activity\"); Saudi-led coalition intercepts Houthi cruise missile aimed at Riyadh alongside brief civil defense alert in Jazan; IRGC claims 4 tankers suffered blasts/fires in Strait of Hormuz."
+        },
+        {
+          "indicator": "Macro-Logistics & Capacity",
+          "signal_level": "MEDIUM",
+          "signal_label": "Moderate Risk / Adaptive Routing",
+          "detail": "Breaks a ~114-day pause in confirmed Red Sea commercial ship attacks (since the Aug 24 strike on Saudi tanker Amzan off Yanbu); UN Secretary-General António Guterres warns that simultaneous disruptions in Bab al-Mandeb, Strait of Hormuz, and Black Sea fuel global economic pressures."
+        }
+      ]
+    },
+    {
       "timestamp": "2026-12-17T00:34:00+00:00",
       "category": "Geopolitical",
       "title": "India and the European Union formally signed their landmark Free Trade Agreement (IEU-CEPA / FTA) in Brussels on December 16—completing a rapid five-day trade \"hat-trick\" following the conclusion of…",
@@ -631,7 +659,9 @@
       "summary": "Market read: Oil bullish / XAU long.",
       "details": "Global port congestion has climbed back near pandemic highs—tying up 3.56 million TEU, or 10.2% of the world's containership fleet, as overlapping Suez Canal returns and Cape diversions create severe vessel bunching—even as carriers brace for a sharp 2027 vessel glut and Indian Prime Minister Narendra Modi prepares for December 11–12 trade talks in Canada.\n\nAccording to Splash247, average vessel waiting times have nearly doubled compared to 2019, while total port dwell time has risen 31%. Simultaneously, Economic Times highlights warnings from Clarksons that a 9.6% fleet expansion next year will pressure carrier profits as over 300 boxships return to Red Sea routes, and ANI News confirms final preparations for this week's Ottawa talks on the India–Canada CEPA.\n\n🔎 Intelligence Deep Dive & Core Developments\n\n📊 Global Capacity & Freight Index Realignment\n\n• Regional Port Bottlenecks: Splash247 reports North Asia holds roughly 34% of global congestion and Southeast Asia accounts for 11%, with waits at Malaysia's Tanjung Pelepas averaging 4.5 days. Everstream Analytics data shows acute delays across African hubs—averaging 8.7 days at Dar es Salaam, 8 days at Durban, and 6.9 days at Beira—while northern European ports face simultaneous arrivals from Suez Canal and Cape of Good Hope routes.\n\n• Structural Infrastructure Gap & 2027 Oversupply: Clarksons Research and Drewry warn that port handling capacity grew only 21% since 2019 against 28% cargo growth, with just one in ten ports expanding even as newbuilds average 20% longer hulls (Splash247). Meanwhile, Economic Times notes over 300 containerships have resumed Red Sea transits, accelerating a projected 2027 oversupply wave that leaves spot-heavy Asian lines like Evergreen, Wan Hai, and HMM most exposed.\n\n🌐 Sovereign & Diplomatic Friction\n\n• Ottawa Bilateral Summit Countdown: Ahead of Friday's Toronto diaspora event and Saturday's Ottawa talks with Canadian Prime Minister Mark Carney, both sides are finalizing CEPA terms alongside cooperation in energy, artificial intelligence, critical minerals, and defense (ANI News; Economic Times).\n\n💡 Strategic Advice & Market Actions\n\n1. ⚠️ Add 5–9 Day Buffer Windows for African & European Port Calls: Supply chain planners routing cargo through Durban, Dar es Salaam, Beira, Tanjung Pelepas, or northern European hubs must account for near-pandemic berth queues (Splash247).\n\n2. 📊 Keep 2027 Container Contracts Flexible: Procurement teams should favor short-term or index-linked ocean rates to capture expected 2027 freight deflation as newbuilds deliver and Red Sea capacity returns (Economic Times).\n\n3. ➡️ Track Dec 12 Ottawa Outcomes for Sectoral Tariff Shifts: Trade compliance teams should monitor Saturday's summit readout for finalized CEPA schedules across energy, defense, and technology (ANI News).",
       "table": []
-    },
+    }
+  ],
+  "past_1_month": [
     {
       "timestamp": "2026-12-10T11:24:00+00:00",
       "category": "Geopolitical",
@@ -659,9 +689,7 @@
           "detail": "US Energy Advisory Board member John Addison urges reluctant shipowners to sell tankers to national oil companies or risk-tolerant operators (Hindustan Times); US Treasury projects 25% Iranian GDP contraction (Mar 2026–Mar 2027) and targets offshore intermediaries over the next 100 days."
         }
       ]
-    }
-  ],
-  "past_1_month": [
+    },
     {
       "timestamp": "2026-12-10T04:34:00+00:00",
       "category": "Geopolitical",
@@ -2271,7 +2299,9 @@
           "detail": "Indonesian Cabinet Secretariat and European Commission confirm the IEU-CEPA and Investment Protection Agreement signed in Brussels, cutting 90.4% of Indonesian and 98.5% of EU tariff lines to zero on Day 1 (€600M/yr duty savings)."
         }
       ]
-    },
+    }
+  ],
+  "past_3_months": [
     {
       "timestamp": "2026-11-24T10:37:00+00:00",
       "category": "Geopolitical",
@@ -2305,9 +2335,7 @@
           "detail": "FM Abbas Araghchi vows the Hormuz blockade continues despite Qatari envoy Ali Al-Thawadi's visit to Tehran and Omani talks; U.S. House Democratic Leader Hakeem Jeffries threatens impeachment over Defense Secretary Pete Hegseth, while Pakistan and Turkey warn of broader economic fallout."
         }
       ]
-    }
-  ],
-  "past_3_months": [
+    },
     {
       "timestamp": "2026-11-23T21:32:00+00:00",
       "category": "Geopolitical",
