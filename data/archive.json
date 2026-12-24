@@ -1,6 +1,62 @@
 {
   "past_2_weeks": [
     {
+      "timestamp": "2026-12-17T20:34:00+00:00",
+      "category": "Geopolitical",
+      "title": "Container carrier MSC is ending its direct UK-to-U.S. box shipping connection by replacing the Felixstowe call on its Mexico Gulf Express service with Le Havre—starting with the arrival of the Conti…",
+      "impact_level": "HIGH",
+      "summary": "Market read: Oil bullish / XAU long.",
+      "details": "Container carrier MSC is ending its direct UK-to-U.S. box shipping connection by replacing the Felixstowe call on its Mexico Gulf Express service with Le Havre—starting with the arrival of the Conti Makulu—while World Container Index (WCI) spot rates on the Rotterdam–New York leg remain elevated above $3,000 per 40ft container since July (The Loadstar).\n\n🔎 Intelligence Deep Dive & Core Developments\n\n📊 Global Capacity & Freight Index Realignment\n\n• MSC Ends Direct UK–U.S. Container Service: Reported on December 17 by The Loadstar, Mediterranean Shipping Company (MSC) is dropping Felixstowe from its Mexico Gulf Express service in favor of Le Havre—beginning with the sailing of the Conti Makulu—thereby eliminating its direct UK–U.S. container connection and forcing UK transatlantic shippers onto continental transshipment or alternative loops.\n\n• Transatlantic Spot Rates & 200M TEU Volume Milestone: Alongside MSC's network adjustment, The Loadstar notes that World Container Index (WCI) spot rates on the Rotterdam–New York corridor have remained above $3,000 per 40ft container since July amid shifting North Europe–North America capacity. Concurrently, WorldCargo News reports that record October volumes have put global container trade on track to reach 200 million TEU, even as Air Cargo Week flags a tougher economic backdrop for airfreight growth and SAFETY4SEA details Veson Nautical's findings on geopolitical disruption driving 2026 shipping market shifts.\n\n🌐 Sovereign & Diplomatic Friction\n\n• Post-Pact Export & Investment Realignment: Following the recent conclusion of talks on the India–U.S. interim trade pact, Deloitte analysis cited by Business Standard indicates the agreement is poised to unlock significant bilateral export and investment inflows, reinforcing India's broader multi-deal trade strategy across key global partners (CSEWhy).\n\n💡 Strategic Advice & Market Actions\n\n1. ⚠️ Reroute UK–U.S. Container Cargo & Factor Le Havre Transshipment Lead Times: UK exporters and importers utilizing MSC's Mexico Gulf Express must immediately adjust transatlantic sailing schedules and feeder contingencies ahead of the Conti Makulu port switch from Felixstowe to Le Havre (The Loadstar).",
+      "table": [
+        {
+          "indicator": "Macro-Logistics & Capacity",
+          "signal_level": "HIGH",
+          "signal_label": "High Risk / Strike",
+          "detail": "MSC replaces Felixstowe with Le Havre on its Mexico Gulf Express service, severing its direct UK–U.S. box shipping link starting with the Conti Makulu; WCI Rotterdam–New York spot rates hold above $3,000/FEU since July amid North Europe–North America capacity shifts (The Loadstar)."
+        },
+        {
+          "indicator": "Global Freight & Air Cargo",
+          "signal_level": "MEDIUM",
+          "signal_label": "Moderate Risk / Adaptive Routing",
+          "detail": "Global container trade tracks toward 200M TEU following a record October (WorldCargo News), while air cargo growth faces a tougher economic environment (Air Cargo Week) and Veson Nautical highlights geopolitical disruption reshaping 2026 shipping markets (SAFETY4SEA)."
+        },
+        {
+          "indicator": "Sovereign De-Risking & Trade Shifts",
+          "signal_level": "MEDIUM",
+          "signal_label": "Moderate Risk / Escort",
+          "detail": "Deloitte assesses the India–U.S. trade pact will open major export and investment opportunities (Business Standard), capping India's broader multi-deal trade expansion across the U.S., EU, and Canada (CSEWhy)."
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-17T14:12:00+00:00",
+      "category": "Geopolitical",
+      "title": "The European Parliament formally approved the Indonesia–European Union Comprehensive Economic Partnership Agreement (IEU-CEPA) on Wednesday, December 16, passing the bilateral trade pact by a…",
+      "impact_level": "HIGH",
+      "summary": "Market read: Oil bullish / XAU long.",
+      "details": "The European Parliament formally approved the Indonesia–European Union Comprehensive Economic Partnership Agreement (IEU-CEPA) on Wednesday, December 16, passing the bilateral trade pact by a decisive margin of 471 votes in favor, 91 against, and 80 abstentions (Tirto.id). This parliamentary ratification represents a major sovereign trade breakthrough under your tracked de-risking domain, advancing broad tariff elimination across Indonesia–EU supply chains distinct from the separate India–EU Free Trade Agreement signed in Brussels on the same day.\n\n🔎 Intelligence Deep Dive & Core Developments\n\n🌐 Sovereign & Diplomatic Friction\n\n• European Parliament Ratification Vote (471–91–80): On Wednesday, December 16, 2026, lawmakers in the European Parliament voted 471 in favor, 91 against, and 80 abstentions to approve the Indonesia–European Union Comprehensive Economic Partnership Agreement (IEU-CEPA) (Tirto.id).\n\n• Bilateral Trade Diversification Momentum: The parliamentary vote marks a decisive milestone for Southeast Asian–European trade liberalization, advancing tariff reduction pathways between Indonesia and the 27-nation bloc alongside Brussels' parallel trade-pact signing with India (Tirto.id).\n\n💡 Strategic Advice & Market Actions\n\n1. ⚠️ Audit Indonesia–EU Tariff Schedules & Rules-of-Origin Compliance: Importers and exporters moving goods between Indonesia and European Union member states should map HS-code classifications against IEU-CEPA preferential schedules ahead of final implementation steps (Tirto.id).\n\n2. 📊 Evaluate Southeast Asian Supply-Chain Rebalancing Opportunities: Procurement and manufacturing teams diversifying production footprints across ASEAN should factor preferential EU market access for Indonesian exports into 2027 sourcing models (Tirto.id).\n\n3. ➡️ Track Remaining Ratification & Entry-Into-Force Notices: Trade compliance desks should monitor subsequent Indonesian legislative and EU Council implementation notices to pinpoint the exact effective date for tariff phase-outs (Tirto.id).",
+      "table": [
+        {
+          "indicator": "Sovereign De-Risking & Trade Shifts",
+          "signal_level": "MEDIUM",
+          "signal_label": "Moderate Risk / Adaptive Routing",
+          "detail": "European Parliament approves Indonesia–EU CEPA (IEU-CEPA) on Dec 16 by 471 votes in favor, 91 against, and 80 abstentions (Tirto.id), clearing a major legislative milestone toward bilateral tariff elimination."
+        },
+        {
+          "indicator": "Kinetic & Chokepoint Security",
+          "signal_level": "HIGH",
+          "signal_label": "High Risk / Veto",
+          "detail": "No new confirmed kinetic incidents logged since the Dec 17 5:35 AM alert on the sinking of product tanker Lilac off Djibouti; Strait of Hormuz, Gulf of Oman, and Bab al-Mandeb remain at acute threat posture."
+        },
+        {
+          "indicator": "Macro-Logistics & Capacity",
+          "signal_level": "MEDIUM",
+          "signal_label": "Moderate Risk / Escort",
+          "detail": "No fresh freight index revisions since prior update; global maritime corridors continue operating under elevated war-risk premia and chokepoint rerouting constraints."
+        }
+      ]
+    },
+    {
       "timestamp": "2026-12-17T05:35:00+00:00",
       "category": "Geopolitical",
       "title": "The Dominica-flagged product tanker Lilac (IMO: 9411721), linked to Saudi Arabia's Bakri Group, sank approximately 33 nautical miles (61 km) northeast of Djibouti near the Bab al-Mandeb strait and…",
@@ -650,7 +706,9 @@
           "detail": "India–Canada CEPA countdown enters final hours ahead of Prime Minister Narendra Modi's December 11–12 arrival in Toronto and Ottawa to conclude trade and defense agreements."
         }
       ]
-    },
+    }
+  ],
+  "past_1_month": [
     {
       "timestamp": "2026-12-10T16:34:00+00:00",
       "category": "Geopolitical",
@@ -659,9 +717,7 @@
       "summary": "Market read: Oil bullish / XAU long.",
       "details": "Global port congestion has climbed back near pandemic highs—tying up 3.56 million TEU, or 10.2% of the world's containership fleet, as overlapping Suez Canal returns and Cape diversions create severe vessel bunching—even as carriers brace for a sharp 2027 vessel glut and Indian Prime Minister Narendra Modi prepares for December 11–12 trade talks in Canada.\n\nAccording to Splash247, average vessel waiting times have nearly doubled compared to 2019, while total port dwell time has risen 31%. Simultaneously, Economic Times highlights warnings from Clarksons that a 9.6% fleet expansion next year will pressure carrier profits as over 300 boxships return to Red Sea routes, and ANI News confirms final preparations for this week's Ottawa talks on the India–Canada CEPA.\n\n🔎 Intelligence Deep Dive & Core Developments\n\n📊 Global Capacity & Freight Index Realignment\n\n• Regional Port Bottlenecks: Splash247 reports North Asia holds roughly 34% of global congestion and Southeast Asia accounts for 11%, with waits at Malaysia's Tanjung Pelepas averaging 4.5 days. Everstream Analytics data shows acute delays across African hubs—averaging 8.7 days at Dar es Salaam, 8 days at Durban, and 6.9 days at Beira—while northern European ports face simultaneous arrivals from Suez Canal and Cape of Good Hope routes.\n\n• Structural Infrastructure Gap & 2027 Oversupply: Clarksons Research and Drewry warn that port handling capacity grew only 21% since 2019 against 28% cargo growth, with just one in ten ports expanding even as newbuilds average 20% longer hulls (Splash247). Meanwhile, Economic Times notes over 300 containerships have resumed Red Sea transits, accelerating a projected 2027 oversupply wave that leaves spot-heavy Asian lines like Evergreen, Wan Hai, and HMM most exposed.\n\n🌐 Sovereign & Diplomatic Friction\n\n• Ottawa Bilateral Summit Countdown: Ahead of Friday's Toronto diaspora event and Saturday's Ottawa talks with Canadian Prime Minister Mark Carney, both sides are finalizing CEPA terms alongside cooperation in energy, artificial intelligence, critical minerals, and defense (ANI News; Economic Times).\n\n💡 Strategic Advice & Market Actions\n\n1. ⚠️ Add 5–9 Day Buffer Windows for African & European Port Calls: Supply chain planners routing cargo through Durban, Dar es Salaam, Beira, Tanjung Pelepas, or northern European hubs must account for near-pandemic berth queues (Splash247).\n\n2. 📊 Keep 2027 Container Contracts Flexible: Procurement teams should favor short-term or index-linked ocean rates to capture expected 2027 freight deflation as newbuilds deliver and Red Sea capacity returns (Economic Times).\n\n3. ➡️ Track Dec 12 Ottawa Outcomes for Sectoral Tariff Shifts: Trade compliance teams should monitor Saturday's summit readout for finalized CEPA schedules across energy, defense, and technology (ANI News).",
       "table": []
-    }
-  ],
-  "past_1_month": [
+    },
     {
       "timestamp": "2026-12-10T11:24:00+00:00",
       "category": "Geopolitical",
@@ -2265,7 +2321,9 @@
           "detail": "The Hindu and Financial Express confirm daily post-Round Six talks bring India–Canada CEPA \"very close\" to finalization by end-2026 toward a $50B bilateral trade target by 2030."
         }
       ]
-    },
+    }
+  ],
+  "past_3_months": [
     {
       "timestamp": "2026-11-24T18:51:00+00:00",
       "category": "Geopolitical",
@@ -2299,9 +2357,7 @@
           "detail": "Indonesian Cabinet Secretariat and European Commission confirm the IEU-CEPA and Investment Protection Agreement signed in Brussels, cutting 90.4% of Indonesian and 98.5% of EU tariff lines to zero on Day 1 (€600M/yr duty savings)."
         }
       ]
-    }
-  ],
-  "past_3_months": [
+    },
     {
       "timestamp": "2026-11-24T10:37:00+00:00",
       "category": "Geopolitical",
@@ -6919,7 +6975,9 @@
           "detail": "Visible commercial transits through Hormuz remain at single digits, forcing major logistics networks to run completely dark with disabled AIS transponders [Reuters Shipping Traffic]."
         }
       ]
-    },
+    }
+  ],
+  "past_6_months": [
     {
       "timestamp": "2026-09-25T17:58:00+00:00",
       "category": "Trade War",
@@ -6975,9 +7033,7 @@
           "detail": "The historic ClarkSea Index freeze at $64,569/day demonstrates that crippling capacity deficits have entirely bled from oil tankers into dry bulk, container, and automotive freight networks."
         }
       ]
-    }
-  ],
-  "past_6_months": [
+    },
     {
       "timestamp": "2026-09-24T23:15:00+00:00",
       "category": "Trade War",
