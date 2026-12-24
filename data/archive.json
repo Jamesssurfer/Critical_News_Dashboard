@@ -687,7 +687,9 @@
           "detail": "Eastern Strait of Hormuz remains under SEVERE threat following Wednesday's Iranian Navy and IRGC reports of mine and ship-to-ship transfer explosions on vessels operating with disabled transponders; Canada to post a liaison officer at the Indian Navy's IFC-IOR to bolster maritime threat sharing (Bloomberg)."
         }
       ]
-    },
+    }
+  ],
+  "past_1_month": [
     {
       "timestamp": "2026-12-10T02:24:00+00:00",
       "category": "Geopolitical",
@@ -696,9 +698,7 @@
       "summary": "Market read: Oil bullish / XAU long.",
       "details": "Kinetic & Chokepoint Security: Iran’s regular navy reported an oil tanker striking a naval mine in the eastern Strait of Hormuz, causing a fire (Anadolu Agency). Separately, the IRGC Navy reported two tankers caught fire following explosions during a ship-to-ship crude transfer east of the strait (Anadolu Agency). Tehran blamed the vessels for disabling navigation systems and reiterated that the strait remains closed, while warning against U.S. security assurances (Anadolu Agency, Anadolu Agency).\n\n• Chokepoint Contagion: Analysis from GIS Reports indicates that tensions in the Strait of Hormuz threaten to spill over into the Strait of Malacca, which handles over $2.4 trillion in annual trade, raising concerns over insurance premiums and Indo-Pacific shipping risks (GIS Reports).\n\n• Trade & Sovereign Policy: The Asia Pacific Foundation of Canada notes that ongoing Canada–India CEPA negotiations target a $50 billion (C$70 billion) trade volume by 2030 alongside energy deals, though structural freight costs and regional crude competition remain challenges (Asia Pacific Foundation of Canada).\n\n💡 Key Recommendations\n\n1. Avoid Dark Transits: Maritime operators should refrain from disabling AIS systems or conducting unauthorized ship-to-ship transfers near the eastern Strait of Hormuz to mitigate mine and kinetic strike risks (Anadolu Agency, Anadolu Agency).\n\n2. Track War-Risk Insurance: Monitor hull and cargo insurance adjustments across both the Persian Gulf and the Strait of Malacca (GIS Reports).\n\n3. Factor Freight Economics: Consider ocean shipping rates and alternative crude suppliers when modeling Canada–India trade flows (Asia Pacific Foundation of Canada).\n\nLet me know if you would like to adjust or pause these updates at any time.",
       "table": []
-    }
-  ],
-  "past_1_month": [
+    },
     {
       "timestamp": "2026-12-10T00:34:00+00:00",
       "category": "Geopolitical",
