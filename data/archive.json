@@ -659,7 +659,9 @@
           "detail": "US Energy Advisory Board member John Addison urges reluctant shipowners to sell tankers to national oil companies or risk-tolerant operators (Hindustan Times); US Treasury projects 25% Iranian GDP contraction (Mar 2026–Mar 2027) and targets offshore intermediaries over the next 100 days."
         }
       ]
-    },
+    }
+  ],
+  "past_1_month": [
     {
       "timestamp": "2026-12-10T04:34:00+00:00",
       "category": "Geopolitical",
@@ -687,9 +689,7 @@
           "detail": "Eastern Strait of Hormuz remains under SEVERE threat following Wednesday's Iranian Navy and IRGC reports of mine and ship-to-ship transfer explosions on vessels operating with disabled transponders; Canada to post a liaison officer at the Indian Navy's IFC-IOR to bolster maritime threat sharing (Bloomberg)."
         }
       ]
-    }
-  ],
-  "past_1_month": [
+    },
     {
       "timestamp": "2026-12-10T02:24:00+00:00",
       "category": "Geopolitical",
