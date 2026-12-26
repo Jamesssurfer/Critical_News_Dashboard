@@ -1,6 +1,62 @@
 {
   "past_2_weeks": [
     {
+      "timestamp": "2026-12-19T02:29:00+00:00",
+      "category": "Geopolitical",
+      "title": "UK Maritime Trade Operations (UKMTO) issued a revised advisory on December 18 correcting its earlier sinking report and confirming that the Saudi-linked product tanker Lilac remains afloat and…",
+      "impact_level": "HIGH",
+      "summary": "Market read: Oil bullish / XAU long.",
+      "details": "UK Maritime Trade Operations (UKMTO) issued a revised advisory on December 18 correcting its earlier sinking report and confirming that the Saudi-linked product tanker Lilac remains afloat and burning off Djibouti near the Bab el-Mandeb approaches with two Indian seafarers feared missing (Times Now News, India Today). Concurrently, container lines are piling on fresh Freight All Kinds (FAK) rate hikes and revised peak-season surcharges as accelerating pre-holiday bookings push Drewry's World Container Index (WCI) up 15% week-on-week across Asia–Europe lanes (The Loadstar).\n\n🔎 Intelligence Deep Dive & Core Developments\n\n🛢️ Middle East Oil & Chokepoint Risk\n\n• UKMTO Advisory Revision on Tanker Lilac: In an updated December 18 notice reported by Times Now News and India Today, UKMTO formally corrected its earlier assessment that the Saudi-linked product tanker Lilac had sunk following a projectile strike off Djibouti near the Bab el-Mandeb and Gulf of Aden approaches. Authorities confirmed that the crippled vessel remains afloat and ablaze while search-and-rescue efforts continue for two Indian seafarers feared missing among the crew (Times Now News, India Today).\n\n📊 Global Capacity & Freight Index Realignment\n\n• Compounding Carrier FAK Hikes & Asia–Europe Rate Escalation: According to The Loadstar, accelerating cargo bookings ahead of seasonal factory shutdowns have prompted major ocean carriers to stack additional Freight All Kinds (FAK) rate increases and revised peak-season surcharges onto shippers. The rate push reflects steep 15% week-on-week jumps on Drewry's World Container Index across core European corridors, lifting Shanghai-to-Rotterdam spot benchmarks to $4,869 per 40ft container and Shanghai-to-Genoa rates to $6,670 per 40ft container (The Loadstar).\n\n💡 Strategic Advice & Market Actions\n\n1. ⚠️ Maintain Navigation & Salvage Hazard Watch Near Bab el-Mandeb Approaches: Commercial vessels transiting off Djibouti must maintain wide clearance around the burning, drifting hull of the tanker Lilac and adhere strictly to UKMTO search-and-rescue advisories (Times Now News, India Today).\n\n2. 📊 Update Asia–Europe Landed-Cost Models to $4,869–$6,670/FEU Spot Tiers: Importers and freight procurement desks moving cargo out of Asia into Rotterdam or Genoa must immediately factor newly announced FAK increases and revised peak-season surcharges into Q1 budgets (The Loadstar).\n\n3. ➡️ Secure Remaining Pre-Holiday Vessel Allocations Immediately: Cargo owners should lock in confirmed equipment and space before accelerating bookings trigger further rollovers and surcharge tiers (The Loadstar).",
+      "table": [
+        {
+          "indicator": "Kinetic & Chokepoint Security",
+          "signal_level": "HIGH",
+          "signal_label": "High Risk / Strike",
+          "detail": "UKMTO revises advisory for Saudi-linked tanker Lilac off Djibouti (Times Now News, India Today), correcting earlier sinking reports to confirm the vessel remains afloat and on fire after a projectile hit, with two Indian crew members feared missing."
+        },
+        {
+          "indicator": "Macro-Logistics & Capacity",
+          "signal_level": "HIGH",
+          "signal_label": "High Risk / Veto",
+          "detail": "Ocean carriers announce additional FAK rate hikes and revised peak-season surcharges as bookings accelerate (The Loadstar); Drewry WCI posts 15% week-on-week gains on Asia–North Europe (Shanghai–Rotterdam at $4,869/FEU) and Asia–Mediterranean (Shanghai–Genoa at $6,670/FEU)."
+        },
+        {
+          "indicator": "Sovereign De-Risking & Trade Shifts",
+          "signal_level": "MEDIUM",
+          "signal_label": "Moderate Risk / Adaptive Routing",
+          "detail": "No new treaty or OPEC+ shifts since the Dec 19 12:34 AM update; supply chains remain focused on operationalizing India's trilateral trade frameworks with Canada, the EU, and the United States."
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-19T00:34:00+00:00",
+      "category": "Geopolitical",
+      "title": "Forwarder Zencargo warned on Friday, December 18, that an impending pre-Chinese New Year shipping rush threatens to push already strained global container hubs into severe gridlock—reporting yard…",
+      "impact_level": "HIGH",
+      "summary": "Market read: Oil bullish / XAU long.",
+      "details": "Forwarder Zencargo warned on Friday, December 18, that an impending pre-Chinese New Year shipping rush threatens to push already strained global container hubs into severe gridlock—reporting yard utilization at 98% to 99% in Hamburg, above 100% in Bremerhaven, and 14-day container dwell times across Los Angeles and Long Beach ports, alongside Nike executive warnings over shipment delays (The Loadstar). Concurrently, The Financial Times assessed 2026 as the most dangerous year for global shipping in decades, while Fortune India reports industry body Assocham projects India's combined trade with the U.S., EU, and Canada could surpass $1 trillion by 2030 following this week's triple trade-pact breakthroughs.\n\n🔎 Intelligence Deep Dive & Core Developments\n\n📊 Global Capacity & Freight Index Realignment\n\n• Acute Terminal Utilization & Pre-Lunar New Year Bottlenecks: According to The Loadstar, digital forwarder Zencargo warned that an approaching pre-Chinese New Year cargo surge risks overwhelming major container gateways already operating at maximum capacity—reporting yard utilization at 98% to 99% in Hamburg and above 100% in Bremerhaven, alongside 14-day dwell times at Los Angeles and Long Beach ports. Commercial disruption is already surfacing in corporate earnings and operations, with Nike executives citing port congestion and shipment delays while carriers roll out ongoing service updates (The Loadstar; Kuehne+Nagel).\n\n• Historic Maritime Security Toll & Tanker Cost Spillover: A year-end assessment by The Financial Times underscores that 2026 marks the deadliest and most hazardous year for global commercial shipping in decades, while Yahoo Finance highlights how elevated oil shipping costs are squeezing margins across fuel-intensive industries.\n\n🌐 Sovereign & Diplomatic Friction\n\n• $1 Trillion Trilateral Trade Trajectory & CEPA Impact: Following the conclusion of the India–Canada CEPA, the India–EU FTA, and the interim India–U.S. trade statement, industry chamber Assocham projected that India's combined commerce with the United States, European Union, and Canada could exceed $1 trillion by 2030 (Fortune India). Meanwhile, Prime Minister Narendra Modi's address on the India–Canada CEPA and detailed sectoral analysis from The Hindu and Business Today underscore the strategic weight of the pact's $250 billion investment commitment in driving bilateral job creation and supply-chain integration.\n\n💡 Strategic Advice & Market Actions\n\n1. ⚠️ Add Two-Week Dwell Buffers for North European & U.S. West Coast Pre-CNY Shipments: Supply chain planners moving goods through Hamburg (98%–99% utilization), Bremerhaven (>100%), or Los Angeles/Long Beach (14-day dwell) must immediately build two-week buffer windows and secure early pre-CNY bookings (The Loadstar).\n\n2. 📊 Audit Carrier Service Rotations & Fuel-Surcharge Pass-Throughs: Logistics procurement desks should review latest carrier service adjustments (Kuehne+Nagel) and hedge fuel-intensive transport exposure against elevated oil shipping costs (Yahoo Finance).\n\n3. ➡️ Align Long-Term Export Capacity With India's $1 Trillion U.S.–EU–Canada Trade Corridor: Corporate strategy teams should position manufacturing and investment pipelines to capture accelerating tariff and capital flows across India's newly concluded trilateral trade frameworks (Fortune India; The Hindu).",
+      "table": [
+        {
+          "indicator": "Macro-Logistics & Capacity",
+          "signal_level": "HIGH",
+          "signal_label": "High Risk / Strike",
+          "detail": "Pre-CNY shipping rush threatens severe port congestion (The Loadstar): Zencargo logs yard utilization at 98%–99% at Hamburg, >100% at Bremerhaven, and 14-day dwell times at Los Angeles and Long Beach, alongside Nike executive warnings over shipment delays and carrier service adjustments (Kuehne+Nagel)."
+        },
+        {
+          "indicator": "Kinetic & Chokepoint Security",
+          "signal_level": "HIGH",
+          "signal_label": "High Risk / Veto",
+          "detail": "2026 assessed as the most dangerous year for global shipping in decades (The Financial Times), while surging oil shipping costs continue pressuring fuel-intensive businesses (Yahoo Finance)."
+        },
+        {
+          "indicator": "Sovereign De-Risking & Trade Shifts",
+          "signal_level": "MEDIUM",
+          "signal_label": "Moderate Risk / Adaptive Routing",
+          "detail": "Assocham projects India's trade with the U.S., EU, and Canada could cross $1 trillion by 2030 (Fortune India), reinforced by Prime Minister Narendra Modi's remarks on the India–Canada CEPA (YouTube, [The Hindu](thehindu.com \"How significant is the India-Canada CEPA"
+        }
+      ]
+    },
+    {
       "timestamp": "2026-12-18T20:34:00+00:00",
       "category": "Geopolitical",
       "title": "Indian Commerce and Industry Minister Piyush Goyal announced on Friday, December 18, that Canada has committed US$250 billion in foreign direct investment in India over the next 15 years under the…",
@@ -632,7 +688,9 @@
           "detail": "US Treasury officials meet Greek shipping and government representatives parallel to the London forum amid escalated sanctions under Operation Economic Outcast (Crisis Monitor), which has blocked the equivalent of $35B in Iranian oil exports."
         }
       ]
-    },
+    }
+  ],
+  "past_1_month": [
     {
       "timestamp": "2026-12-12T01:22:00+00:00",
       "category": "Geopolitical",
@@ -669,9 +727,7 @@
       "summary": "Market read: Oil bullish / XAU long.",
       "details": "Iran's Strait Authority announced a 24-month Strait of Hormuz transit ban starting January 1, 2027, for any ship calling at Israeli ports, compounding Friday reports of two tankers striking mines and a third U.S. underwater drone seizure claim. [1] , [2]\n\nAccording to The Defense Post, this new rule extends restrictions to third-country vessels based on port history while maintaining bans on Israeli-linked ownership or charters. Simultaneously, Tehran Times detailed IRGC Navy claims of capturing a REMUS 600 submersible and downing a drone, alongside reported mine fires near Ghannam Island and the eastern strait. Meanwhile, 9DASHLINE notes India and Canada aim to finalize their trade pact by year-end to reach CAD 70 billion by 2030. [1] , [2] , [3]\n\n🔎 Intelligence Deep Dive & Core Developments\n\n🛢️ Middle East Oil & Chokepoint Risk\n\n• Expanded Strait Transit Blacklist: Tehran's maritime body stated via social media that any ship calling at Israeli ports from January 1, 2027, will be barred from Hormuz for two years, adding to standing bans on Israeli-owned, chartered, or bound vessels without detailing enforcement checks.\n\n• Mine Incidents & Submersible Seizure: The IRGC Navy reported two tankers caught fire after hitting mines north of Ghannam Island and in the eastern strait, warning ships against disabling positioning systems. Tehran also claimed capturing another REMUS 600 underwater drone with acoustic gear and San Diego base records. [1] , [2]\n\n📊 Global Capacity & Freight Index Realignment\n\n• Chokepoint Throughput Volatility: Shipping telemetry shows Hormuz transits rose 10.3% to 118 crossings in the week ending December 6 from 107 the week before, yet remained 20.8% below a revised 149-ship benchmark as war-risk rules tighten.\n\n🌐 Sovereign & Diplomatic Friction\n\n• Indo-Pacific Trade Rebalancing: Analysis from 9DASHLINE highlights Ottawa and New Delhi pushing to conclude their CEPA pact by late 2026 to lift bilateral trade from roughly USD 8 billion toward CAD 70 billion (USD 50 billion) by 2030. [1]\n\n💡 Strategic Advice & Market Actions\n\n1. ⚠️ Audit Fleet Port-Call Histories Before January 1: Charterers and operators must screen upcoming Mediterranean and Red Sea port calls against Tehran's 24-month Hormuz exclusion rule to prevent vessel blacklisting. [1]\n\n2. 📊 Keep AIS Transponders Active & Verify Mine-Zone Routing: Vessels moving through the eastern strait and near Ghannam Island should avoid dark transits and stick strictly to vetted lanes. [1] , [2]\n\n3. ➡️ Align Indo-Canadian Supply Chains With Year-End CEPA Milestones: Trade desks should prepare tariff-classification and partner-vetting workflows as Ottawa and New Delhi finalize pact terms. [1]",
       "table": []
-    }
-  ],
-  "past_1_month": [
+    },
     {
       "timestamp": "2026-12-11T21:44:00+00:00",
       "category": "Geopolitical",
