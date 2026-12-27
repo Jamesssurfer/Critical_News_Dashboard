@@ -1,6 +1,62 @@
 {
   "past_2_weeks": [
     {
+      "timestamp": "2026-12-20T20:46:00+00:00",
+      "category": "Geopolitical",
+      "title": "The European Union formally demanded on December 20 that Iran immediately halt all attacks against merchant and commercial vessels following eight maritime incidents in the Strait of Hormuz corridor…",
+      "impact_level": "HIGH",
+      "summary": "Market read: Oil bullish / XAU long.",
+      "details": "The European Union formally demanded on December 20 that Iran immediately halt all attacks against merchant and commercial vessels following eight maritime incidents in the Strait of Hormuz corridor (Demócrata).\n\n🔎 Intelligence Deep Dive & Core Developments\n\n🌐 Sovereign & Diplomatic Friction\n\n• Brussels' Direct Intervention Over Eight Merchant Vessel Incidents: According to Demócrata, the European Union issued a formal statement on Sunday, December 20, urging and demanding that Tehran stop all attacks targeting commercial and merchant shipping after eight maritime security incidents were recorded across the corridor. The diplomatic intervention elevates European pressure on Tehran to preserve freedom of navigation following consecutive strikes, mine claims, and ship-to-ship transfer explosions affecting international vessels (Demócrata).\n\n💡 Strategic Advice & Market Actions\n\n1. ⚠️ Maintain Maximum Chokepoint Vigilance Until Diplomatic Demands Yield Physical De-Escalation: Commercial operators transiting the Strait of Hormuz and Gulf of Oman must keep SEVERE transit protocols active, as Brussels' diplomatic demand has not yet altered operational threat conditions on the water (Demócrata).\n\n2. 📊 Monitor Potential EU Maritime Mission & Sanctions Follow-Through: Sovereign risk and shipping compliance desks should watch for potential European Council follow-up measures—including expanded naval escort coordination or targeted maritime sanctions—if commercial vessel incidents continue (Demócrata).\n\n3. ➡️ Keep War-Risk Insurance & Contingency Routing Active Across EU–Asia Corridors: Logistics planners moving cargo between Europe and Asia should maintain elevated war-risk coverage and schedule buffers while diplomatic pressure builds around the eight recent incidents (Demócrata).",
+      "table": [
+        {
+          "indicator": "Sovereign De-Risking & Trade Shifts",
+          "signal_level": "HIGH",
+          "signal_label": "High Risk / Veto",
+          "detail": "European Union issues formal diplomatic demand on Dec 20 urging Iran to cease attacks on merchant and commercial vessels after eight maritime incidents (Demócrata)."
+        },
+        {
+          "indicator": "Kinetic & Chokepoint Security",
+          "signal_level": "HIGH",
+          "signal_label": "High Risk / Strike",
+          "detail": "No new confirmed kinetic strikes since the Dec 20 2:11 PM update; Brussels' intervention responds directly to the cumulative wave of eight recent merchant-shipping incidents across the Strait of Hormuz and surrounding waters (Demócrata)."
+        },
+        {
+          "indicator": "Macro-Logistics & Capacity",
+          "signal_level": "MEDIUM",
+          "signal_label": "Moderate Risk / Adaptive Routing",
+          "detail": "No fresh freight index revisions logged since prior updates; European maritime and trade corridors remain on high alert amid diplomatic pressure to restore freedom of navigation (Demócrata)."
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-20T14:11:00+00:00",
+      "category": "Geopolitical",
+      "title": "Iran's Islamic Revolutionary Guard Corps (IRGC) Navy reported late on Saturday, December 19, that two additional oil tankers exploded and caught fire in the eastern Strait of Hormuz while conducting…",
+      "impact_level": "HIGH",
+      "summary": "Market read: Oil bullish / XAU long.",
+      "details": "Iran's Islamic Revolutionary Guard Corps (IRGC) Navy reported late on Saturday, December 19, that two additional oil tankers exploded and caught fire in the eastern Strait of Hormuz while conducting ship-to-ship (STS) crude oil transfers—bringing Saturday's cumulative tally to four burning tankers following two earlier morning mine-strike claims (Mehr News Agency, Al Arabiya English).\n\n🔎 Intelligence Deep Dive & Core Developments\n\n🛢️ Middle East Oil & Chokepoint Risk\n\n• Saturday Afternoon Escalation to Four Burning Tankers: According to Mehr News Agency and Al Arabiya English, the IRGC Navy announced on Saturday afternoon/evening, December 19, that two more oil tankers exploded and caught fire in the eastern Strait of Hormuz while carrying out ship-to-ship (STS) crude oil transfers.\n\n• Compounding Chokepoint Attrition: The afternoon explosions double Saturday's reported casualty count in the waterway to four burning tankers, building directly on the IRGC Navy's early-morning December 19 report of two tankers catching fire after striking naval mines north of Oman's Umm al-Ghanam Island and in the eastern strait (Al Arabiya English). Specific vessel names, flag registries, crew status, and independent coalition verification remain pending.\n\n💡 Strategic Advice & Market Actions\n\n1. ⚠️ Halt Ship-to-Ship (STS) Crude Transfers in the Eastern Strait of Hormuz Immediately: Tanker operators and charterers must suspend stationary STS lightering operations inside or near the eastern Strait of Hormuz following Saturday's back-to-back explosions (Mehr News Agency, Al Arabiya English).\n\n2. 📊 Verify Official UKMTO & CENTCOM Incident Confirmations Before Altering Fleet Schedules: Marine risk and operations teams should cross-check incoming UKMTO and coalition naval advisories to confirm vessel identities and channel safety across the eastern strait (Al Arabiya English).\n\n3. ➡️ Factor Heightened Gulf War-Risk Premia & Lifting Delays Into Q1 Crude Hedges: Energy procurement desks should maintain upside price protection and extended delivery buffers as Saturday's four-tanker escalation reinforces chokepoint supply risk (Mehr News Agency).",
+      "table": [
+        {
+          "indicator": "Kinetic & Chokepoint Security",
+          "signal_level": "HIGH",
+          "signal_label": "High Risk / Strike",
+          "detail": "Two additional tankers explode and catch fire in the eastern Strait of Hormuz on Saturday afternoon/evening (Dec 19) during ship-to-ship (STS) crude oil transfers per IRGC Navy (Mehr News Agency, Al Arabiya English), lifting Saturday's total to four tankers ablaze alongside two morning mine-strike reports."
+        },
+        {
+          "indicator": "Macro-Logistics & Capacity",
+          "signal_level": "HIGH",
+          "signal_label": "High Risk / Veto",
+          "detail": "Ship-to-ship (STS) crude transfer operations face acute targeting inside the eastern Strait of Hormuz, compounding multi-week transshipment delays and elevated war-risk hull premia across Gulf energy corridors."
+        },
+        {
+          "indicator": "Sovereign De-Risking & Trade Shifts",
+          "signal_level": "MEDIUM",
+          "signal_label": "Moderate Risk / Escort",
+          "detail": "No new bilateral trade pact or OPEC+ policy shifts logged since the Dec 19 8:34 PM update; regional energy transit remains locked under contested Iranian chokepoint enforcement and coalition naval advisories."
+        }
+      ]
+    },
+    {
       "timestamp": "2026-12-19T20:34:00+00:00",
       "category": "Geopolitical",
       "title": "Container shipping rates from Ho Chi Minh City to Northern Europe jumped by US$909 per 40-foot container over a two-week period as Manila launched a new container exchange facility in Parañaque City…",
@@ -661,7 +717,9 @@
           "detail": "Trump states U.S. is \"getting very close\" on an India–U.S. trade deal as PM Modi arrives in Miami for Dec 14–15 G20 talks alongside a scheduled Vietnam trade agreement signing (The Hindu, DD News); Trump and Xi Jinping to negotiate extending the Jan 10 U.S.–China tariff truce and potential tariff cuts on ~$30B in goods (Goa Chronicle)."
         }
       ]
-    },
+    }
+  ],
+  "past_1_month": [
     {
       "timestamp": "2026-12-13T21:07:00+00:00",
       "category": "Geopolitical",
@@ -689,9 +747,7 @@
           "detail": "Trump confirms bilateral talks with Modi at Miami G20 (Dec 14–15) with senior U.S. officials pointing to a \"good chance\" of announcing \"substantial completion\" of an India–U.S. trade pact alongside a Monday Vietnam trade deal signing (Gulf News, The Straits Times); no announcements expected on China (Jan 10 tariff truce deadline), Canada, or Mexico."
         }
       ]
-    }
-  ],
-  "past_1_month": [
+    },
     {
       "timestamp": "2026-12-13T08:34:00+00:00",
       "category": "Geopolitical",
@@ -6947,7 +7003,9 @@
           "detail": "Clarksons registers confirm global VLCC charter rates hitting $600,000 to $800,000 per day for vessels negotiating escorted passages around the Strait."
         }
       ]
-    },
+    }
+  ],
+  "past_6_months": [
     {
       "timestamp": "2026-09-28T21:02:00+00:00",
       "category": "Trade War",
@@ -7003,9 +7061,7 @@
           "detail": "Kpler telemetry registers Middle East crude exports rebounding to 12.8 million bpd in September as Saudi Arabia continues pushing 7.4 million bpd through Hormuz [Logistics ME Export Rebound]."
         }
       ]
-    }
-  ],
-  "past_6_months": [
+    },
     {
       "timestamp": "2026-09-28T04:07:00+00:00",
       "category": "Trade War",
