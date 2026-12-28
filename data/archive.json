@@ -1,6 +1,34 @@
 {
   "past_2_weeks": [
     {
+      "timestamp": "2026-12-21T00:34:00+00:00",
+      "category": "Geopolitical",
+      "title": "India’s Department of Commerce unveiled specific steel-sector market-access provisions under the concluded India–Canada Comprehensive Economic Partnership Agreement (CEPA) on December 20—confirming…",
+      "impact_level": "HIGH",
+      "summary": "Market read: Oil bullish / XAU long.",
+      "details": "India’s Department of Commerce unveiled specific steel-sector market-access provisions under the concluded India–Canada Comprehensive Economic Partnership Agreement (CEPA) on December 20—confirming India will transition into Canada’s preferential tariff-rate quota pool for steel imports alongside a dedicated Steel Safeguard Mechanism upon entry into force (Dept of Commerce, GoI)—while maritime monitors report that persistent IRGC harassment continues keeping Strait of Hormuz commercial shipping subdued (Gulf News).\n\n🔎 Intelligence Deep Dive & Core Developments\n\n🌐 Sovereign & Diplomatic Friction\n\n• India–Canada CEPA Steel Quota & Safeguard Mechanics: On Sunday, December 20, India's Department of Commerce disclosed technical steel-trade provisions under the newly concluded India–Canada CEPA, confirming that once the agreement enters into force, India will move into Canada's preferential steel quota pool and gain structured protection under a Steel Safeguard Mechanism (Dept of Commerce, GoI). Concurrently, Prime Minister Narendra Modi hailed New Delhi's trilateral trade breakthroughs with the United States, European Union, and Canada as \"agreements of opportunity for India\" (Moneycontrol; Organiser).\n\n🛢️ Middle East Oil & Chokepoint Risk\n\n• Persistent IRGC Harassment & Subdued Hormuz Transits: Maritime security monitoring cited by Gulf News confirms that ongoing harassment by Iran's Islamic Revolutionary Guard Corps (IRGC) continues to suppress commercial vessel transits through the Strait of Hormuz, reinforcing UNCTAD warnings that sustained chokepoint friction is keeping global fertilizer, marine fuel, and freight expenses elevated (UN Trade and Development).\n\n📊 Global Capacity & Freight Index Realignment\n\n• European Last-Mile Parcel Rerouting: In European logistics, The Brussels Times reports that retailers are actively shifting shipments to alternative delivery networks following the collapse of Belgian postal operator bpost, adding last-mile distribution friction during peak year-end fulfillment.\n\n💡 Strategic Advice & Market Actions\n\n1. ⚠️ Prepare Steel Quota & Safeguard Compliance Filings Under India–Canada CEPA: Metals exporters and industrial buyers operating between India and Canada should review tariff-rate quota eligibility and Steel Safeguard Mechanism parameters ahead of formal entry into force (Dept of Commerce, GoI).\n\n2. 📊 Maintain Subdued Hormuz Throughput & Elevated Bunker/Fertilizer Cost Assumptions: Energy, agricultural, and shipping desks must keep elevated freight, fuel, and fertilizer cost buffers active as IRGC harassment keeps Strait of Hormuz transits suppressed (Gulf News; UN Trade and Development).\n\n3. ➡️ Verify Benelux Last-Mile Parcel Contingencies: E-commerce and retail logistics teams moving goods into Belgium should confirm backup carrier allocations following retailers' shift away from bpost (The Brussels Times).",
+      "table": [
+        {
+          "indicator": "Sovereign De-Risking & Trade Shifts",
+          "signal_level": "MEDIUM",
+          "signal_label": "Moderate Risk / Adaptive Routing",
+          "detail": "India’s Dept of Commerce details India–Canada CEPA steel provisions on Dec 20 (Dept of Commerce, GoI): India shifts into Canada’s preferential steel quota pool with Steel Safeguard Mechanism protections once in force; Prime Minister Narendra Modi hails India’s trade deals with the U.S., EU, and Canada as \"agreements of opportunity\" (Moneycontrol)."
+        },
+        {
+          "indicator": "Kinetic & Chokepoint Security",
+          "signal_level": "HIGH",
+          "signal_label": "High Risk / Veto",
+          "detail": "IRGC harassment persists in the Strait of Hormuz, keeping commercial vessel transits subdued per maritime monitoring (Gulf News); follows the EU’s Dec 20 diplomatic demand to halt merchant ship attacks after eight incidents."
+        },
+        {
+          "indicator": "Macro-Logistics & Capacity",
+          "signal_level": "MEDIUM",
+          "signal_label": "Moderate Risk / Escort",
+          "detail": "Retailers switch to alternative parcel delivery options in Belgium following bpost’s collapse (The Brussels Times), while UNCTAD reiterates compounding fertilizer, fuel, and freight cost inflation since Strait of Hormuz disruptions began (UN Trade and Development)."
+        }
+      ]
+    },
+    {
       "timestamp": "2026-12-20T20:46:00+00:00",
       "category": "Geopolitical",
       "title": "The European Union formally demanded on December 20 that Iran immediately halt all attacks against merchant and commercial vessels following eight maritime incidents in the Strait of Hormuz corridor…",
@@ -2245,7 +2273,9 @@
           "detail": "Clarksons Research records Strait of Hormuz crude throughput holding near ~9 million bpd (~80% of normal total Middle Eastern flows) alongside updated monthly conflict-transit and LPG carrier outlooks."
         }
       ]
-    },
+    }
+  ],
+  "past_3_months": [
     {
       "timestamp": "2026-11-28T02:37:00+00:00",
       "category": "Geopolitical",
@@ -2273,9 +2303,7 @@
           "detail": "Bab el-Mandeb and Red Sea corridors remain on high alert following Houthi strikes on Jazan port and drone intercepts over Jeddah Islamic Port and Ras Tanura."
         }
       ]
-    }
-  ],
-  "past_3_months": [
+    },
     {
       "timestamp": "2026-11-27T08:07:00+00:00",
       "category": "Geopolitical",
@@ -6975,7 +7003,9 @@
           "detail": "Clarksons registers confirm global VLCC charter rates hitting $600,000 to $800,000 per day for vessels negotiating escorted passages around the Strait."
         }
       ]
-    },
+    }
+  ],
+  "past_6_months": [
     {
       "timestamp": "2026-09-29T02:10:00+00:00",
       "category": "Trade War",
@@ -7003,9 +7033,7 @@
           "detail": "Clarksons registers confirm global VLCC charter rates hitting $600,000 to $800,000 per day for vessels negotiating escorted passages around the Strait."
         }
       ]
-    }
-  ],
-  "past_6_months": [
+    },
     {
       "timestamp": "2026-09-28T21:02:00+00:00",
       "category": "Trade War",
