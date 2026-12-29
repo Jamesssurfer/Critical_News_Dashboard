@@ -1,6 +1,34 @@
 {
   "past_2_weeks": [
     {
+      "timestamp": "2026-12-22T19:48:00+00:00",
+      "category": "Geopolitical",
+      "title": "An unknown projectile struck the port side of a liquefied natural gas (LNG) tanker seven nautical miles southeast of Khor Fakkan, UAE, at 0630 GMT on Tuesday, December 22—sparking an onboard fire…",
+      "impact_level": "HIGH",
+      "summary": "Market read: Oil bullish / XAU long.",
+      "details": "An unknown projectile struck the port side of a liquefied natural gas (LNG) tanker seven nautical miles southeast of Khor Fakkan, UAE, at 0630 GMT on Tuesday, December 22—sparking an onboard fire that was subsequently extinguished with all crew accounted for—while Iraqi authorities reported a separate unknown projectile targeted an oil tanker at Basra port on Tuesday (QC Intel).\n\n🔎 Intelligence Deep Dive & Core Developments\n\n🛢️ Middle East Oil & Chokepoint Risk\n\n• Gulf of Oman LNG Tanker Strike (Khor Fakkan, UAE): According to QC Intel, UK Maritime Trade Operations (UKMTO) reported that an unknown projectile impacted the port side of an LNG tanker roughly seven nautical miles southeast of Khor Fakkan, UAE, at 0630 GMT on Tuesday, December 22. The strike ignited an onboard blaze that crews successfully extinguished, with all personnel confirmed safe and accounted for (QC Intel).\n\n• Northern Persian Gulf Port Strike (Basra, Iraq): Concurrently on Tuesday, December 22, Iraq's Security Media Cell head Lt. Gen. Saad Maan announced that an unknown projectile targeted an oil tanker inside Basra port (QC Intel), extending direct projectile risk into Iraq's primary southern crude loading hub following Monday's UKMTO-logged strikes 32 nautical miles southeast of Al Faw and 8 nautical miles north of Sohar, Oman.\n\n• Accelerating Attack Tempo & Contested Attribution: Industry assessments and Agence France-Presse (AFP) analysis cited by QC Intel indicate that commercial vessel strikes in the Strait of Hormuz corridor have accelerated to an average of one attack per day since October—a threefold jump from one every three days earlier in the conflict—driven by drone and missile strikes, even as Iran's regular navy and IRGC Navy continue attributing tanker fires to naval mines in restricted zones.\n\n💡 Strategic Advice & Market Actions\n\n1. ⚠️ Enforce Maximum Anchorage & Port-Berth Defense Off Khor Fakkan and Basra: LNG and crude tanker operators staging near Khor Fakkan or loading at Basra port must maintain peak firefighting readiness, active citadel protocols, and continuous radar/visual watch against drone and projectile threats (QC Intel).\n\n2. 📊 Factor One-Per-Day Chokepoint Attack Frequency Into Q1 War-Risk & Charter Budgets: Energy procurement and marine insurance desks must model sustained daily attack attrition across both northern Gulf loading terminals and Gulf of Oman transshipment zones (QC Intel).\n\n3. ➡️ Verify Berth-Side War-Risk Riders for Iraqi Southern Oil Terminals: Charterers lifting Basrah crude grades should confirm that port-call war-risk policies explicitly cover direct projectile impacts while berthed or anchored at Basra (QC Intel).",
+      "table": [
+        {
+          "indicator": "Kinetic & Chokepoint Security",
+          "signal_level": "HIGH",
+          "signal_label": "High Risk / Strike",
+          "detail": "LNG tanker struck on port side 7 nm southeast of Khor Fakkan, UAE at 0630 GMT on Dec 22 per UKMTO (fire extinguished, all crew accounted for); unknown projectile targets an oil tanker in Basra port on Dec 22 per Iraq's Security Media Cell head Lt. Gen. Saad Maan (QC Intel)."
+        },
+        {
+          "indicator": "Macro-Logistics & Capacity",
+          "signal_level": "HIGH",
+          "signal_label": "High Risk / Veto",
+          "detail": "Strait of Hormuz commercial ship attacks average 1 per day since October (up from 1 every three days previously), compounding dual-end loading/transshipment hazards across both Basra export terminals and UAE east-coast anchorages (QC Intel)."
+        },
+        {
+          "indicator": "Sovereign De-Risking & Trade Shifts",
+          "signal_level": "MEDIUM",
+          "signal_label": "Moderate Risk / Escort",
+          "detail": "Attribution remains contested as Iran's navy and IRGC Navy claim fires stem from naval mines in \"prohibited zones\" with disabled navigation systems, whereas industry sources, experts, and AFP analysis attribute the strikes to drones and missiles (QC Intel)."
+        }
+      ]
+    },
+    {
       "timestamp": "2026-12-22T04:34:00+00:00",
       "category": "Geopolitical",
       "title": "The Baltic Exchange’s main dry-bulk sea-freight index snapped a seven-session losing streak on December 21—jumping 2.",
@@ -811,7 +839,9 @@
           "detail": "Strait of Hormuz remains restricted amid ongoing U.S. naval blockades of Persian Gulf and Gulf of Oman ports and mutual violation accusations following the collapse of the June 17 Islamabad agreement (YouTube)."
         }
       ]
-    },
+    }
+  ],
+  "past_1_month": [
     {
       "timestamp": "2026-12-15T20:34:00+00:00",
       "category": "Geopolitical",
@@ -867,9 +897,7 @@
           "detail": "Iranian officials demand written guarantees and seven conditions to reopen Hormuz while rejecting shipping attack blame; U.S. Treasury Secretary Scott Bessent cites intensifying pressure from Operation Economic Outcast alongside the U.S. naval blockade (NieuwsKoerier)."
         }
       ]
-    }
-  ],
-  "past_1_month": [
+    },
     {
       "timestamp": "2026-12-15T09:46:00+00:00",
       "category": "Geopolitical",
@@ -7059,7 +7087,9 @@
           "detail": "Clarksons Research data shows the cross-sector ClarkSea Index holding rigid at its all-time record peak of $64,569 per day, sitting 27% past shipping's historic 2007 boom."
         }
       ]
-    },
+    }
+  ],
+  "past_6_months": [
     {
       "timestamp": "2026-09-30T21:48:00+00:00",
       "category": "Trade War",
@@ -7115,9 +7145,7 @@
           "detail": "Clarksons registries confirm global VLCC spot voyages around Hormuz are holding between $800,000 and $1.5 million per day, inflating the freight tax per barrel to 15%."
         }
       ]
-    }
-  ],
-  "past_6_months": [
+    },
     {
       "timestamp": "2026-09-30T02:23:00+00:00",
       "category": "Trade War",
