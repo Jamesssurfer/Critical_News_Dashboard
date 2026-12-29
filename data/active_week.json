@@ -1106,33 +1106,5 @@
         "detail": "Attribution remains contested as Iran's navy and IRGC Navy claim fires stem from naval mines in \"prohibited zones\" with disabled navigation systems, whereas industry sources, experts, and AFP analysis attribute the strikes to drones and missiles (QC Intel)."
       }
     ]
-  },
-  {
-    "timestamp": "2026-12-22T04:34:00+00:00",
-    "category": "Geopolitical",
-    "title": "The Baltic Exchange’s main dry-bulk sea-freight index snapped a seven-session losing streak on December 21—jumping 2.",
-    "impact_level": "HIGH",
-    "summary": "Market read: Oil bullish / XAU long.",
-    "details": "The Baltic Exchange’s main dry-bulk sea-freight index snapped a seven-session losing streak on December 21—jumping 2.5% to 3,251 points on a 5% surge in Capesize earnings—while CMA CGM announced an updated Inland Emergency Fuel Surcharge (IEFS) for France effective January 4, 2027, and official timelines confirmed India and Canada are targeting formal signing of their concluded CEPA pact in 2027 (Baird Maritime, CMA CGM, Mint).\n\n🔎 Intelligence Deep Dive & Core Developments\n\n📊 Global Capacity & Freight Index Realignment\n\n• Baltic Dry Index Rebound on Capesize Rally: According to Reuters data published by Baird Maritime on December 21, the Baltic Exchange's main sea-freight index snapped a seven-session losing streak, climbing 79 points (+2.5%) to 3,251 points—its highest mark since December 10. The rebound was spearheaded by the Capesize index, which surged 253 points (+5%) to 5,298 points, lifting average daily Capesize earnings by $2,290 to $44,546, alongside rising freight rejection rates tracked across wider cargo markets (Yahoo Finance).\n\n• CMA CGM January 4 French Inland Fuel Surcharges: On December 21, CMA CGM issued an updated Inland Emergency Fuel Surcharge (IEFS) notice applicable across France starting January 4, 2027, layering +8% on truck-only haulage, +3% on combined rail/truck moves, and +7.5% on barge or barge/truck intermodal legs atop contractual inland rates.\n\n🛢️ Middle East Oil & Chokepoint Risk\n\n• Sustained Chokepoint & Airspace Friction: Regional dispatches continue tracking persistent maritime and aerial hostilities, including UK maritime agency reporting of an unidentified projectile strike off Oman's coast (US Muslims), Iranian state media reports claiming another U.S. drone was shot down (Dawn), and U.S. Secretary of State Marco Rubio reiterating that Washington is not close to resolving the conflict as Strait of Hormuz attacks continue (PrimeXBT).\n\n🌐 Sovereign & Diplomatic Friction\n\n• 2027 Signing Target for Concluded India–Canada CEPA: Following the December 12 conclusion of negotiations, official updates highlighted by Mint and Mint Facebook confirm that both New Delhi and Ottawa are targeting formal signing of the India–Canada Comprehensive Economic Partnership Agreement (CEPA) in 2027.\n\n💡 Strategic Advice & Market Actions\n\n1. ⚠️ Factor CMA CGM's January 4 French Inland Fuel Surcharges Into Q1 European Door-to-Door Budgets: Shippers and forwarders moving cargo through French ports must immediately incorporate +3% to +8% intermodal fuel surcharges effective January 4, 2027, into landed-cost models (CMA CGM).\n\n2. 📊 Monitor Capesize Rate Momentum & Rising Freight Rejection Rates: Dry-bulk charterers and cargo owners should watch for renewed upward pressure on iron-ore and coal freight benchmarks as Capesize earnings rebound to $44,546/day (Baird Maritime) and carrier tender rejections climb (Yahoo Finance).\n\n3. ➡️ Maintain Active Chokepoint Risk Controls & Align CEPA Rollout Timelines With 2027 Signing: Maritime operators must keep SEVERE transit protocols active off Oman and in Hormuz (US Muslims, PrimeXBT), while trade compliance teams schedule India–Canada tariff implementation for 2027 (Mint).",
-    "table": [
-      {
-        "indicator": "Macro-Logistics & Capacity",
-        "signal_level": "HIGH",
-        "signal_label": "High Risk / Strike",
-        "detail": "Baltic Dry Index (BDI) surges +79 points (+2.5%) to 3,251 points on Dec 21—its highest since Dec 10—driven by a +253-point (+5%) jump in the Capesize index to 5,298 points (average daily earnings up $2,290 to $44,546) (Baird Maritime); CMA CGM updates France Inland Emergency Fuel Surcharge (IEFS) effective Jan 4, 2027 (+8% truck only, +3% combined rail/truck, +7.5% barge or barge/truck) (CMA CGM); freight rejection rates surge (Yahoo Finance)."
-      },
-      {
-        "indicator": "Kinetic & Chokepoint Security",
-        "signal_level": "HIGH",
-        "signal_label": "High Risk / Veto",
-        "detail": "Continued maritime and aerial attrition across the Gulf and Red Sea corridors: projectile strike off Oman's coast (US Muslims), Iranian military claim of downing another U.S. drone (Dawn), and U.S. Secretary of State Marco Rubio reiterating Washington is not close to resolving the Iran war as Hormuz attacks persist (PrimeXBT)."
-      },
-      {
-        "indicator": "Sovereign De-Risking & Trade Shifts",
-        "signal_level": "MEDIUM",
-        "signal_label": "Moderate Risk / Adaptive Routing",
-        "detail": "India and Canada target formal signing of their concluded CEPA agreement in 2027 following the Dec 12 conclusion of negotiations (Mint, Mint Facebook)."
-      }
-    ]
   }
 ]

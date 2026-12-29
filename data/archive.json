@@ -1,6 +1,34 @@
 {
   "past_2_weeks": [
     {
+      "timestamp": "2026-12-22T04:34:00+00:00",
+      "category": "Geopolitical",
+      "title": "The Baltic Exchange’s main dry-bulk sea-freight index snapped a seven-session losing streak on December 21—jumping 2.",
+      "impact_level": "HIGH",
+      "summary": "Market read: Oil bullish / XAU long.",
+      "details": "The Baltic Exchange’s main dry-bulk sea-freight index snapped a seven-session losing streak on December 21—jumping 2.5% to 3,251 points on a 5% surge in Capesize earnings—while CMA CGM announced an updated Inland Emergency Fuel Surcharge (IEFS) for France effective January 4, 2027, and official timelines confirmed India and Canada are targeting formal signing of their concluded CEPA pact in 2027 (Baird Maritime, CMA CGM, Mint).\n\n🔎 Intelligence Deep Dive & Core Developments\n\n📊 Global Capacity & Freight Index Realignment\n\n• Baltic Dry Index Rebound on Capesize Rally: According to Reuters data published by Baird Maritime on December 21, the Baltic Exchange's main sea-freight index snapped a seven-session losing streak, climbing 79 points (+2.5%) to 3,251 points—its highest mark since December 10. The rebound was spearheaded by the Capesize index, which surged 253 points (+5%) to 5,298 points, lifting average daily Capesize earnings by $2,290 to $44,546, alongside rising freight rejection rates tracked across wider cargo markets (Yahoo Finance).\n\n• CMA CGM January 4 French Inland Fuel Surcharges: On December 21, CMA CGM issued an updated Inland Emergency Fuel Surcharge (IEFS) notice applicable across France starting January 4, 2027, layering +8% on truck-only haulage, +3% on combined rail/truck moves, and +7.5% on barge or barge/truck intermodal legs atop contractual inland rates.\n\n🛢️ Middle East Oil & Chokepoint Risk\n\n• Sustained Chokepoint & Airspace Friction: Regional dispatches continue tracking persistent maritime and aerial hostilities, including UK maritime agency reporting of an unidentified projectile strike off Oman's coast (US Muslims), Iranian state media reports claiming another U.S. drone was shot down (Dawn), and U.S. Secretary of State Marco Rubio reiterating that Washington is not close to resolving the conflict as Strait of Hormuz attacks continue (PrimeXBT).\n\n🌐 Sovereign & Diplomatic Friction\n\n• 2027 Signing Target for Concluded India–Canada CEPA: Following the December 12 conclusion of negotiations, official updates highlighted by Mint and Mint Facebook confirm that both New Delhi and Ottawa are targeting formal signing of the India–Canada Comprehensive Economic Partnership Agreement (CEPA) in 2027.\n\n💡 Strategic Advice & Market Actions\n\n1. ⚠️ Factor CMA CGM's January 4 French Inland Fuel Surcharges Into Q1 European Door-to-Door Budgets: Shippers and forwarders moving cargo through French ports must immediately incorporate +3% to +8% intermodal fuel surcharges effective January 4, 2027, into landed-cost models (CMA CGM).\n\n2. 📊 Monitor Capesize Rate Momentum & Rising Freight Rejection Rates: Dry-bulk charterers and cargo owners should watch for renewed upward pressure on iron-ore and coal freight benchmarks as Capesize earnings rebound to $44,546/day (Baird Maritime) and carrier tender rejections climb (Yahoo Finance).\n\n3. ➡️ Maintain Active Chokepoint Risk Controls & Align CEPA Rollout Timelines With 2027 Signing: Maritime operators must keep SEVERE transit protocols active off Oman and in Hormuz (US Muslims, PrimeXBT), while trade compliance teams schedule India–Canada tariff implementation for 2027 (Mint).",
+      "table": [
+        {
+          "indicator": "Macro-Logistics & Capacity",
+          "signal_level": "HIGH",
+          "signal_label": "High Risk / Strike",
+          "detail": "Baltic Dry Index (BDI) surges +79 points (+2.5%) to 3,251 points on Dec 21—its highest since Dec 10—driven by a +253-point (+5%) jump in the Capesize index to 5,298 points (average daily earnings up $2,290 to $44,546) (Baird Maritime); CMA CGM updates France Inland Emergency Fuel Surcharge (IEFS) effective Jan 4, 2027 (+8% truck only, +3% combined rail/truck, +7.5% barge or barge/truck) (CMA CGM); freight rejection rates surge (Yahoo Finance)."
+        },
+        {
+          "indicator": "Kinetic & Chokepoint Security",
+          "signal_level": "HIGH",
+          "signal_label": "High Risk / Veto",
+          "detail": "Continued maritime and aerial attrition across the Gulf and Red Sea corridors: projectile strike off Oman's coast (US Muslims), Iranian military claim of downing another U.S. drone (Dawn), and U.S. Secretary of State Marco Rubio reiterating Washington is not close to resolving the Iran war as Hormuz attacks persist (PrimeXBT)."
+        },
+        {
+          "indicator": "Sovereign De-Risking & Trade Shifts",
+          "signal_level": "MEDIUM",
+          "signal_label": "Moderate Risk / Adaptive Routing",
+          "detail": "India and Canada target formal signing of their concluded CEPA agreement in 2027 following the Dec 12 conclusion of negotiations (Mint, Mint Facebook)."
+        }
+      ]
+    },
+    {
       "timestamp": "2026-12-21T22:28:00+00:00",
       "category": "Geopolitical",
       "title": "Iran's Army Navy announced on Monday, December 21, that two oil tankers caught fire after striking naval mines in the eastern Strait of Hormuz—accompanied by state television footage showing Islamic…",
@@ -839,7 +867,9 @@
           "detail": "Iranian officials demand written guarantees and seven conditions to reopen Hormuz while rejecting shipping attack blame; U.S. Treasury Secretary Scott Bessent cites intensifying pressure from Operation Economic Outcast alongside the U.S. naval blockade (NieuwsKoerier)."
         }
       ]
-    },
+    }
+  ],
+  "past_1_month": [
     {
       "timestamp": "2026-12-15T09:46:00+00:00",
       "category": "Geopolitical",
@@ -848,9 +878,7 @@
       "summary": "Market read: Oil bullish / XAU long.",
       "details": "India and the United States signed a joint statement at the Miami G20 Summit on December 14 announcing the substantial conclusion of negotiations on an Interim Bilateral Trade Agreement—establishing a 17% baseline U.S. tariff on eligible Indian goods and exempting over 1,850 product categories worth nearly $16 billion—alongside a separate U.S.–Vietnam trade deal signing, while Iran's IRGC reported two more tankers struck sea mines in the Strait of Hormuz without CENTCOM or UKMTO corroboration (The Hindu, Defence Arabia).\n\n🔎 Intelligence Deep Dive & Core Developments\n\n🌐 Sovereign & Diplomatic Friction\n\n• Miami G20 Interim Trade Framework: Signed by Commerce Minister Piyush Goyal and U.S. Trade Representative Jamieson Greer in the presence of Prime Minister Narendra Modi and President Donald Trump, the December 14 joint statement marks substantial progress toward a broader pact without locking in a final treaty signature while Section 301 reviews and final tariff schedules conclude (The Hindu). The 17% U.S. tariff places Indian exporters—including textiles, footwear, and jewelry—at a competitive advantage over rivals such as Vietnam, Indonesia, and Bangladesh, while carving out 1,850+ product lines from extra duties (The Hindu).\n\n🛢️ Middle East Oil & Chokepoint Risk\n\n• Disputed Strait of Hormuz Mine Strikes: While the IRGC announced two new tanker mine explosions on December 15, Defence Arabia notes that CENTCOM and UKMTO have issued no confirming advisories. The discrepancy centers on transit corridors: U.S. naval forces state that primary international lanes remain swept and clear, whereas Tehran links reported blasts to vessels entering restricted coastal zones (Defence Arabia).\n\n📊 Global Capacity & Freight Index Realignment\n\n• Asia–Europe Rate Momentum: According to Drewry, spot rates from Shanghai to Rotterdam rose 6% to $4,244/FEU and Shanghai to Genoa gained 4% to $5,793/FEU as carriers enforce mid-December rate hikes. Drewry warns that vessels returning via the Suez Canal are arriving simultaneously with ships diverted around Africa, worsening berth congestion and likely pushing spot rates higher in the coming weeks (Drewry).\n\n💡 Strategic Advice & Market Actions\n\n1. ⚠️ Reassess Asian Sourcing Allocations Around the 17% India Tariff: Supply-chain and trade compliance teams should model landed-cost savings across the 1,850+ exempt Indian product lines relative to Vietnamese and regional suppliers ahead of formal treaty ratification (The Hindu).\n\n2. 📊 Restrict Persian Gulf Transits Strictly to Coalition-Cleared Lanes: Maritime operators must avoid unvetted coastal waters in the Strait of Hormuz and verify all safety updates directly through UKMTO and CENTCOM channels (Defence Arabia).\n\n3. ➡️ Book Asia–Europe Pre-Lunar New Year Capacity Early: Shippers moving cargo into Rotterdam or Genoa should secure space immediately before carrier blank sailings and European arrival bunching drive further spot increases (Drewry).",
       "table": []
-    }
-  ],
-  "past_1_month": [
+    },
     {
       "timestamp": "2026-12-15T02:09:00+00:00",
       "category": "Geopolitical",
@@ -2345,7 +2373,9 @@
           "detail": "NewsCord Watchdog confirms FM Abbas Araghchi stated \"no new development\" in indirect U.S. talks while keeping Iran's two-day, seven-point strait reopening plan active, alongside Central Bank Governor Abdolnaser Hemmati acknowledging a 45% rial depreciation since April (above 2.93M rials/USD)."
         }
       ]
-    },
+    }
+  ],
+  "past_3_months": [
     {
       "timestamp": "2026-11-29T07:46:00+00:00",
       "category": "Geopolitical",
@@ -2407,9 +2437,7 @@
           "detail": "Times of Islamabad confirms Brent crude prices gained ~3% for the week ending Nov 27–28—snapping a 3-week November losing streak—as CENTCOM maintains thousands of vessels and billions of barrels transiting Hormuz alongside the third carrier strike group, USS Theodore Roosevelt."
         }
       ]
-    }
-  ],
-  "past_3_months": [
+    },
     {
       "timestamp": "2026-11-28T12:05:00+00:00",
       "category": "Geopolitical",
