@@ -1,6 +1,62 @@
 {
   "past_2_weeks": [
     {
+      "timestamp": "2026-12-23T20:33:00+00:00",
+      "category": "Geopolitical",
+      "title": "European benchmark TTF natural gas futures rose as much as 2.",
+      "impact_level": "HIGH",
+      "summary": "Market read: Oil bullish / XAU long.",
+      "details": "European benchmark TTF natural gas futures rose as much as 2.8% to €70.37 per megawatt-hour on Wednesday, December 23, as Strait of Hormuz crude flows slipped to roughly 10.5 million barrels per day in December—down from 11.8 million barrels per day in November—even as wider regional oil exports recovered to about 73% of prewar levels (Hellenic Shipping News).\n\n🔎 Intelligence Deep Dive & Core Developments\n\n📊 Global Capacity & Freight Index Realignment\n\n• European TTF Gas Rally & December Hormuz Flow Contraction: According to Hellenic Shipping News, European benchmark TTF natural gas futures jumped as much as 2.8% to €70.37/MWh on December 23, extending energy-market volatility after Brent crude surged 3.3% to $93.63 a barrel on the afternoon of December 22. Physical shipping telemetry shows direct Strait of Hormuz oil flows declined from 11.8 million barrels per day in November to roughly 10.5 million barrels per day in December, though alternative export routes helped overall regional oil shipments recover to approximately 73% of prewar levels by mid-December (Hellenic Shipping News).\n\n🛢️ Middle East Oil & Chokepoint Risk\n\n• Verified December Maritime Incident Tallies & Vessel Identifications: Updated agency tallies compiled by Hellenic Shipping News place confirmed regional maritime incidents at 175 with 30 seafarer fatalities through December 21 per the International Maritime Organization (IMO), 233 incidents since March 1 per the Joint Maritime Information Center (JMIC), and over 200 vessels totaling 15 million gross tons per Clarksons. On December 22, strikes hit the LNG carrier GasLog Greece (during ship-to-ship operations alongside Diamond) and a cargo vessel off Khor Fakkan, UAE, alongside drone/projectile hits on tankers Trident 9 and Ophelia 1 near Basra, Iraq, and damage to Nakilat's LNG carrier Al Shamal in the Gulf with no injuries (Hellenic Shipping News).\n\n🌐 Sovereign & Diplomatic Friction\n\n• Blockade Attrition, Domestic Iranian Financial Strain & Regional Flashpoints: While Washington's naval blockade continues restricting Iranian seaborne crude loadings, domestic economic pressure inside Iran intensified on December 23 as 18-karat gold climbed near 252 million rials per gram—exceeding the 166-million-rial monthly minimum base wage—amid 3.64 trillion rials in net gold-fund outflows and a parallel dollar rate near 2.867 million rials (Hellenic Shipping News). Separately, competing claims blamed Saudi aircraft or a Houthi ballistic missile for a December 22 strike in Sanaa that killed at least 17 people and wounded 30, while U.S. President Donald Trump and Israeli Prime Minister Gadi Eisenkot were scheduled to meet in Florida (Hellenic Shipping News).\n\n💡 Strategic Advice & Market Actions\n\n1. ⚠️ Hedge Q1 European Natural Gas & Power Exposure Above €70/MWh: Energy procurement desks across Europe should maintain upside protection on TTF gas contracts following Wednesday's 2.8% jump to €70.37/MWh and ongoing LNG carrier targeting across the Persian Gulf and Khor Fakkan (Hellenic Shipping News).\n\n2. 📊 Model December's 1.3M bpd Hormuz Flow Slippage Into Q1 Tanker & Crude Schedules: Refiners and charterers must account for direct Strait of Hormuz throughput dropping from 11.8M bpd to ~10.5M bpd—leaving a 27% overall regional export deficit—when planning Q1 lifting buffers (Hellenic Shipping News).\n\n3. ➡️ Enforce Strict Ship-to-Ship (STS) & Anchorage Security Off Khor Fakkan and Basra: Maritime operators must minimize stationary STS exposure following confirmed strikes on GasLog Greece, Trident 9, and Ophelia 1, while tracking IMO/JMIC casualty updates (Hellenic Shipping News).",
+      "table": [
+        {
+          "indicator": "Macro-Logistics & Capacity",
+          "signal_level": "HIGH",
+          "signal_label": "High Risk / Strike",
+          "detail": "European benchmark TTF gas futures climb up to 2.8% to €70.37/MWh on Dec 23 following a 3.3% Brent crude jump to $93.63/bbl on Dec 22 afternoon; Strait of Hormuz flows slip from 11.8M bpd in November to ~10.5M bpd in December, while regional oil exports hold at ~73% of prewar levels (Hellenic Shipping News)."
+        },
+        {
+          "indicator": "Kinetic & Chokepoint Security",
+          "signal_level": "HIGH",
+          "signal_label": "High Risk / Veto",
+          "detail": "Cumulative maritime toll reaches 175 confirmed IMO incidents and 30 seafarer fatalities as of Dec 21 (233 incidents logged by JMIC since March 1; >200 vessels totaling 15M GT per Clarksons), following Dec 22 strikes off Khor Fakkan (GasLog Greece and cargo ship) and Basra (Trident 9, Ophelia 1), plus damage to LNG carrier Al Shamal (Hellenic Shipping News)."
+        },
+        {
+          "indicator": "Sovereign De-Risking & Trade Shifts",
+          "signal_level": "MEDIUM",
+          "signal_label": "Moderate Risk / Escort",
+          "detail": "U.S. naval blockade continues constraining Iran's seaborne crude exports alongside acute Iranian economic strain (18-karat gold at ~252M rials/gram vs. 166M-rial monthly minimum wage; 3.64T rials net gold-fund outflows; 2.867M rials/USD), while competing accounts blame Saudi aircraft or a Houthi ballistic missile for a Dec 22 Sanaa strike (≥17 killed, 30 wounded) (Hellenic Shipping News)."
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-23T19:50:00+00:00",
+      "category": "Geopolitical",
+      "title": "Iran's Islamic Revolutionary Guard Corps (IRGC) Navy reported on Wednesday, December 23 (between 10:20 UTC and 10:45 UTC / 6:20 PM–6:45 PM SGT), that two oil tankers caught fire following explosions…",
+      "impact_level": "HIGH",
+      "summary": "Market read: Oil bullish / XAU long.",
+      "details": "Iran's Islamic Revolutionary Guard Corps (IRGC) Navy reported on Wednesday, December 23 (between 10:20 UTC and 10:45 UTC / 6:20 PM–6:45 PM SGT), that two oil tankers caught fire following explosions north of Khasab and east of Musandam, Oman, alongside the seizure of a 13th American MQM-170 drone south of Qeshm Island (Yahoo News). Concurrently, QatarEnergy is hedging Strait of Hormuz chokepoint exposure by expanding U.S. liquefied natural gas offtake commitments by an additional 7 to 10 million tonnes per year (Al Jazeera), while Iraq established two investigative commissions following recent tanker strikes (UA.News) and the International Energy Agency (IEA) warned the war's supply shock will cast a \"dark and long shadow\" through 2027 (Dawn).\n\n🔎 Intelligence Deep Dive & Core Developments\n\n🛢️ Middle East Oil & Chokepoint Risk\n\n• Dual Tanker Fires Off Musandam & Drone Seizure (December 23): According to Yahoo News, Iran's Islamic Revolutionary Guard Corps (IRGC) Navy reported between 10:20 UTC and 10:45 UTC on Wednesday, December 23, that two commercial oil tankers caught fire north of Khasab and east of Musandam, Oman , alongside the capture of a 13th American MQM-170 reconnaissance drone south of Qeshm Island. The incidents follow an AFP review of roughly 200 maritime attacks since February 28 that found no evidence of naval mine strikes despite more than 40 IRGC mine claims over three months, while U.S. Central Command (CENTCOM) reported redirecting 174 commercial ships, disabling seven, and allowing 122 humanitarian transits under ongoing naval escorts (Yahoo News).\n\n• Regional Spillover & Iraqi Tanker Probe: Concurrently on December 23, Saudi-led coalition defenses intercepted a Houthi drone launched toward Riyadh amid heavy fighting around Taiz, Yemen, while Baghdad established two dedicated commissions to investigate recent strikes on oil tankers operating in Iraqi waters (UA.News; Yahoo News).\n\n📊 Global Capacity & Freight Index Realignment\n\n• Shuttle-Run Extensions & IEA Long-Shadow Warning: Widening kinetic hazards across Fujairah, UAE, and Sohar, Oman, have pushed ship-to-ship (STS) crude transfer operations toward western Indian hubs—including Kochi (which cut STS fees by 80% on December 1), Kandla, and Mundra—doubling shuttle voyage durations from Ras Tanura from 8 days to 16 days while keeping war-risk insurance premiums at $6 million to $10 million per voyage (Yahoo News). Reinforcing these supply-chain constraints, IEA Executive Director Fatih Birol warned on December 23 that the war's energy shock will cast a \"dark and long shadow\" with intensifying investment and geopolitical consequences through 2027 (Dawn).\n\n🌐 Sovereign & Diplomatic Friction\n\n• QatarEnergy's U.S. LNG Chokepoint Hedge: Analysis from Al Jazeera highlights that as of December 23, QatarEnergy plans to contract an additional 7 to 10 million tonnes per year of U.S. liquefied natural gas—building on up to 7 million tonnes per year agreed with Cheniere and Woodside in October 2026 and leveraging its 70% stake in Texas's Golden Pass export terminal—to insulate customer deliveries against ongoing Strait of Hormuz transit bottlenecks and delays to its North Field South and West expansion phases.\n\n💡 Strategic Advice & Market Actions\n\n1. ⚠️ Enforce Peak Anti-Projectile & Electronic-Warfare Watch Around Musandam and Qeshm: Tanker operators transiting north of Khasab or east of Musandam, Oman, must maintain SEVERE bridge watch, strict coalition escort compliance, and navigation-spoofing safeguards following Wednesday's dual tanker fire reports and drone seizure (Yahoo News).\n\n2. 📊 Model 16-Day Indian STS Shuttle Cycles & $6M–$10M War-Risk Premia Into Q1 Lifting Budgets: Charterers and Asian refiners relocating transshipment operations to Kochi, Kandla, or Mundra must budget doubled Ras Tanura voyage durations alongside sustained 40x pre-war insurance costs (Yahoo News).\n\n3. ➡️ Diversify Forward LNG Offtake Exposure Toward Atlantic Basin Supply: Global gas buyers reliant on Persian Gulf loadings should evaluate U.S. LNG portfolio alternatives as QatarEnergy expands its American supply hedge and North Field South/West phases face shipping-driven delays (Al Jazeera; Dawn).",
+      "table": [
+        {
+          "indicator": "Kinetic & Chokepoint Security",
+          "signal_level": "HIGH",
+          "signal_label": "High Risk / Strike",
+          "detail": "IRGC Navy reports two tankers ablaze on Dec 23 (10:20–10:45 UTC)—north of Khasab and east of Musandam, Oman—alongside the seizure of a 13th U.S. MQM-170 drone south of Qeshm Island (Yahoo News); Saudi-led coalition intercepts Houthi drone toward Riyadh on Dec 23 (Yahoo News)."
+        },
+        {
+          "indicator": "Macro-Logistics & Capacity",
+          "signal_level": "HIGH",
+          "signal_label": "High Risk / Veto",
+          "detail": "Ship-to-ship (STS) transfers relocate to Indian ports (Kochi , Kandla , Mundra ) after widening strikes off Fujairah and Sohar , extending Ras Tanura shuttle runs from 8 to 16 days; war-risk insurance premiums hold at 40x pre-war levels ($6M–$10M/voyage) while Brent crude trades at $83.17–$90/bbl (Yahoo News)."
+        },
+        {
+          "indicator": "Sovereign De-Risking & Trade Shifts",
+          "signal_level": "MEDIUM",
+          "signal_label": "Moderate Risk / Adaptive Routing",
+          "detail": "QatarEnergy plans to contract an additional 7–10M tonnes/year of U.S. LNG (atop up to 7M tonnes/year agreed with Cheniere and Woodside in Oct 2026) to hedge Hormuz reliance (Al Jazeera); Iraq forms two commissions investigating tanker attacks (UA.News)."
+        }
+      ]
+    },
+    {
       "timestamp": "2026-12-23T13:38:00+00:00",
       "category": "Geopolitical",
       "title": "UK Maritime Trade Operations (UKMTO) issued verified Advisory 263-26 following a maritime security incident involving a commercial bulk carrier and military forces off the coast of Sohar, Oman, at…",
@@ -839,7 +895,9 @@
           "detail": "No new confirmed vessel strikes logged since the Dec 16 11:05 PM update on Ras Al Khafji and Iraqi territorial waters; Persian Gulf and Red Sea corridors remain under severe threat posture."
         }
       ]
-    },
+    }
+  ],
+  "past_1_month": [
     {
       "timestamp": "2026-12-16T23:05:00+00:00",
       "category": "Geopolitical",
@@ -895,9 +953,7 @@
           "detail": "Total Strait of Hormuz petroleum product flows sit at ~48% of pre-war volume while Omani port Khasab emerges as a cross-strait triangular smuggling hub (Inkstick Media); Petrobras fixes a Shell-operated VLCC (Brazil–USWC) at $19.8M amid a 3-month low in non-Gulf VLCC rates, while return to ocean services post-Suez threatens air cargo yields (The Loadstar)."
         }
       ]
-    }
-  ],
-  "past_1_month": [
+    },
     {
       "timestamp": "2026-12-16T14:16:00+00:00",
       "category": "Geopolitical",
@@ -6835,7 +6891,9 @@
           "detail": "Daily VLCC charter spot equivalents for premium runs clearing the Gulf hold rigid between $800,000 and $1.5 million a day, completely breaking corporate freight budgets."
         }
       ]
-    },
+    }
+  ],
+  "past_6_months": [
     {
       "timestamp": "2026-10-01T22:31:00+00:00",
       "category": "Trade War",
@@ -7115,9 +7173,7 @@
           "detail": "Tectonic maritime data reveals the ClarkSea cross-sector barometer scales $66,421/day, driven by severe container, bulker, and gas carrier capacity deficits."
         }
       ]
-    }
-  ],
-  "past_6_months": [
+    },
     {
       "timestamp": "2026-10-01T14:38:11.167556+00:00",
       "category": "Trade War",
