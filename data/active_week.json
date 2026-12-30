@@ -176,6 +176,34 @@
     "table": []
   },
   {
+    "timestamp": "2026-12-29T14:40:00+00:00",
+    "category": "Geopolitical",
+    "title": "The U.S. Congress failed to enact the Fiscal Year 2027 National Defense Authorization Act (NDAA) during its December 2026 lame-duck session—breaking a 65-year streak—after the House adjourned in…",
+    "impact_level": "HIGH",
+    "summary": "Market read: Oil bullish / XAU long.",
+    "details": "The U.S. Congress failed to enact the Fiscal Year 2027 National Defense Authorization Act (NDAA) during its December 2026 lame-duck session—breaking a 65-year streak—after the House adjourned in roughly three minutes on December 28 without taking up HR 11244, while a Trump executive order ending critical mineral waivers for China, Russia, Iran, and North Korea takes effect January 1, 2027 (Sunnyside Sun). Concurrently, lawmakers split out the Export Controls Modernization Act of 2026 (passed unanimously by the Senate to tighten semiconductor curbs on China, drawing condemnation from Chinese Foreign Ministry spokesman Guo Jiakun), while incoming Democratic majorities prepare oversight when they take control of both chambers on January 3, 2027 (Sunnyside Sun).\n\n🔎 Intelligence Deep Dive & Core Developments\n\n🛢️ Middle East Oil & Chokepoint Risk\n\n• FY27 NDAA Lapse Over Iran War Restrictions (Washington / Persian Gulf, Dec 28–29 SGT). Legislative deadlock over restrictions on offensive military operations in President Donald Trump's war in Iran (which began February 28, 2026) and White House opposition to those bans stalled the $1.14 trillion to $1.15 trillion Fiscal Year 2027 National Defense Authorization Act—ending a 65-year streak of annual passage since 1961 (Sunnyside Sun). Following failed House votes on December 10 (197–224), December 15 (212–216), and December 16 (205–216), and a failed 56–42 Senate cloture vote on December 20, the House convened on Monday morning, December 28, and adjourned after roughly three minutes without taking up HR 11244 despite recall appeals from Reps. Mike Rogers, Don Bacon, and French Hill (Sunnyside Sun).\n\n• Defense Authorities, Pay Expirations & Jan 3 Oversight Shift (Washington, Dec 28–29 SGT). While a December 12 continuing resolution funds ten unfinished appropriations bills through March 19, 2027 (alongside full-year FY27 funding for the Legislative Branch and Military Construction–Veterans Affairs), the Defense Finance and Accounting Service lists December 31, 2026 as the expiration date for numerous bonus and special-pay authorities, and Rep. Rogers warned NDAA defense funding expires January 3, 2027 (Sunnyside Sun). House Armed Services Committee assessments flagged disruptions to recruitment incentives, $28.5 billion in unexecuted military construction, hospital services, and a roughly $6.35 billion Pentagon request for FY27 special and incentive payments ahead of incoming Democratic majorities taking control of both chambers at noon on January 3, 2027 to launch war oversight (Sunnyside Sun).\n\n📊 Global Capacity & Freight Index Realignment\n\n• Baseline Posture Maintained (Global Freight & Tanker Corridors, Dec 29, 2:40 PM SGT). No new Clarksons, Drewry WCI, Xeneta XSI-C, BDI, or carrier surcharge notices emerged in this cycle; existing Xeneta XSI-C headhaul rate elevations, SOMO port-delivery crude rules, and Persian Gulf anchorage delays remain active.\n\n🌐 Sovereign & Diplomatic Friction\n\n• January 1 Critical Mineral Waiver Cutoff (Washington / Beijing / Moscow / Tehran / Pyongyang, Dec 29 SGT). Heading into the new year, a Trump executive order takes effect on January 1, 2027 ending waivers for critical minerals sourced from China, Russia, Iran, and North Korea unless formal mitigation plans are in place (Sunnyside Sun).\n\n• Standalone China Semiconductor Export Controls (Washington / Beijing, Dec 29 SGT). Following the December 20 Senate NDAA vote, lawmakers separated urgent provisions into standalone bills, including unanimous Senate passage of the Export Controls Modernization Act of 2026—bundling the AI Overwatch, Match, and Chip Security Acts to tighten semiconductor curbs on China—which Chinese Foreign Ministry spokesman Guo Jiakun condemned on Monday (Sunnyside Sun).\n\n💡 Strategic Advice & Market Actions\n\n1. ⚠️ Factor U.S. Defense Authorization Lapse & Jan 3 Oversight Into Gulf Risk Models. Monitor potential operational or congressional war-powers friction after January 3, 2027 as incoming Democratic majorities assume control amid expiring NDAA authorities and ongoing Persian Gulf hostilities (Sunnyside Sun).\n\n2. 📊 Verify Critical Mineral Mitigation Plans Before January 1, 2027. Audit supply chains for any upstream critical mineral inputs originating from China, Russia, Iran, or North Korea to ensure documented mitigation plans are filed ahead of the January 1 waiver cutoff (Sunnyside Sun).\n\n3. ➡️ Maintain Semiconductor Export & Retaliation Buffers. Prepare for stricter enforcement across AI Overwatch, Match, and Chip Security Act provisions alongside potential Chinese diplomatic or trade countermeasures (Sunnyside Sun).",
+    "table": [
+      {
+        "indicator": "Kinetic & Chokepoint Security",
+        "signal_level": "HIGH",
+        "signal_label": "High Risk / Strike",
+        "detail": "U.S. defense authorization lapses Jan 3 amid Iran war deadlock. House adjourned Dec 28 without passing HR 11244 after Iran-war restriction disputes stalled the $1.14T–$1.15T FY27 NDAA, risking $28.5B in military construction (Sunnyside Sun)."
+      },
+      {
+        "indicator": "Macro-Logistics & Capacity",
+        "signal_level": "HIGH",
+        "signal_label": "High Risk / Strike",
+        "detail": "No new freight index or carrier surcharge notices since December 29, 8:59 AM SGT. Elevated posture holds across Xeneta XSI-C headhaul surges, SOMO port-delivery crude terms, and Strait of Hormuz transit restrictions."
+      },
+      {
+        "indicator": "Sovereign De-Risking & Trade Shifts",
+        "signal_level": "MEDIUM",
+        "signal_label": "Moderate Risk / Adaptive Routing",
+        "detail": "Jan 1 U.S. critical mineral waiver cutoff & standalone China chip controls. Executive order ends critical mineral waivers for China, Russia, Iran, and North Korea on Jan 1, 2027, alongside Senate-passed standalone China semiconductor export curbs (Sunnyside Sun)."
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-29T08:59:00+00:00",
     "category": "Geopolitical",
     "title": "U.S. Central Command (CENTCOM) confirmed via an official X update on December 29 at 7:31 AM SGT (December 28 at 23:31 UTC) that U.S. military aircraft used precision munitions on December 28 to…",
