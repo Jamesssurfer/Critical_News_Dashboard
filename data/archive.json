@@ -1,6 +1,34 @@
 {
   "past_2_weeks": [
     {
+      "timestamp": "2026-12-24T04:34:00+00:00",
+      "category": "Geopolitical",
+      "title": "CMA CGM announced a new US$1,000 per TEU Peak Season Surcharge (PSS) on cargo moving from main ports in Asia to Northern European ports effective January 1, 2027 (loading date) until further notice…",
+      "impact_level": "HIGH",
+      "summary": "Market read: Oil bullish / XAU long.",
+      "details": "CMA CGM announced a new US$1,000 per TEU Peak Season Surcharge (PSS) on cargo moving from main ports in Asia to Northern European ports effective January 1, 2027 (loading date) until further notice, applying to contracts and deals with validity exceeding 30 days (CMA CGM). Concurrently, the Baltic Dry Index pulled back from its nearly two-week peak on Panamax and Supramax rate declines (Baird Maritime), while legal and market analyses outlined long-term market-access provisions under the concluded India–Canada CEPA (The Legal 500) alongside critical-mineral negotiations in separate India–Chile trade talks (Mining.com.au).\n\n🔎 Intelligence Deep Dive & Core Developments\n\n📊 Global Capacity & Freight Index Realignment\n\n• CMA CGM's US$1,000/TEU Asia–North Europe Peak Season Surcharge (January 1, 2027): According to an official carrier notice published on its UK portal (CMA CGM), CMA CGM is implementing a new Peak Season Surcharge (PSS) of US$1,000 per TEU on shipments from main ports in Asia to Northern European ports starting January 1, 2027 (based on loading date) until further notice. The surcharge targets agreements and contracts with validity periods exceeding 30 days, compounding pre-Lunar New Year landed-cost pressure across Asia–Europe liner corridors (CMA CGM).\n\n• Baltic Dry Index Retreat From Two-Week Peak: Across dry-bulk shipping, Baird Maritime reports that rate declines in the Panamax and Supramax segments pulled the main Baltic Dry Index (BDI) lower from its nearly two-week high reached earlier this week.\n\n🌐 Sovereign & Diplomatic Friction\n\n• India–Canada CEPA Legal Assessment & India–Chile Critical-Minerals Friction: Legal analysis from The Legal 500 examines how the concluded India–Canada Comprehensive Economic Partnership Agreement (CEPA) is structured to open bilateral markets and broaden institutional partnerships, echoing political readouts highlighting India's back-to-back trade deals with the U.S., Canada, and the EU (BJP Arunachal Pradesh, Instagram). Meanwhile, Mining.com.au reports that critical minerals remain a final sticking point in ongoing trade negotiations between India and Chile.\n\n💡 Strategic Advice & Market Actions\n\n1. ⚠️ Factor CMA CGM's US$1,000/TEU Asia–North Europe Surcharge Into January Loadings: Shippers and freight forwarders moving containers from Asian main ports to Northern Europe under >30-day contracts must account for the US$1,000/TEU PSS effective January 1, 2027 (loading date) or accelerate December sailings where space permits (CMA CGM).\n\n2. 📊 Monitor Mid-Size Dry-Bulk Rate Softening for Tactical Q1 Chartering: Cargo owners utilizing Panamax and Supramax tonnage can leverage the pullback from two-week highs for near-term dry-bulk fixtures (Baird Maritime).\n\n3. ➡️ Track Critical-Mineral Origin & Access Terms Across India's Bilateral Trade Tracks: Industrial supply-chain teams sourcing battery and transition metals should monitor resolution of critical-mineral provisions in India–Chile talks alongside implementation steps for the India–Canada CEPA (Mining.com.au, The Legal 500).",
+      "table": [
+        {
+          "indicator": "Macro-Logistics & Capacity",
+          "signal_level": "HIGH",
+          "signal_label": "High Risk / Strike",
+          "detail": "CMA CGM introduces a US$1,000/TEU Peak Season Surcharge (PSS) from main Asian ports to Northern European ports effective January 1, 2027 (loading date) until further notice on deals exceeding 30-day validity (CMA CGM); Panamax and Supramax rate drops drag the Baltic Dry Index down from its nearly two-week high (Baird Maritime)."
+        },
+        {
+          "indicator": "Sovereign De-Risking & Trade Shifts",
+          "signal_level": "MEDIUM",
+          "signal_label": "Moderate Risk / Adaptive Routing",
+          "detail": "Legal analysis details market-opening provisions of the India–Canada CEPA (The Legal 500) alongside celebratory readouts on India's U.S., Canada, and EU trade deals (BJP Arunachal Pradesh, Instagram); critical minerals emerge as a final hurdle in India–Chile trade talks (Mining.com.au)."
+        },
+        {
+          "indicator": "Kinetic & Chokepoint Security",
+          "signal_level": "HIGH",
+          "signal_label": "High Risk / Veto",
+          "detail": "No new kinetic strikes logged since the Dec 24 1:51 AM update on the CENTCOM blockade tally (175 redirected / 8 disabled) and Persian Gulf LNG tanker projectile strike; Strait of Hormuz and Gulf of Oman corridors remain at SEVERE posture."
+        }
+      ]
+    },
+    {
       "timestamp": "2026-12-24T01:51:00+00:00",
       "category": "Geopolitical",
       "title": "U.S. Central Command (CENTCOM) updated its Iran naval blockade enforcement tally to 175 redirected vessels and eight disabled vessels—following the disabling of the Panama-flagged commercial vessel…",
