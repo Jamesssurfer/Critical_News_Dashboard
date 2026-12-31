@@ -1,6 +1,62 @@
 {
   "past_2_weeks": [
     {
+      "timestamp": "2026-12-24T12:34:00+00:00",
+      "category": "Geopolitical",
+      "title": "Maersk announced on Thursday, December 24, a US$500 per container reduction to its Emergency Contingency Surcharge (B1S) across the Indian Subcontinent to Latin America trade corridor effective…",
+      "impact_level": "HIGH",
+      "summary": "Market read: Oil bullish / XAU long.",
+      "details": "Maersk announced on Thursday, December 24, a US$500 per container reduction to its Emergency Contingency Surcharge (B1S) across the Indian Subcontinent to Latin America trade corridor effective January 1, 2027—revising the tariff schedule previously established on December 3, 2026 (Maritime Gateway, Container Management). Concurrently, market commentary tracked shipping equities following the U.S.–China tariff pause (Yahoo Finance), AI infrastructure demand lifting global trade volumes (The Chosun Ilbo), and year-end trade pact analyses across India's newly concluded agreements (Economic Times Retail, The Indian Sun).\n\n🔎 Intelligence Deep Dive & Core Developments\n\n📊 Global Capacity & Freight Index Realignment\n\n• Maersk's US$500/Container Surcharge Reduction (Indian Subcontinent–Latin America): According to December 24 reports from Maritime Gateway and Container Management, Maersk announced a US$500 per container cut to its B1S Emergency Contingency Surcharge on shipments moving from the Indian Subcontinent to Latin America, taking effect January 1, 2027. The adjustment modifies the tariff schedule originally put in place on December 3, 2026, providing modest cost relief on South-South container lanes even as Asia–North Europe and North America corridors face steep January Peak Season Surcharges.\n\n• AI Infrastructure Demand & Shipping Equity Positioning: Market commentary from The Chosun Ilbo highlights that rapid global AI data-center and infrastructure investment is driving unexpected strength in global trade volumes, while Yahoo Finance notes investor focus on liner and tanker equities adjusting to the U.S.–China tariff pause.\n\n🌐 Sovereign & Diplomatic Friction\n\n• Post-Summit Reviews of India's 2026 Trade Deals: Year-end policy summaries across Economic Times Retail, The Indian Sun, News9Live, and Desi From DC continue assessing the commercial and diplomatic impact of India's concluded agreements with Canada, the European Union, and the United States, reiterating sector-level export projections and market-access pathways for 2027.\n\n💡 Strategic Advice & Market Actions\n\n1. ⚠️ Update Q1 2027 Subcontinent–Latin America Landed-Cost Quotes for Maersk's US$500/Container Cut: Shippers and freight forwarders booking cargo from the Indian Subcontinent to Latin America should verify that carrier invoices reflect the revised January 1, 2027 B1S surcharge reduction (Maritime Gateway, Container Management).\n\n2. 📊 Balance South-South Surcharge Relief Against Steep January Asia–Europe & North America PSS Hikes: Logistics procurement desks must keep separate surcharge models by trade lane, as Latin America relief contrasts sharply with US$1,000–$1,850 January surcharges on European and North American routes.\n\n3. ➡️ Maintain Active Chokepoint Security Protocols Across Persian Gulf & Red Sea Lanes: With no operational de-escalation in the Strait of Hormuz or Gulf of Oman, commercial operators must keep SEVERE transit controls and war-risk buffers in place.",
+      "table": [
+        {
+          "indicator": "Macro-Logistics & Capacity",
+          "signal_level": "MEDIUM",
+          "signal_label": "Moderate Risk / Adaptive Routing",
+          "detail": "Maersk cuts B1S Emergency Contingency Surcharge by US$500 per container on the Indian Subcontinent–Latin America trade corridor effective January 1, 2027, revising its December 3, 2026 tariff schedule (Maritime Gateway, Container Management); AI data-center buildouts bolster global trade flows (The Chosun Ilbo)."
+        },
+        {
+          "indicator": "Kinetic & Chokepoint Security",
+          "signal_level": "HIGH",
+          "signal_label": "High Risk / Veto",
+          "detail": "No new confirmed kinetic strikes or UKMTO/CENTCOM advisories logged since the Dec 24 8:36 AM update; Strait of Hormuz, Gulf of Oman, and Bab el-Mandeb remain under SEVERE threat posture."
+        },
+        {
+          "indicator": "Sovereign De-Risking & Trade Shifts",
+          "signal_level": "MEDIUM",
+          "signal_label": "Moderate Risk / Escort",
+          "detail": "No new bilateral treaty breakthroughs or OPEC+ policy shifts since prior alerts; year-end analyses continue evaluating the India–Canada CEPA and ICRA's US$6.6B export projection (Economic Times Retail, The Indian Sun, News9Live)."
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-24T08:36:00+00:00",
+      "category": "Geopolitical",
+      "title": "CMA CGM announced a revised Inland Emergency Fuel Surcharge (IEFS) of 12% of the transport rate for road haulage in Portugal effective January 4, 2027, as pre-Lunar New Year container demand…",
+      "impact_level": "HIGH",
+      "summary": "Market read: Oil bullish / XAU long.",
+      "details": "CMA CGM announced a revised Inland Emergency Fuel Surcharge (IEFS) of 12% of the transport rate for road haulage in Portugal effective January 4, 2027, as pre-Lunar New Year container demand accelerates freight rate momentum and mounting U.S. enforcement risks weigh on Cuba-bound shipping (CMA CGM Portugal, TradeWinds, Splash247).\n\n🔎 Intelligence Deep Dive & Core Developments\n\n📊 Global Capacity & Freight Index Realignment\n\n• CMA CGM's 12% Portugal Inland Emergency Fuel Surcharge (January 4, 2027): On its Portugal local portal, CMA CGM Portugal published an updated notice setting its Inland Emergency Fuel Surcharge (IEFS) for road transport across Portugal at 12% of the transport rate, taking effect January 4, 2027. The move parallels CMA CGM's January 4 French intermodal fuel surcharge rollout and compounds European door-to-door logistics inflation.\n\n• Pre-Lunar New Year Container Rate Surge & Port Infrastructure Demand: Reporting from TradeWinds confirms that global container freight rates are continuing their sharp upward trajectory as pre-Lunar New Year restocking demand accelerates across major export hubs, while the World Bank Blogs underscore the urgent need for targeted port modernization and smarter infrastructure capital to prevent recurring supply-chain bottlenecks.\n\n🌐 Sovereign & Diplomatic Friction\n\n• U.S. Enforcement Pressure on Cuba-Bound Shipping: Maritime intelligence from Splash247 warns that vessels and operators servicing Cuba-bound trade lanes face escalating U.S. regulatory and sanctions enforcement risks, requiring heightened compliance screening across Caribbean and Atlantic routings.\n\n• India's 18-Pact Trade Architecture & CEPA Business Outreach: Policy reporting from Deccan Herald highlights that India's foreign trade strategy has entered a new expansion phase backed by 18 active trade agreements, complemented by commentary from CNA and India Narrative examining how New Delhi and Ottawa are hedging U.S. tariff exposure. Concurrently, the Consulate General of India, Toronto initiated post-negotiation business outreach to translate the concluded India–Canada CEPA into commercial opportunities.\n\n💡 Strategic Advice & Market Actions\n\n1. ⚠️ Update Iberian Door-to-Door Freight Budgets for CMA CGM's 12% Portugal Fuel Surcharge: Shippers and forwarders moving inland road cargo across Portugal must factor the revised 12% IEFS effective January 4, 2027, into Q1 landed-cost models (CMA CGM Portugal).\n\n2. 📊 Secure Remaining Pre-Lunar New Year Container Allocations Immediately: Cargo owners should finalize Q1 ocean bookings before accelerating pre-holiday demand pushes container spot rates higher (TradeWinds).\n\n3. ➡️ Audit Caribbean Vessel & Cargo Screening Against U.S. Enforcement Directives: Maritime operators and charterers active in the Caribbean Basin must verify enhanced sanctions compliance for any Cuba-linked port calls or cargo (Splash247).",
+      "table": [
+        {
+          "indicator": "Macro-Logistics & Capacity",
+          "signal_level": "HIGH",
+          "signal_label": "High Risk / Strike",
+          "detail": "CMA CGM sets revised Portugal Inland Emergency Fuel Surcharge (IEFS) at 12% of transport rate for road haulage effective January 4, 2027 (CMA CGM Portugal); container freight rates continue surging as pre-Lunar New Year cargo demand gathers pace (TradeWinds); World Bank outlines smarter seaport investment priorities (World Bank Blogs)."
+        },
+        {
+          "indicator": "Sovereign De-Risking & Trade Shifts",
+          "signal_level": "MEDIUM",
+          "signal_label": "Moderate Risk / Adaptive Routing",
+          "detail": "Cuba-bound shipping faces mounting U.S. enforcement risks (Splash247); India's foreign trade policy enters a new phase with 18 active pacts (Deccan Herald), reinforced by diplomatic outreach from the Consulate General of India in Toronto on India–Canada CEPA business opportunities (Consulate General of India, Toronto), middle-power tariff hedging analysis (CNA), and broader strategic commentary (India Narrative)."
+        },
+        {
+          "indicator": "Kinetic & Chokepoint Security",
+          "signal_level": "HIGH",
+          "signal_label": "High Risk / Veto",
+          "detail": "No new confirmed kinetic strikes logged since the Dec 24 1:51 AM update on the CENTCOM blockade tally (175 redirected / 8 disabled) and Persian Gulf LNG tanker projectile strike; Strait of Hormuz, Gulf of Oman, and Bab el-Mandeb remain at SEVERE posture."
+        }
+      ]
+    },
+    {
       "timestamp": "2026-12-24T04:34:00+00:00",
       "category": "Geopolitical",
       "title": "CMA CGM announced a new US$1,000 per TEU Peak Season Surcharge (PSS) on cargo moving from main ports in Asia to Northern European ports effective January 1, 2027 (loading date) until further notice…",
@@ -923,7 +979,9 @@
           "detail": "No fresh freight index revisions since prior update; global maritime corridors continue operating under elevated war-risk premia and chokepoint rerouting constraints."
         }
       ]
-    },
+    }
+  ],
+  "past_1_month": [
     {
       "timestamp": "2026-12-17T05:35:00+00:00",
       "category": "Geopolitical",
@@ -951,9 +1009,7 @@
           "detail": "Breaks a ~114-day pause in confirmed Red Sea commercial ship attacks (since the Aug 24 strike on Saudi tanker Amzan off Yanbu); UN Secretary-General António Guterres warns that simultaneous disruptions in Bab al-Mandeb, Strait of Hormuz, and Black Sea fuel global economic pressures."
         }
       ]
-    }
-  ],
-  "past_1_month": [
+    },
     {
       "timestamp": "2026-12-17T00:34:00+00:00",
       "category": "Geopolitical",
@@ -2591,7 +2647,9 @@
           "detail": "Clarksons Research continues to flag a record Chinese shipyard orderbook exceeding 160 million CGT alongside ongoing Middle East Conflict shipping adjustments."
         }
       ]
-    },
+    }
+  ],
+  "past_3_months": [
     {
       "timestamp": "2026-12-01T12:11:00+00:00",
       "category": "Geopolitical",
@@ -2675,9 +2733,7 @@
           "detail": "Xeneta Shipping Index (XSI®-C) records Far East–US West Coast spot rates at $7,626/FEU against North Europe–US East Coast benchmarks at $2,968/FEU across its eight tracked global corridors."
         }
       ]
-    }
-  ],
-  "past_3_months": [
+    },
     {
       "timestamp": "2026-11-30T10:05:00+00:00",
       "category": "Geopolitical",
