@@ -2653,7 +2653,9 @@
           "detail": "Active mine-warfare attrition targets both inbound and outbound commercial tanker movements across the Strait of Hormuz, compounding severe physical and war-risk transit barriers."
         }
       ]
-    },
+    }
+  ],
+  "past_3_months": [
     {
       "timestamp": "2026-12-02T09:18:00+00:00",
       "category": "Geopolitical",
@@ -2703,9 +2705,7 @@
           "detail": "Newsquawk confirms U.S. Treasury Secretary Scott Bessent reporting the UK collapse of Iran's state-run Bank Sepah under UN/UK sanctions alongside the rial sliding past 3 million/USD (from ~1.15M a year prior), while Sen. Rand Paul criticizes war spending ahead of a December U.S. government shutdown deadline."
         }
       ]
-    }
-  ],
-  "past_3_months": [
+    },
     {
       "timestamp": "2026-12-01T18:58:00+00:00",
       "category": "Geopolitical",
