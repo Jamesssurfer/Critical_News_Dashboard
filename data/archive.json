@@ -1,6 +1,62 @@
 {
   "past_2_weeks": [
     {
+      "timestamp": "2026-12-25T14:16:00+00:00",
+      "category": "Geopolitical",
+      "title": "New maritime intelligence from ChemNet News highlights fresh late-December assessments of the Strait of Hormuz blockade, including a reported tanker fire on December 24, a 3-to-6-month post-clearance…",
+      "impact_level": "HIGH",
+      "summary": "Market read: Oil bullish / XAU long.",
+      "details": "New maritime intelligence from ChemNet News highlights fresh late-December assessments of the Strait of Hormuz blockade, including a reported tanker fire on December 24, a 3-to-6-month post-clearance shipping recovery timeline, and steep 2027 oil and container fleet oversupply projections. War-risk insurance premiums have jumped from roughly 5% to 7% of vessel value (with swings up to 10%) alongside an estimated $2 billion to $3 billion in war and political-violence claims, while UNCTAD warns that higher bunker fuel costs will weigh heavily on developing economies into 2027.\n\n🔎 Intelligence Deep Dive & Core Developments\n\n🛢️ Middle East Oil & Chokepoint Risk\n\n• December 24 Tanker Fire & Cumulative Chokepoint Incident Tallies (Strait of Hormuz / Bab el-Mandeb): Following the Dec 24 tanker fire and at least three prior mine hits near Hormuz, regional incident counts reached 197 according to Press TV/UKMTO, while LIVE-AIS logged 18 incidents through Dec 17 (down from 32 in Nov and 37 in Oct, vs. 15 in Sept). Electronic warfare also severely disrupted navigation, with nearly 978,000 Q1 GPS jamming events recorded globally—98% concentrated in the Gulf. While UNCTAD noted late-Oct to late-Nov transits dropped over 90% year-over-year (and daily averages fell from 123 to 10 between Nov 7 and Dec 4), Kpler data published Dec 21 recorded 7,053 total crossings by 2,259 vessels since Feb 28 (ChemNet News).\n\n• Conflicting Export Estimates & 72-Day Shuttle Workarounds (Sohar / Fujairah / Gulf of Oman): Reported crude flow estimates diverge sharply across trackers—Energy Intelligence put Q4 Mideast exports at 15.3M bpd (2.2M bpd below pre-war levels), Reuters cited ~17M bpd total with Hormuz averaging 9.7M bpd in Dec, and Kpler reported early-Dec shipments averaging ~23M bpd. Traders including Vitol (handling up to 2M bpd of Basrah crude) and Trafigura (lifting products from Bahrain's 415,000-bpd Bapco refinery) have relied on transponder dark-running, shuttle runs, and ship-to-ship transfers at Sohar, Fujairah, and the Gulf of Oman, stretching combined voyage cycles to roughly 72 days (ChemNet News).\n\n📊 Global Capacity & Freight Index Realignment\n\n• War-Risk Insurance Escalation & Elevated Spot Multiples (Middle East Gulf–China): McGill and Partners reported war-risk insurance premiums climbed from ~5% to 7% of vessel value by Dec 18 (with spikes up to 10%), while Howden Re estimated war, terror, and political-violence claims at $2 billion to $3 billion. Although spot freight rates retreated roughly 25% from October highs by mid-December, Signal Ocean data shows Middle East Gulf–China rates remain 12.6 times the 2025 average (ChemNet News).\n\n• 3–6 Month Post-Clearance Recovery Lag & 2027 Fleet Oversupply (Global Container & Tanker Capacity): Former WEF transport lead Wolfgang Lehmacher warned on Dec 23–24 that even after mines and debris are cleared, rebuilding Gulf shipping schedules will take three to six months. Once lanes reopen, carriers face sharp structural overcapacity, with Clarksons projecting 9.6% container fleet growth and BIMCO projecting ~9% growth in 2027 (ChemNet News).\n\n🌐 Sovereign & Diplomatic Friction\n\n• 2027 Oil Surplus Divergence & Sanctions Enforcement (Operation Outcast / IEA / Rystad): As West Texas Intermediate settled near $81/bbl on Dec 24 (pushing US retail diesel below $5/gal for the first time since July), forecasters flagged major 2027 oversupply risks ranging from 2.5M bpd (IEA) to 5M bpd (Rystad Energy). Meanwhile, analysts highlighted ongoing US enforcement under Operation Outcast (launched Aug 24) targeting sanctions and payment networks amid disputed reports of $3 billion paid toward a $10 billion Tehran transit arrangement (ChemNet News).\n\n• UNCTAD 2027 Developing-Economy Headwinds (Global Trade & Fuel Costs): UNCTAD's December 2026 analyses project sustained 2027 macro pressure for developing nations as maritime fuel costs climbed from 1.9% to 3.2% of global import value—and from 2.8% to 4.8% for least developed countries—compounded by worsening commodity terms of trade and elevated borrowing costs (ChemNet News).\n\n💡 Strategic Advice & Market Actions\n\n1. ⚠️ Factor 72-Day Voyage Cycles & Electronic Interference into Gulf Liftings: Account for extended ~72-day shuttle and STS turnaround times via Fujairah and Sohar, and verify non-GPS navigation redundancies given pervasive Gulf GNSS jamming (ChemNet News).\n\n2. 📊 Hedge Against Both Near-Term War-Risk Spikes and 2027 Overcapacity: Budget for 7%–10% war-risk hull premiums and 12.6x Gulf–China freight multiples in Q1 2027, while avoiding long-term fixed-rate container lock-ins ahead of projected 9%–9.6% fleet growth and a 3–6 month post-clearance normalization (ChemNet News).\n\n3. ➡️ Screen Counterparty Payment & Transit Chains: Audit Middle East chartering and commodity counterparties for compliance with U.S. Operation Outcast enforcement rules regarding unauthorized transit tolls or dark-fleet STS transfers (ChemNet News).",
+      "table": [
+        {
+          "indicator": "Kinetic & Chokepoint Security",
+          "signal_level": "HIGH",
+          "signal_label": "High Risk / Strike",
+          "detail": "December 24 tanker fire & Gulf mine/incident tallies: Another tanker fire was reported on Dec 24 near Hormuz alongside at least three prior mine hits; regional incidents reached 197 (Press TV/UKMTO), while LIVE-AIS tracked 18 incidents by Dec 17 following 32 in Nov and 37 in Oct, plus 978,000 Q1 GPS jamming events (98% in the Gulf) per ChemNet News."
+        },
+        {
+          "indicator": "Macro-Logistics & Capacity",
+          "signal_level": "HIGH",
+          "signal_label": "High Risk / Strike",
+          "detail": "7% war-risk rates, 72-day shuttle cycles & 3–6 month rebuild lag: War-risk premiums rose from ~5% to 7% by Dec 18 (swings up to 10%; $2B–$3B Howden Re claims), Middle East Gulf–China freight remains 12.6x the 2025 average despite a 25% pullback from Oct highs, and post-clearance service recovery is projected at 3–6 months amid ~9%–9.6% 2027 container fleet growth per ChemNet News."
+        },
+        {
+          "indicator": "Sovereign De-Risking & Trade Shifts",
+          "signal_level": "MEDIUM",
+          "signal_label": "Moderate Risk / Adaptive Routing",
+          "detail": "2027 oil surplus forecasts & UNCTAD developing-economy drag: 2027 global oil surplus estimates range from 2.5M bpd (IEA) to 5M bpd (Rystad Energy) as WTI settled near $81/bbl on Dec 24; global ship fuel costs rose from 1.9% to 3.2% of import value (2.8% to 4.8% for LDCs), alongside US Operation Outcast sanctions enforcement per ChemNet News."
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-25T12:34:00+00:00",
+      "category": "Geopolitical",
+      "title": "Asia–Europe container shipping costs have surged 39% over the past month—driven by port congestion, seasonal restocking demand, and carrier surcharges—with further rate increases anticipated in early…",
+      "impact_level": "HIGH",
+      "summary": "Market read: Oil bullish / XAU long.",
+      "details": "Asia–Europe container shipping costs have surged 39% over the past month—driven by port congestion, seasonal restocking demand, and carrier surcharges—with further rate increases anticipated in early 2027 according to Emkay Global Financial Services citing the Drewry World Container Index (Gulf News, ANI News). Concurrently, trade policy analysts outline India's 2027 roadmap to translate its newly concluded bilateral trade pacts into measurable export gains and supply-chain competitiveness (ANI News), while regional logistics operators expand overland GCC freight alternatives and 2026–2027 maritime project deployments (Joudi Cargo, Asia News Network).\n\n🔎 Intelligence Deep Dive & Core Developments\n\n📊 Global Capacity & Freight Index Realignment\n\n• 39% Monthly Surge in Asia–Europe Container Rates & Early-2027 Upside: According to research from Emkay Global Financial Services citing the Drewry World index—reported on December 25 by Gulf News and ANI News—Asia–Europe shipping costs have climbed 39% within a single month. Emkay attributes the sharp escalation to compounding port congestion, elevated cargo demand, and carrier surcharges, warning shippers to prepare for further rate hikes in early 2027 ahead of Lunar New Year factory shutdowns.\n\n• Regional GCC Modal Shifts & Maritime Project Activity: Amid persistent Persian Gulf maritime friction, logistics analysis from Joudi Cargo underscores growing shipper evaluation of overland full-load trucking across the Gulf Cooperation Council (GCC) versus sea freight to manage transit times and landed costs, while Asia News Network highlights League Shipping's upcoming slate of major maritime infrastructure and fleet projects.\n\n🌐 Sovereign & Diplomatic Friction\n\n• India's 2027 Trade-Agreement Execution Roadmap: Trade and industry experts cited by ANI News emphasize that New Delhi's primary trade policy focus entering 2027 shifts from negotiation to operational execution—aligning customs facilitation, domestic manufacturing scale, and compliance infrastructure to turn recently concluded agreements into sustained export gains and deeper global supply-chain competitiveness.\n\n💡 Strategic Advice & Market Actions\n\n1. ⚠️ Re-Benchmark Q1 2027 Asia–Europe Landed-Cost Budgets for Continued Rate Inflation: Importers and freight procurement desks moving goods between Asia and Europe must account for the 39% monthly rate surge and lock in early-Q1 space ahead of Emkay's projected early-2027 rate increases (Gulf News, ANI News).\n\n2. 📊 Qualify Overland GCC Trucking Corridors to Bypass Gulf Chokepoint Delays: Supply chain managers moving intra-Middle East freight should benchmark full-load overland GCC transit times and rates against maritime feeder options (Joudi Cargo).\n\n3. ➡️ Align 2027 Export Operations With India's Post-Signing FTA Facilitation Measures: Exporters and sourcing teams should prepare rules-of-origin and customs compliance workflows to capture early 2027 market-access gains (ANI News).",
+      "table": [
+        {
+          "indicator": "Macro-Logistics & Capacity",
+          "signal_level": "HIGH",
+          "signal_label": "High Risk / Strike",
+          "detail": "Asia–Europe shipping costs surge 39% in one month per Emkay Global Financial Services citing the Drewry World index (Gulf News, ANI News), propelled by port congestion, demand, and surcharges, with additional rate increases forecast in early 2027; GCC shippers evaluate land vs. sea freight trade-offs (Joudi Cargo) alongside major regional shipping projects (Asia News Network)."
+        },
+        {
+          "indicator": "Sovereign De-Risking & Trade Shifts",
+          "signal_level": "MEDIUM",
+          "signal_label": "Moderate Risk / Adaptive Routing",
+          "detail": "Trade experts highlight India's 2027 execution push to convert recently concluded free trade agreements into concrete export growth and supply-chain competitiveness (ANI News)."
+        },
+        {
+          "indicator": "Kinetic & Chokepoint Security",
+          "signal_level": "HIGH",
+          "signal_label": "High Risk / Veto",
+          "detail": "No new confirmed kinetic strikes or UKMTO/CENTCOM advisories logged since the Dec 25 1:31 AM update on crew casualties aboard MT AL TARF off Shinas, Oman; Strait of Hormuz, Gulf of Oman, and Bab el-Mandeb remain under SEVERE threat posture."
+        }
+      ]
+    },
+    {
       "timestamp": "2026-12-25T01:31:00+00:00",
       "category": "Geopolitical",
       "title": "Indian authorities confirmed on December 24 that the projectile strike on the Nicaraguan-flagged oil tanker MT AL TARF off Shinas, Oman, left three Indian crew members injured and two…",
@@ -2631,7 +2687,9 @@
           "detail": "WMBD Radio reports the Iranian rial hitting a record low of 3 million per USD (Bonbast) as President Masoud Pezeshkian warns of an \"economic war\" and senior IRGC Navy official Ali Mohammadi states Iran has plans ready to counter the U.S. blockade."
         }
       ]
-    },
+    }
+  ],
+  "past_3_months": [
     {
       "timestamp": "2026-12-02T10:47:00+00:00",
       "category": "Geopolitical",
@@ -2653,9 +2711,7 @@
           "detail": "Active mine-warfare attrition targets both inbound and outbound commercial tanker movements across the Strait of Hormuz, compounding severe physical and war-risk transit barriers."
         }
       ]
-    }
-  ],
-  "past_3_months": [
+    },
     {
       "timestamp": "2026-12-02T09:18:00+00:00",
       "category": "Geopolitical",
