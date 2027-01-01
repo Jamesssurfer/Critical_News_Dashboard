@@ -1,6 +1,62 @@
 {
   "past_2_weeks": [
     {
+      "timestamp": "2026-12-25T20:57:00+00:00",
+      "category": "Geopolitical",
+      "title": "ADNOC Logistics & Services announced a $525 million secondary-market acquisition of four Very Large Gas Carriers (VLGCs) on December 25 to expand LPG transport capacity amid persistent Strait of…",
+      "impact_level": "HIGH",
+      "summary": "Market read: Oil bullish / XAU long.",
+      "details": "ADNOC Logistics & Services announced a $525 million secondary-market acquisition of four Very Large Gas Carriers (VLGCs) on December 25 to expand LPG transport capacity amid persistent Strait of Hormuz disruptions, while Iranian Foreign Minister Abbas Araghchi tied any reopening of the waterway to Washington accepting Tehran's war-ending conditions (Forbes Middle East, Daily Times). Concurrently, the US–Israel–Iran conflict entered its 300th day with weekly Hormuz crossings falling 41.4% to 126 transits, even as Washington and Beijing extended their bilateral trade truce through July 10, 2027, alongside new chip-export restriction friction (Gulf News, The Economist).\n\n🔎 Intelligence Deep Dive & Core Developments\n\n🛢️ Middle East Oil & Chokepoint Risk\n\n• Araghchi Ties Strait of Hormuz Passage to War-Ending Terms (Tashkent / Strait of Hormuz, Dec 25): Speaking during an official visit in Tashkent, Uzbekistan, Iranian Foreign Minister Abbas Araghchi declared that reopening the Strait of Hormuz depends on the United States halting military actions and accepting Tehran's conditions to end the war, while proposing a four-country working group with Uzbekistan, Turkmenistan, and Oman to advance the International North-South Transport Corridor (Daily Times). S&P Global Energy shipping data compiled by Bloomberg simultaneously showed vessel calls at Iran's six Caspian ports more than doubled year-over-year in November 2026 as Tehran accelerates overland and northern transit workarounds.\n\n• Day 300 Chokepoint Attrition & Unverified Escalation Claims (Strait of Hormuz / Gulf of Oman, Dec 24–25): Marking the 300th day of the US–Israel–Iran conflict on December 25, updated transit tallies showed weekly Hormuz crossings dropped 41.4% from 215 to 126 (Gulf News). While UKMTO logged an attack on a tanker 19 nautical miles northeast of Khasab, Oman, on December 24, Iran's IRGC claimed on December 25 that at least three vessels struck naval mines in the strait and claimed electronic-warfare destruction of a U.S. MQ-9 drone (call sign WARCAT 33)—claims lacking independent wreckage verification (YouTube).\n\n📊 Global Capacity & Freight Index Realignment\n\n• ADNOC L&S $525M Secondary-Market VLGC Acquisition (Abu Dhabi / Persian Gulf, Dec 25): Responding to prolonged waterway disruption and elevated war-risk insurance premiums (5%–7% of vessel value), ADNOC Logistics & Services announced an agreement on December 25 to buy four secondary-market Very Large Gas Carriers (VLGCs) for LPG transport for roughly $525 million (Forbes Middle East). The move follows December 22 tender reports showing ADNOC L&S seeking two older 20-to-25-year steam-turbine LNG carriers (140,000–155,000 cbm) for January–February 2027 delivery to insulate newer fleet assets, while Gulf-to-China VLCC rates hold near Worldscale 700 (vs. a 2025 average of 73) due to regional ship-to-ship transfer tie-ups.\n\n• Regional Aviation & Energy Price Fallout (UAE / Saudi Arabia, Dec 24–25): Commercial aviation disruptions extended into January 2027, with Etihad Airways prolonging Abu Dhabi–Riyadh and Abu Dhabi–Dammam flight cancellations through January 20, 2027, and IndiGo suspending Riyadh services until January 15, 2027 (Gulf News). In holiday-thinned December 24–25 trading, Brent crude settled between $88.22 and $90.80/bbl and WTI between $80.23 and $80.93/bbl, while Tokyo core CPI accelerated to 3.1% year-over-year in December (AP News / News-Press NOW).\n\n🌐 Sovereign & Diplomatic Friction\n\n• Iran Pushes Strategic Plan Alignment with China (Tehran / Beijing, Dec 25): In December 25 interviews with Chinese media, Iranian Parliament Speaker Mohammad Baqer Qalibaf—acting as special envoy for Chinese affairs—called for a U.S.-free Persian Gulf security framework modeled on China's Iran–Saudi Arabia mediation and urged aligning Iran's Seventh Development Plan with China's 15th Five-Year Plan (2026–2030) across petrochemicals, transit corridors, mining, rare earths, and AI (Tasnim News).\n\n• U.S.–China Six-Month Busan Truce Extension vs. Export Control Countermeasures (Washington / Beijing / EU, Dec 24–25): Treasury Secretary Scott Bessent and USTR Jamieson Greer announced a six-month extension of the U.S.–China Busan Agreement trade truce through July 10, 2027, even as President Donald Trump signaled intent to sign the Export Control Modernization Act of 2026—prompting Beijing to threaten rare-earth export curbs and EU lawmakers to prepare early-2027 Washington delegations to challenge extraterritorial chipmaking equipment rules (The Economist, SBS News, YouTube). Separately in South Africa, calls intensified on December 25 from AZAPO and the National Dialogue Steering Committee to recall U.S. Ambassador Roelf Meyer over his unauthorized $31 billion \"Doral Accords\" minerals-and-LNG proposal (Eyewitness News).\n\n💡 Strategic Advice & Market Actions\n\n1. ⚠️ Treat Hormuz Reopening as Diplomatically Deadlocked Entering Q1 2027: With Tehran explicitly tying normal Strait of Hormuz passage to Washington accepting war-ending terms and weekly transits down 41.4% to 126, maintain secondary-port STS contingency routing and budget for sustained Worldscale 700 Gulf–China freight multiples (Daily Times, Gulf News).\n\n2. 📊 Monitor Secondary-Market Gas & LNG Vessel Tightening: ADNOC L&S's $525M four-VLGC purchase and ongoing tender for older steam-turbine LNG carriers signal tightening availability of mid-to-late-lifecycle gas tonnage for Gulf shuttle operations in early 2027 (Forbes Middle East).\n\n3. ➡️ Separate Tariff Truce Relief from Export-Control & Rare-Earth Risk: While the Busan truce extension pauses broad tariff escalation through July 10, 2027, maintain procurement buffers for Chinese rare-earth inputs and semiconductor manufacturing equipment exposed to U.S.–China–EU regulatory friction (The Economist).",
+      "table": [
+        {
+          "indicator": "Kinetic & Chokepoint Security",
+          "signal_level": "HIGH",
+          "signal_label": "High Risk / Strike",
+          "detail": "Hormuz reopening conditioned on war halt; weekly transits fall 41.4% to 126. Iranian FM Abbas Araghchi conditioned normal passage on the U.S. halting aggression and accepting Iran's terms (Daily Times), as conflict reached Day 300 with weekly crossings down from 215 to 126 (Gulf News) and new IRGC claims of mined tankers and a downed U.S. drone (YouTube)."
+        },
+        {
+          "indicator": "Macro-Logistics & Capacity",
+          "signal_level": "HIGH",
+          "signal_label": "High Risk / Strike",
+          "detail": "ADNOC L&S buys 4 VLGCs for $525M; Gulf–China VLCC rates at Worldscale 700. ADNOC L&S agreed on Dec 25 to acquire four secondary-market LPG carriers for ~$525M (Dh1.9B) after tendering for 20–25-year-old LNG vessels for Jan/Feb 2027 delivery, while Gulf–China VLCC rates hold at Worldscale 700 and Etihad extends Riyadh/Dammam flight suspensions to Jan 20, 2027 (Forbes Middle East, Gulf News)."
+        },
+        {
+          "indicator": "Sovereign De-Risking & Trade Shifts",
+          "signal_level": "MEDIUM",
+          "signal_label": "Moderate Risk / Adaptive Routing",
+          "detail": "Iran–China 5-year plan alignment push; US–China Busan truce extended to July 10, 2027. Iranian Parliament Speaker Mohammad Baqer Qalibaf proposed aligning Iran's Seventh Plan with China's 2026–2030 Five-Year Plan across energy, transit corridors, and rare earths (Tasnim News), while Washington and Beijing extended their Busan trade truce by six months amid chip-control retaliation warnings (The Economist)."
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-25T14:54:00+00:00",
+      "category": "Geopolitical",
+      "title": "President Donald Trump reversed his earlier hesitation on December 24–25 (updated into December 25 UTC), stating he will not veto and plans to sign the unanimously passed Export Controls…",
+      "impact_level": "HIGH",
+      "summary": "Market read: Oil bullish / XAU long.",
+      "details": "President Donald Trump reversed his earlier hesitation on December 24–25 (updated into December 25 UTC), stating he will not veto and plans to sign the unanimously passed Export Controls Modernization Act—while Washington and Beijing simultaneously announced a six-month extension of their bilateral trade truce alongside reports that China is weighing rare earth export restrictions (Altcoin Buzz). Meanwhile, chip equities traded mixed-to-lower into the December 24 early Christmas close as European Union officials warned of supply-chain damage and potential retaliation.\n\n🔎 Intelligence Deep Dive & Core Developments\n\n🛢️ Middle East Oil & Chokepoint Risk\n\n• Baseline Posture Maintained (Strait of Hormuz / Gulf of Oman): No new maritime strikes, casualties, or agency tally revisions emerged in this update cycle beyond the December 25, 2:16 PM SGT baseline.\n\n📊 Global Capacity & Freight Index Realignment\n\n• Semiconductor Equipment Bottleneck & Market Reaction (December 24–25, 2026): European officials—including European Commission spokesperson Olof Gill , President Ursula von der Leyen, and trade committee chair Bernd Lange —warned of trade damage and potential retaliation over provisions requiring ally alignment on chipmaking equipment, with ASML flagging supply-chain disruptions. During shortened December 24 U.S. Christmas Eve trading (1:00 PM ET close), ASML declined 1.5% and Nvidia trimmed gains, slipping roughly 0.7% in post-market trading.\n\n🌐 Sovereign & Diplomatic Friction\n\n• U.S. Export Controls Modernization Act Passage & Presidential Sign-Off (Washington / Beijing): Following bipartisan scrutiny over alleged chip smuggling tied to blacklisted Singapore-based Megaspeed (which reportedly purchased $4.5 billion in Nvidia AI chips), the U.S. Senate passed the Export Controls Modernization Act unanimously on December 20, followed by a unanimous House vote (reported at 331–0) on December 21 (Altcoin Buzz). After initially telling The Wall Street Journal on December 23 that the legislation could crash chip stocks and trigger a large-scale trade war, President Donald Trump reversed course on December 24–25 in an NBC News interview and Mar-a-Lago remarks, confirming he will not veto the bill and will sign it after reading it (noting it would otherwise become law on January 2, 2027 ahead of the new Congress convening January 3). The legislation—reported as packaging three (the AI Overwatch Act, Chip Security Act, and Match Act) or five bills—establishes \"restricted\" (e.g., Blackwell) and \"covered\" (e.g., H200) chip tiers, mandates physical chip tracking, and targets China, Cuba, Iran, Russia, and North Korea.\n\n• Six-Month Trade Truce Extension vs. Rare Earth Retaliation Risk (U.S.–China): Even as Washington and Beijing announced a six-month extension of their bilateral trade truce beyond its January 10 expiration on December 23–24, Reuters reported that China is weighing rare earth export restrictions or bans. China's Foreign and Commerce Ministries condemned the U.S. chip package as \"egregious\" and threatened countermeasures, while People's Daily argued on December 25 that the curbs would spur domestic semiconductor innovation. Meanwhile, U.S. lawmakers led by Rep. Bill Foster (D-Ill.) outlined follow-up 2027 legislation—including the Chip Licensing Act, codifying the Affiliates Rule, and the CROSSTALK Act—amid ongoing scrutiny of Commerce Secretary Howard Lutnick's enforcement record.\n\n💡 Strategic Advice & Market Actions\n\n1. ⚠️ Audit Semiconductor & AI Hardware Supply Chains for Two-Tier Compliance: Map exposure across \"restricted\" (Blackwell-class) and \"covered\" (H200-class) chips ahead of the January 2, 2027 statutory backstop, preparing for mandatory physical chip-tracking rules and stricter scrutiny of Southeast Asian intermediaries (Altcoin Buzz).\n\n2. 📊 Hedge Rare Earth & Lithography Equipment Lead Times: Incorporate potential Chinese rare earth export restrictions and EU–U.S. lithography friction (affecting ASML tool deliveries) into Q1–Q2 2027 procurement buffers, despite the six-month U.S.–China tariff truce extension.\n\n3. ➡️ Track Follow-Up 2027 Congressional Enforcement Bills: Monitor early-2027 legislative action on the Chip Licensing Act, Affiliates Rule codification, and CROSSTALK Act starting January 3, 2027, as enforcement tightening around Commerce Department licensing remains active.",
+      "table": [
+        {
+          "indicator": "Kinetic & Chokepoint Security",
+          "signal_level": "HIGH",
+          "signal_label": "High Risk / Strike",
+          "detail": "No new incremental kinetic incidents logged since December 25, 2:16 PM SGT. Maritime posture remains at SEVERE following the Dec 24 tanker fire and Gulf of Oman strikes off Sohar and Shinas."
+        },
+        {
+          "indicator": "Macro-Logistics & Capacity",
+          "signal_level": "HIGH",
+          "signal_label": "High Risk / Strike",
+          "detail": "Semiconductor supply-chain & equipment friction flagged by ASML and EU officials. ASML shares fell 1.5% on Dec 24 amid warnings of cross-border chipmaking equipment disruptions, while container/energy chokepoint baselines remain unchanged."
+        },
+        {
+          "indicator": "Sovereign De-Risking & Trade Shifts",
+          "signal_level": "MEDIUM",
+          "signal_label": "Moderate Risk / Adaptive Routing",
+          "detail": "Trump to sign Export Controls Modernization Act; US–China truce extended 6 months. Passed unanimously by the Senate (Dec 20) and House (331–0, Dec 21); if unsigned, it becomes law Jan 2, 2027, while Beijing weighs rare earth export bans (Altcoin Buzz)."
+        }
+      ]
+    },
+    {
       "timestamp": "2026-12-25T14:16:00+00:00",
       "category": "Geopolitical",
       "title": "New maritime intelligence from ChemNet News highlights fresh late-December assessments of the Strait of Hormuz blockade, including a reported tanker fire on December 24, a 3-to-6-month post-clearance…",
@@ -979,7 +1035,9 @@
           "detail": "Assocham projects India's trade with the U.S., EU, and Canada could cross $1 trillion by 2030 (Fortune India), reinforced by Prime Minister Narendra Modi's remarks on the India–Canada CEPA (YouTube, [The Hindu](thehindu.com \"How significant is the India-Canada CEPA"
         }
       ]
-    },
+    }
+  ],
+  "past_1_month": [
     {
       "timestamp": "2026-12-18T20:34:00+00:00",
       "category": "Geopolitical",
@@ -1007,9 +1065,7 @@
           "detail": "Strait of Hormuz closure & chokepoint friction persist, driving severe tanker market distortion and index benchmark disputes (The Times, TradeWinds)."
         }
       ]
-    }
-  ],
-  "past_1_month": [
+    },
     {
       "timestamp": "2026-12-17T23:15:00+00:00",
       "category": "Geopolitical",
@@ -2653,7 +2709,9 @@
           "detail": "Wisevoter and MarketScreener note Iran's floating storage outside the region hit zero (Kpler) as the rial weakened to 2.82M/USD following Nov 30 U.S. sanctions on 22 entities and 8 individuals, while the U.S. Dollar Index hit a 21-month high of 104.88 with 89% odds priced for a 25 bps Fed hike on Dec 9."
         }
       ]
-    },
+    }
+  ],
+  "past_3_months": [
     {
       "timestamp": "2026-12-02T17:31:00+00:00",
       "category": "Geopolitical",
@@ -2687,9 +2745,7 @@
           "detail": "WMBD Radio reports the Iranian rial hitting a record low of 3 million per USD (Bonbast) as President Masoud Pezeshkian warns of an \"economic war\" and senior IRGC Navy official Ali Mohammadi states Iran has plans ready to counter the U.S. blockade."
         }
       ]
-    }
-  ],
-  "past_3_months": [
+    },
     {
       "timestamp": "2026-12-02T10:47:00+00:00",
       "category": "Geopolitical",
