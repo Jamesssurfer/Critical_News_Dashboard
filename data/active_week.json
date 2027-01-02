@@ -1121,33 +1121,5 @@
         "detail": "India energy import bill rises $38B–$41B; Petronet 2027 LNG deliveries cut by one-third. Hormuz disruptions drove a $38B–$41B surge in India's March–Nov oil import bill, a one-third cut to Petronet's 2027 contracted LNG (7.5M to 5M tonnes), and Indian Oil Corp plans to buy VLCCs/VLGCs (Urban Acres)."
       }
     ]
-  },
-  {
-    "timestamp": "2026-12-26T03:07:00+00:00",
-    "category": "Geopolitical",
-    "title": "A report published at 11:59 PM SGT on December 25 alleges that Iran launched a strike on a tanker in maritime waters off the coast of Dubai, with accompanying Telegram imagery purporting to show the…",
-    "impact_level": "HIGH",
-    "summary": "Market read: Oil bullish / XAU long.",
-    "details": "A report published at 11:59 PM SGT on December 25 alleges that Iran launched a strike on a tanker in maritime waters off the coast of Dubai, with accompanying Telegram imagery purporting to show the vessel in flames (AOL UK). No new incremental developments emerged in this cycle across Macro-Logistics & Capacity or Sovereign De-Risking & Trade Shifts, though related reporting highlighted broader 2027 maritime chokepoint risks for Hormuz and Bab al-Mandeb (Indiana Gazette) and ongoing U.S. export-control probes into Nvidia servers sold by Dell, Gigabyte, and Asustek (FourWeekMBA).\n\n🔎 Intelligence Deep Dive & Core Developments\n\n🛢️ Middle East Oil & Chokepoint Risk\n\n• Reported Tanker Strike Off Dubai (Waters off Dubai, UAE, Dec 25, 11:59 PM SGT): An initial report titled \"Horror as Iran launches strikes on tanker off coast of Dubai\" stated that Iran launched an attack on a vessel in waters near Dubai, referencing Telegram imagery purporting to show the ship on fire (AOL UK). As of the initial filing, the vessel's name, flag, exact coordinates, crew casualty figures, and damage assessments were not specified, and neither Iranian authorities nor UAE maritime officials had issued official confirmation (AOL UK).\n\n• 2027 Chokepoint & Hybrid Infrastructure Outlook (Hormuz / Bab al-Mandeb): A Dec 25 summary of the Barcelona Centre for International Relations (CIDOB) report \"The World in 2027\" warned that linked conflicts in Ukraine and the Middle East continue to threaten key shipping lanes including the Strait of Hormuz and Bab al-Mandab alongside heightened risks to undersea cables and digital infrastructure (Indiana Gazette).\n\n📊 Global Capacity & Freight Index Realignment\n\n• Baseline Posture Maintained (Global Freight & Tanker Markets): No new liner advisories, index prints, or capacity notices emerged since the December 25, 8:57 PM SGT update; existing Gulf–China VLCC rate elevations (Worldscale 700), war-risk insurance premiums (5%–7%), and January 2027 container surcharges remain in force.\n\n🌐 Sovereign & Diplomatic Friction\n\n• U.S. Export-Control Server Probes & Southeast Asia Shipment Pause (Washington / Taiwan / SEA): Reporting from Dec 24–25 detailed U.S. probes into Nvidia servers sold by Dell, Gigabyte, and Asustek—with no charges filed against the manufacturers—noting that Gigabyte paused Southeast Asia shipments representing roughly 25% of its volume amid tighter November–December 2026 Bureau of Industry and Security (BIS) remote-access and regional licensing rules (FourWeekMBA).\n\n💡 Strategic Advice & Market Actions\n\n1. ⚠️ Verify Vessel Exposure Near Dubai Anchorage & UAE Waters: Cross-check fleet AIS positions and UKMTO/UAE port advisories for vessels operating off Dubai while awaiting official confirmation of the reported Dec 25 tanker strike (AOL UK).\n\n2. 📊 Monitor Potential War-Risk & Bunker Spillover: Watch for immediate insurer or charterer reactions if the Dubai coastal incident is confirmed, as attacks closer to UAE commercial hubs could compound existing 5%–7% Gulf war-risk premiums.\n\n3. ➡️ Account for Southeast Asia Server & AI Hardware Fulfillment Delays: Factor Gigabyte's ~25% Southeast Asia shipment pause and ongoing BIS compliance reviews into Q1 2027 data-center and server procurement timelines (FourWeekMBA).",
-    "table": [
-      {
-        "indicator": "Kinetic & Chokepoint Security",
-        "signal_level": "HIGH",
-        "signal_label": "High Risk / Strike",
-        "detail": "Alleged Iranian strike on tanker off Dubai: Initial report at 11:59 PM SGT (15:59 UTC) on Dec 25 cites an attack on a ship near Dubai with Telegram images showing flames; vessel name, casualties, and UAE/Iranian confirmations remain unverified (AOL UK)."
-      },
-      {
-        "indicator": "Macro-Logistics & Capacity",
-        "signal_level": "HIGH",
-        "signal_label": "High Risk / Strike",
-        "detail": "No new incremental freight or surcharge notices since December 25, 8:57 PM SGT. Elevated posture holds across Gulf–China VLCC rates (Worldscale 700), 5%–7% war-risk premiums, and Jan 2027 carrier surcharges."
-      },
-      {
-        "indicator": "Sovereign De-Risking & Trade Shifts",
-        "signal_level": "MEDIUM",
-        "signal_label": "Moderate Risk / Adaptive Routing",
-        "detail": "No new tariff or quota milestones; ongoing enforcement & 2027 risk assessments. U.S. enforcement probes cover Nvidia servers from Dell, Gigabyte (which paused ~25% of volume in Southeast Asia shipments), and Asustek (FourWeekMBA), while CIDOB flagged Hormuz/Bab al-Mandeb shipping threats into 2027 (Indiana Gazette)."
-      }
-    ]
   }
 ]
